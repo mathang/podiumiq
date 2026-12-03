@@ -108,20 +108,23 @@ describe('All 10 additional Dodecathlon simulations (W1–W3, W6–W12)', () => 
     expect(summary.reviews.length).toBe(6);
   });
 
-  it('W3 Javelin Throw: fast Focus answers widen sweet spot & increase distance vs wrong', () => {
+  it('W3 Javelin Throw: fast runway + Focus answers widen sweet spot & increase distance vs wrong', () => {
     const runJavelin = (allCorrect: boolean) => {
       const sim = new JavelinSimulation(makeDeck(3, 3), {
         presetId: 'arcade',
         adaptiveTimingEnabled: false,
       });
-      for (let i = 0; i < 3000 && sim.phase !== 'finished'; i++) {
-        if (sim.phase === 'focus-reading' || sim.phase === 'focus-answering') {
-          advanceFocusAndAnswer(sim, () => sim.step(0.05), allCorrect, i === 0);
-        } else if (sim.phase === 'runway-aim') {
-          if (sim.currentAngleDeg >= 35 && sim.currentAngleDeg <= 37 && sim.runwayZ > 3) {
+      for (let i = 0; i < 4000 && sim.phase !== 'finished'; i++) {
+        if (sim.phase === 'runway-sprint') {
+          if (sim.cadenceCursor >= 0.58) sim.driveRunwayStep();
+          sim.step(0.05);
+        } else if (sim.phase === 'focus-reading' || sim.phase === 'focus-answering') {
+          advanceFocusAndAnswer(sim, () => sim.step(0.05), allCorrect, i < 150);
+        } else if (sim.phase === 'release-aim') {
+          if (sim.currentAngleDeg >= 35.5 && sim.currentAngleDeg <= 37.0) {
             sim.releaseJavelin();
           } else {
-            sim.step(0.02);
+            sim.step(0.015);
           }
         } else if (sim.phase === 'throw-feedback') {
           sim.continueAfterThrow();
@@ -188,7 +191,7 @@ describe('All 10 additional Dodecathlon simulations (W1–W3, W6–W12)', () => 
     expect(sum.points).toBeGreaterThan(400);
   });
 
-  it('W8 Weightlifting Clean & Jerk: completes 3 valid lifts with wide lock zone on fast Focus', () => {
+  it('W8 Weightlifting Clean & Jerk: clean-pull + active CoM balance earn 3 White Lights', () => {
     const sim = new WeightliftingSimulation(makeDeck(8, 8), {
       presetId: 'arcade',
       adaptiveTimingEnabled: false,
@@ -198,11 +201,14 @@ describe('All 10 additional Dodecathlon simulations (W1–W3, W6–W12)', () => 
         sim.chooseLoad(165);
       } else if (sim.phase === 'focus-reading' || sim.phase === 'focus-answering') {
         advanceFocusAndAnswer(sim, () => sim.step(0.05), true);
+      } else if (sim.phase === 'clean-pull') {
+        sim.triggerCleanPull();
       } else if (sim.phase === 'jerk-balance') {
-        if (Math.abs(sim.balancePos) <= sim.lockZoneHalf * 0.6) {
+        const steer = sim.balancePos > 0.02 ? -1 : sim.balancePos < -0.02 ? 1 : 0;
+        if (Math.abs(sim.balancePos) <= sim.lockZoneHalf * 0.7) {
           sim.lockOutLift();
         } else {
-          sim.step(0.02);
+          sim.step(0.02, steer);
         }
       } else if (sim.phase === 'attempt-feedback') {
         sim.continueAfterAttempt();
@@ -217,14 +223,17 @@ describe('All 10 additional Dodecathlon simulations (W1–W3, W6–W12)', () => 
     expect(sum.points).toBeGreaterThan(500);
   });
 
-  it('W9 Épée Fencing: fast Focus reveals telegraph and auto-riposte reaches 5 touches cleanly', () => {
+  it('W9 Épée Fencing: footwork measure, Focus telegraph decode, and auto-riposte reach 5 touches', () => {
     const sim = new FencingSimulation(
       makeDeck(9, 9),
       { presetId: 'arcade', adaptiveTimingEnabled: false },
       createSeededRng(9)
     );
     for (let i = 0; i < 4000 && sim.phase !== 'finished'; i++) {
-      if (sim.phase === 'focus-reading' || sim.phase === 'focus-answering') {
+      if (sim.phase === 'piste-footwork') {
+        if (sim.inStrikeRange) sim.triggerLunge();
+        else sim.step(0.05, 1);
+      } else if (sim.phase === 'focus-reading' || sim.phase === 'focus-answering') {
         advanceFocusAndAnswer(sim, () => sim.step(0.05, 0), true);
       } else if (sim.phase === 'parry-window') {
         expect(sim.lineRevealed).toBe(true);
@@ -240,7 +249,7 @@ describe('All 10 additional Dodecathlon simulations (W1–W3, W6–W12)', () => 
     expect(sum.points).toBeGreaterThan(600);
   });
 
-  it('W10 Sport Climbing Lead: dyno boosts & chalk recovery reach the 15m top', () => {
+  it('W10 Sport Climbing Lead: directional hold selection, dynos & chalk reach 15m top', () => {
     const sim = new ClimbingSimulation(makeDeck(10, 10), {
       presetId: 'arcade',
       adaptiveTimingEnabled: false,
@@ -251,6 +260,7 @@ describe('All 10 additional Dodecathlon simulations (W1–W3, W6–W12)', () => 
         advanceFocusAndAnswer(sim, () => sim.step(0.05), true);
       } else {
         if (sim.forearmPumpPct > 65) sim.shakeChalk();
+        else if (sim.nextHold) sim.selectHoldDirection(sim.nextHold.lane);
         else sim.pullUp();
         sim.step(0.05);
       }
@@ -259,23 +269,28 @@ describe('All 10 additional Dodecathlon simulations (W1–W3, W6–W12)', () => 
     const sum = sim.getSummary();
     expect(sum.heightMetres).toBe(15);
     expect(sum.dynoCount).toBeGreaterThan(0);
+    expect(sum.clipsCompleted).toBeGreaterThanOrEqual(4);
     expect(sum.points).toBeGreaterThan(500);
   });
 
-  it('W11 10m Platform Diving: achieves Flow state & crisp water entry across all 3 dives', () => {
+  it('W11 10m Platform Diving: takeoff, tuck somersaults & Flow Rip entry across all 3 dives', () => {
     const sim = new DivingSimulation(makeDeck(11, 11), {
       presetId: 'arcade',
       adaptiveTimingEnabled: false,
     });
-    for (let i = 0; i < 5000 && sim.phase !== 'finished'; i++) {
+    for (let i = 0; i < 6000 && sim.phase !== 'finished'; i++) {
       if (sim.phase === 'focus-reading' || sim.phase === 'focus-answering') {
         advanceFocusAndAnswer(sim, () => sim.step(0.05), true);
-      } else if (sim.phase === 'flight-rip') {
+      } else if (sim.phase === 'takeoff-spring') {
+        if (Math.abs(sim.takeoffMeterPos - 0.5) < 0.25) sim.triggerTakeoff();
+        sim.step(0.02);
+      } else if (sim.phase === 'flight-spin') {
         expect(sim.arousalState).toBe('flow');
-        if (!sim.entryLocked && Math.abs(sim.currentAngleWrapped) <= sim.ripZoneHalfDeg * 0.7) {
+        const closeTucks = sim.completedSomersaults >= sim.targetSomersaults - 0.18;
+        if (closeTucks && Math.abs(sim.currentAngleWrapped) <= sim.ripZoneHalfDeg * 0.7) {
           sim.openOutForEntry();
         }
-        sim.step(0.015);
+        sim.step(0.015, !closeTucks);
       } else if (sim.phase === 'dive-feedback') {
         sim.continueAfterDive();
       } else {

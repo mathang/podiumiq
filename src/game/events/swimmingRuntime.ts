@@ -10,7 +10,9 @@ import type {
   EventRuntimeController,
   LiveEventInput,
 } from '../core/eventContract';
+import { buildInstancedCrowd, ParticleBurstSystem } from '../core/stadiumProps';
 import { buildLineChartSvg } from '../core/telemetrySvg';
+import { TrackAthlete3D, type AthletePoseMode } from '../core/trackAthlete';
 
 const CAMERA_NAMES = ['Poolside Follow', 'Underwater Turn Cam'] as const;
 
@@ -25,13 +27,13 @@ export function createSwimmingRuntime(ctx: EventLaunchContext): EventRuntimeCont
 
   const scene = ctx.host.scene;
   scene.background = new THREE.Color('#0c4a6e');
-  scene.fog = new THREE.Fog('#0c4a6e', 28, 100);
-  scene.add(new THREE.HemisphereLight('#e0f2fe', '#0284c7', 1.65));
+  scene.fog = new THREE.Fog('#0c4a6e', 30, 108);
+  scene.add(new THREE.HemisphereLight('#e0f2fe', '#0284c7', 1.7));
   const skylights = new THREE.DirectionalLight('#ffffff', 2.1);
   skylights.position.set(8, 22, 20);
   scene.add(skylights);
 
-  // Olympic 50m tiled pool bottom & water surface
+  // Olympic 50m Aquatic Centre Pool Floor & Deck
   const poolFloor = new THREE.Mesh(
     new THREE.PlaneGeometry(16, 52),
     new THREE.MeshStandardMaterial({ color: '#0369a1', roughness: 0.4 })
@@ -39,6 +41,16 @@ export function createSwimmingRuntime(ctx: EventLaunchContext): EventRuntimeCont
   poolFloor.rotation.x = -Math.PI / 2;
   poolFloor.position.set(0, -1.8, 25);
   scene.add(poolFloor);
+
+  const deckMat = new THREE.MeshStandardMaterial({ color: '#334155', roughness: 0.78 });
+  for (const side of [-1, 1]) {
+    const deckSide = new THREE.Mesh(new THREE.BoxGeometry(10, 0.8, 56), deckMat);
+    deckSide.position.set(side * 13, 0.1, 25);
+    scene.add(deckSide);
+  }
+  const startDeck = new THREE.Mesh(new THREE.BoxGeometry(20, 0.9, 5), deckMat);
+  startDeck.position.set(0, 0.12, -2.5);
+  scene.add(startDeck);
 
   // Black lane T-lines + Glowing World-Record Laser Pace Line
   const blackMat = new THREE.MeshBasicMaterial({ color: '#0f172a' });
@@ -49,73 +61,144 @@ export function createSwimmingRuntime(ctx: EventLaunchContext): EventRuntimeCont
     scene.add(laneLine);
   }
   const laserLine = new THREE.Mesh(
-    new THREE.BoxGeometry(10.5, 0.08, 0.16),
-    new THREE.MeshBasicMaterial({ color: '#22d3ee' })
+    new THREE.BoxGeometry(11.5, 0.08, 0.18),
+    new THREE.MeshBasicMaterial({ color: '#fbbf24' })
   );
-  laserLine.position.set(0, -1.65, 0);
+  laserLine.position.set(0, -1.62, 0);
   scene.add(laserLine);
 
-  // Translucent caustic water plane
+  // Procedural Caustic Translucent Water Plane
+  const wc = document.createElement('canvas');
+  wc.width = 256;
+  wc.height = 256;
+  const wctx = wc.getContext('2d')!;
+  wctx.fillStyle = '#0284c7';
+  wctx.fillRect(0, 0, 256, 256);
+  for (let i = 0; i < 240; i++) {
+    wctx.strokeStyle = 'rgba(224, 242, 254, 0.25)';
+    wctx.lineWidth = 2;
+    wctx.beginPath();
+    wctx.arc((i * 53) % 256, (i * 97) % 256, 12 + (i % 8), 0, Math.PI * 2);
+    wctx.stroke();
+  }
+  const waterTex = new THREE.CanvasTexture(wc);
+  waterTex.wrapS = THREE.RepeatWrapping;
+  waterTex.wrapT = THREE.RepeatWrapping;
+  waterTex.repeat.set(4, 14);
+  waterTex.colorSpace = THREE.SRGBColorSpace;
+
   const waterSurface = new THREE.Mesh(
     new THREE.PlaneGeometry(16, 52),
-    new THREE.MeshStandardMaterial({ color: '#38bdf8', transparent: true, opacity: 0.36, roughness: 0.12 })
+    new THREE.MeshStandardMaterial({ map: waterTex, color: '#38bdf8', transparent: true, opacity: 0.42, roughness: 0.12 })
   );
   waterSurface.rotation.x = -Math.PI / 2;
   waterSurface.position.set(0, 0, 25);
   scene.add(waterSurface);
 
-  // Tiled end turn walls + lane ropes
+  // Tiled end turn walls & Starting Blocks (lanes -3.5, 0, +3.5)
   const wallMat = new THREE.MeshStandardMaterial({ color: '#bae6fd', roughness: 0.3 });
   for (const wz of [-0.5, 50.5]) {
     const wall = new THREE.Mesh(new THREE.BoxGeometry(16, 2.4, 1.0), wallMat);
     wall.position.set(0, -0.6, wz);
     scene.add(wall);
   }
-  const ropeMat = new THREE.MeshStandardMaterial({ color: '#fbbf24' });
-  for (const rx of [-1.75, 1.75]) {
-    const rope = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.05, 50, 8), ropeMat);
-    rope.rotation.x = Math.PI / 2;
-    rope.position.set(rx, 0.02, 25);
-    scene.add(rope);
+  const blockMat = new THREE.MeshStandardMaterial({ color: '#f8fafc', roughness: 0.4 });
+  for (const bx of [-3.5, 0, 3.5]) {
+    const block = new THREE.Mesh(new THREE.BoxGeometry(0.65, 0.65, 0.72), blockMat);
+    block.position.set(bx, 0.55, -0.7);
+    scene.add(block);
   }
 
-  const buildSwimmer = (colourHex: string) => {
-    const g = new THREE.Group();
-    const torso = new THREE.Mesh(
-      new THREE.CapsuleGeometry(0.18, 0.72, 6, 12),
-      new THREE.MeshStandardMaterial({ color: colourHex, roughness: 0.4 })
-    );
-    torso.rotation.x = Math.PI / 2;
-    g.add(torso);
-    const cap = new THREE.Mesh(
-      new THREE.SphereGeometry(0.125, 12, 12),
-      new THREE.MeshStandardMaterial({ color: '#fbbf24', roughness: 0.35 })
-    );
-    cap.position.z = 0.56;
-    g.add(cap);
-    const armL = new THREE.Mesh(
-      new THREE.CapsuleGeometry(0.06, 0.42, 4, 8),
-      new THREE.MeshStandardMaterial({ color: '#d69c76' })
-    );
-    armL.position.set(-0.26, 0.05, 0.22);
-    armL.name = 'arm_l';
-    g.add(armL);
-    const armR = armL.clone();
-    armR.position.set(0.26, 0.05, 0.22);
-    armR.name = 'arm_r';
-    g.add(armR);
-    scene.add(g);
-    return g;
-  };
+  // Segmented Wave-Breaker Lane Ropes + 5m Backstroke Pennant Flags
+  const floatMatA = new THREE.MeshStandardMaterial({ color: '#f43f5e' });
+  const floatMatB = new THREE.MeshStandardMaterial({ color: '#f8fafc' });
+  const ropeMat = new THREE.MeshStandardMaterial({ color: '#fbbf24' });
+  for (const rx of [-1.75, 1.75, -5.25, 5.25]) {
+    const rope = new THREE.Mesh(new THREE.CylinderGeometry(0.055, 0.055, 50, 8), ropeMat);
+    rope.rotation.x = Math.PI / 2;
+    rope.position.set(rx, 0.03, 25);
+    scene.add(rope);
+    for (let k = 0; k < 24; k++) {
+      const disc = new THREE.Mesh(
+        new THREE.CylinderGeometry(0.085, 0.085, 0.35, 8),
+        k % 2 === 0 ? floatMatA : floatMatB
+      );
+      disc.rotation.x = Math.PI / 2;
+      disc.position.set(rx, 0.03, 1.5 + k * 2.0);
+      scene.add(disc);
+    }
+  }
 
-  const playerMesh = buildSwimmer(ctx.athlete.primaryHex);
+  const cordMat = new THREE.MeshBasicMaterial({ color: '#0f172a' });
+  for (const fz of [5, 45]) {
+    const cord = new THREE.Mesh(new THREE.BoxGeometry(18, 0.03, 0.03), cordMat);
+    cord.position.set(0, 2.15, fz);
+    scene.add(cord);
+    for (let px = -7; px <= 7; px += 1.4) {
+      const flag = new THREE.Mesh(
+        new THREE.ConeGeometry(0.18, 0.38, 3),
+        new THREE.MeshBasicMaterial({ color: Math.abs(Math.round(px)) % 2 === 0 ? '#22d3ee' : '#fbbf24' })
+      );
+      flag.rotation.z = Math.PI;
+      flag.position.set(px, 1.95, fz);
+      scene.add(flag);
+    }
+  }
+
+  // Skylight roof rafters + spectator seating on left & right decks
+  const trussMat = new THREE.MeshStandardMaterial({ color: '#1e293b', metalness: 0.45 });
+  for (let rz = 0; rz <= 50; rz += 12.5) {
+    const beam = new THREE.Mesh(new THREE.BoxGeometry(28, 0.55, 0.45), trussMat);
+    beam.position.set(0, 10.5, rz);
+    scene.add(beam);
+  }
+  const crowd = buildInstancedCrowd(scene, [
+    { xCenter: -12.5, zStart: 4, zEnd: 46, rows: 3, cols: 16, stepXDir: -1, baseY: 1.0 },
+    { xCenter: 12.5, zStart: 4, zEnd: 46, rows: 3, cols: 16, stepXDir: 1, baseY: 1.0 },
+  ]);
+
+  // Articulated 3D Swimmers (standing on blocks during dive-start, crawl swimming thereafter)
+  const playerSwimmer = new TrackAthlete3D(ctx.athlete);
+  playerSwimmer.setShadowVisible(false);
+  scene.add(playerSwimmer.root);
+
   const rivals = [
-    { x: -3.5, mesh: buildSwimmer('#f59e0b') },
-    { x: 3.5, mesh: buildSwimmer('#1e293b') },
+    {
+      x: -3.5,
+      swimmer: new TrackAthlete3D({
+        modelId: 'sky',
+        nickname: 'RIVAL 1',
+        primaryHex: '#f59e0b',
+        accentHex: '#0f172a',
+        hairHex: '#1e293b',
+        bibNumber: 3,
+      }),
+    },
+    {
+      x: 3.5,
+      swimmer: new TrackAthlete3D({
+        modelId: 'river',
+        nickname: 'RIVAL 2',
+        primaryHex: '#1e293b',
+        accentHex: '#22d3ee',
+        hairHex: '#503023',
+        bibNumber: 6,
+      }),
+    },
   ];
+  for (const r of rivals) {
+    r.swimmer.setShadowVisible(false);
+    scene.add(r.swimmer.root);
+  }
 
-  const camPos = new THREE.Vector3(3.6, 2.2, -3.5);
-  const camLook = new THREE.Vector3(0, -0.3, 4);
+  const splashWake = new ParticleBurstSystem(scene, 96, {
+    colour: '#e0f2fe',
+    size: 0.13,
+    gravity: 5.0,
+  });
+
+  const camPos = new THREE.Vector3(3.8, 2.5, -4.5);
+  const camLook = new THREE.Vector3(0, 0.2, 5);
   let armClock = 0;
 
   return {
@@ -123,40 +206,105 @@ export function createSwimmingRuntime(ctx: EventLaunchContext): EventRuntimeCont
     cameraNames: CAMERA_NAMES,
     step(dtSec: number, _input: LiveEventInput, cameraIndex: number, reducedMotion: boolean) {
       const prev = sim.phase;
-      sim.step(dtSec);
+      if (sim.phase === 'swimming') {
+        // ~2.35x cruise pacing strictly while swimming so 200m flows crisply without altering Focus clocks
+        for (const scale of [1.0, 1.0, 0.35]) {
+          if (sim.phase !== 'swimming') break;
+          sim.step(dtSec * scale);
+        }
+      } else {
+        sim.step(dtSec);
+      }
+
+      splashWake.step(dtSec);
+      crowd.update(dtSec, sim.turnBurstSec > 0 ? 0.8 : 0.2);
+
       if (sim.phase === 'focus-reading' && prev !== 'focus-reading') ctx.sound.playFocusEnter();
+      if (sim.phase === 'swimming' && prev === 'dive-start') ctx.sound.playWaterSplash(false);
       if (sim.phase === 'swimming' && (prev === 'focus-reading' || prev === 'focus-answering')) {
         ctx.sound.playWaterSplash(sim.o2Pct < 55);
       }
 
+      waterTex.offset.x = (waterTex.offset.x + dtSec * 0.04) % 1;
+      waterTex.offset.y = (waterTex.offset.y + dtSec * 0.03) % 1;
+
       const pState = sim.poolZForDistance(sim.distanceMetres);
-      armClock += dtSec * (sim.turnBurstSec > 0 ? 11 : 7.5);
-      playerMesh.position.set(0, sim.turnBurstSec > 1.2 ? -0.45 : -0.1, pState.z);
-      playerMesh.rotation.y = pState.dir === 1 ? 0 : Math.PI;
-      const al = playerMesh.getObjectByName('arm_l');
-      const ar = playerMesh.getObjectByName('arm_r');
-      if (al && ar) {
-        al.rotation.x = Math.sin(armClock) * 1.4;
-        ar.rotation.x = -Math.sin(armClock) * 1.4;
+      armClock += dtSec * (sim.turnBurstSec > 0 ? 1.8 : 1.25);
+
+      if (sim.phase === 'dive-start') {
+        playerSwimmer.updatePose({
+          x: 0,
+          y: 0.9,
+          z: -0.7,
+          speedMs: 0,
+          mode: 'diving-poise',
+          rotationY: 0,
+          dtSec,
+        });
+      } else {
+        const animMode: AthletePoseMode =
+          sim.phase === 'finished' ? 'finished' : 'swimming-crawl';
+        playerSwimmer.updatePose({
+          x: 0,
+          y: sim.turnBurstSec > 1.2 ? -0.36 : -0.14,
+          z: pState.z,
+          speedMs: sim.speedMs,
+          mode: animMode,
+          armPhase: armClock % 1,
+          rotationY: pState.dir === 1 ? 0 : Math.PI,
+          dtSec,
+        });
+        if (sim.phase === 'swimming' && Math.random() < 0.7) {
+          splashWake.emit(
+            new THREE.Vector3(0, 0.06, pState.z - pState.dir * 0.7),
+            new THREE.Vector3(0, 1.2, -pState.dir * 1.4),
+            1.2,
+            2,
+            0.38
+          );
+        }
       }
 
       const pacePool = sim.poolZForDistance(sim.paceLineDistanceMetres());
       laserLine.position.z = pacePool.z;
 
       rivals.forEach((r, idx) => {
-        const rs = sim.poolZForDistance(sim.rivalDistances[idx]);
-        r.mesh.position.set(r.x, -0.12, rs.z);
-        r.mesh.rotation.y = rs.dir === 1 ? 0 : Math.PI;
+        if (sim.phase === 'dive-start') {
+          r.swimmer.updatePose({
+            x: r.x,
+            y: 0.9,
+            z: -0.7,
+            speedMs: 0,
+            mode: 'diving-poise',
+            rotationY: 0,
+            dtSec,
+          });
+        } else {
+          const rs = sim.poolZForDistance(sim.rivalDistances[idx]);
+          r.swimmer.updatePose({
+            x: r.x,
+            y: -0.14,
+            z: rs.z,
+            speedMs: 1.8,
+            mode: sim.rivalDistances[idx] >= SWIM_TOTAL_DISTANCE ? 'finished' : 'swimming-crawl',
+            armPhase: (armClock + idx * 0.3) % 1,
+            rotationY: rs.dir === 1 ? 0 : Math.PI,
+            dtSec,
+          });
+        }
       });
 
       const targetPos = new THREE.Vector3();
       const targetLook = new THREE.Vector3();
-      if (cameraIndex % CAMERA_NAMES.length === 1 || sim.turnBurstSec > 1.5) {
+      if (sim.phase === 'dive-start') {
+        targetPos.set(3.2, 2.2, -4.4);
+        targetLook.set(0, 0.9, 4.0);
+      } else if (cameraIndex % CAMERA_NAMES.length === 1 || sim.turnBurstSec > 1.5) {
         targetPos.set(2.4, -0.55, pState.z - pState.dir * 3.8);
-        targetLook.set(0, -0.35, pState.z + pState.dir * 3.5);
+        targetLook.set(0, -0.3, pState.z + pState.dir * 3.8);
       } else {
-        targetPos.set(3.4, 2.35, pState.z - pState.dir * 4.5);
-        targetLook.set(0, -0.1, pState.z + pState.dir * 5.0);
+        targetPos.set(3.6, 2.45, pState.z - pState.dir * 4.6);
+        targetLook.set(0, -0.1, pState.z + pState.dir * 5.2);
       }
       const alpha = reducedMotion ? 1 : 1 - Math.exp(-7 * dtSec);
       camPos.lerp(targetPos, alpha);
@@ -178,7 +326,12 @@ export function createSwimmingRuntime(ctx: EventLaunchContext): EventRuntimeCont
         phase: sim.phase,
         activeQuestion: sim.focus.active,
         pacePercent: sim.focus.adaptiveTiming.pacePercent,
-        calloutText: sim.turnBurstSec > 1.5 ? 'STREAMLINED DOLPHIN KICK SURGE!' : null,
+        calloutText:
+          sim.phase === 'dive-start'
+            ? 'TAKE YOUR MARKS — DIVE START [SPACE]!'
+            : sim.turnBurstSec > 1.5
+              ? 'STREAMLINED DOLPHIN KICK SURGE!'
+              : null,
         toast: sim.verdictFlash,
         gauge: {
           label: `O₂ SATURATION ${Math.round(sim.o2Pct)}%`,
@@ -190,7 +343,7 @@ export function createSwimmingRuntime(ctx: EventLaunchContext): EventRuntimeCont
             ? { mode: 'none' }
             : {
                 mode: 'primary-cadence',
-                primaryLabel: 'STROKE PULSE [SPACE]',
+                primaryLabel: sim.phase === 'dive-start' ? 'DIVE START! [SPACE]' : 'STROKE PULSE [SPACE]',
                 cadenceCursorPct: Math.round(sim.strokePhase * 92),
               },
         betweenRoundReview:
@@ -210,6 +363,10 @@ export function createSwimmingRuntime(ctx: EventLaunchContext): EventRuntimeCont
     },
     triggerPrimaryAction() {
       ctx.sound.unlock();
+      if (sim.phase === 'dive-start') {
+        if (sim.triggerDiveStart()) ctx.sound.playWaterSplash(false);
+        return;
+      }
       if (sim.pulseStroke()) ctx.sound.playWaterSplash(false);
     },
     continueFromPause() {
@@ -262,6 +419,10 @@ export function createSwimmingRuntime(ctx: EventLaunchContext): EventRuntimeCont
         correctOptionId: sim.focus.active?.question.correctOptionId ?? null,
       };
     },
-    dispose() {},
+    dispose() {
+      waterTex.dispose();
+      playerSwimmer.dispose();
+      for (const r of rivals) r.swimmer.dispose();
+    },
   };
 }

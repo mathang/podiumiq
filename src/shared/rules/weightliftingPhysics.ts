@@ -9,6 +9,7 @@ export type WeightliftingPhase =
   | 'choose-load'
   | 'focus-reading'
   | 'focus-answering'
+  | 'clean-pull'
   | 'jerk-balance'
   | 'lift-outcome'
   | 'attempt-feedback'
@@ -31,15 +32,23 @@ export interface LiftAttemptRecord {
 }
 
 export const WEIGHTLIFTING_TOTAL_ATTEMPTS = 3;
+export const HOLD_TARGET_SEC = 1.6;
 
 export class WeightliftingSimulation {
   public phase: WeightliftingPhase = 'choose-load';
   public currentAttempt = 1;
   public selectedKg = 135;
-  public balancePos = 0; // -1..+1 overhead bar balance
-  public balanceTimerSec = 5.0;
-  public lockZoneHalf = 0.28;
-  public oscFreqHz = 0.9;
+
+  public cleanElapsedSec = 0;
+  public cleanMeterPos = 0.5;
+  public cleanQuality = 0.85;
+
+  public balancePos = 0; // -1..+1 overhead bar CoM offset
+  public balanceVel = 0;
+  public balanceTimerSec = 5.5;
+  public holdSteadySec = 0;
+  public lockZoneHalf = 0.3;
+  public oscFreqHz = 0.85;
   public oscClockSec = 0;
   public stabilityLabel = 'SELECT LOAD';
 
@@ -77,7 +86,19 @@ export class WeightliftingSimulation {
     return true;
   }
 
-  public step(realDtSec: number): void {
+  public triggerCleanPull(): boolean {
+    if (this.phase !== 'clean-pull') return false;
+    const dist = Math.abs(this.cleanMeterPos - 0.5) * 2;
+    this.cleanQuality = clamp(1 - dist * 0.65, 0.45, 1.0);
+    this.lockZoneHalf = clamp(this.lockZoneHalf + (this.cleanQuality - 0.65) * 0.08, 0.11, 0.42);
+    this.holdSteadySec = 0;
+    this.balanceTimerSec = 5.5;
+    this.barHeightMetres = 2.12;
+    this.phase = 'jerk-balance';
+    return true;
+  }
+
+  public step(realDtSec: number, steerX = 0): void {
     const dt = clamp(realDtSec, 0, 0.08);
     if (this.phase === 'finished' || this.phase === 'attempt-feedback' || this.phase === 'choose-load') {
       return;
@@ -90,15 +111,43 @@ export class WeightliftingSimulation {
       return;
     }
 
+    if (this.phase === 'clean-pull') {
+      this.cleanElapsedSec += dt;
+      this.cleanMeterPos = 0.5 + 0.45 * Math.sin(this.cleanElapsedSec * 5.2);
+      const liftFrac = clamp(this.cleanElapsedSec / 1.6, 0, 1);
+      this.barHeightMetres = 0.24 + liftFrac * 1.15;
+      if (this.cleanElapsedSec >= 1.6) {
+        this.cleanMeterPos = 0.5;
+        this.triggerCleanPull();
+      }
+      return;
+    }
+
     if (this.phase === 'jerk-balance') {
       this.oscClockSec += dt;
       this.balanceTimerSec = Math.max(0, this.balanceTimerSec - dt);
-      const loadFactor = this.selectedKg >= 195 ? 1.18 : this.selectedKg >= 165 ? 1.0 : 0.85;
-      this.balancePos = Math.sin(this.oscClockSec * Math.PI * 2 * this.oscFreqHz * loadFactor);
-      this.barHeightMetres = 2.08;
-      this.barTiltRad = this.balancePos * 0.16;
+      const loadFactor = this.selectedKg >= 195 ? 1.24 : this.selectedKg >= 165 ? 1.02 : 0.84;
 
-      if (this.balanceTimerSec <= 0) {
+      // Active overhead CoM balance: external perturbation sway countered smoothly by A/D steerX
+      const swayAcc =
+        Math.sin(this.oscClockSec * Math.PI * 2 * this.oscFreqHz * loadFactor) *
+        (0.58 + (1 - this.cleanQuality) * 0.45) *
+        loadFactor;
+      const steerAcc = clamp(steerX, -1, 1) * 1.85;
+      const restoringSpring = -this.balancePos * 0.65;
+      this.balanceVel = (this.balanceVel + (swayAcc + steerAcc + restoringSpring) * dt) * Math.exp(-2.8 * dt);
+      this.balancePos = clamp(this.balancePos + this.balanceVel * dt, -1, 1);
+
+      if (Math.abs(this.balancePos) <= this.lockZoneHalf) {
+        this.holdSteadySec = Math.min(HOLD_TARGET_SEC, this.holdSteadySec + dt);
+      } else {
+        this.holdSteadySec = Math.max(0, this.holdSteadySec - dt * 0.45);
+      }
+
+      this.barHeightMetres = 2.12;
+      this.barTiltRad = this.balancePos * 0.19;
+
+      if (this.holdSteadySec >= HOLD_TARGET_SEC || this.balanceTimerSec <= 0) {
         this.lockOutLift();
       }
       return;
@@ -107,7 +156,7 @@ export class WeightliftingSimulation {
     if (this.phase === 'lift-outcome') {
       this.outcomeTimerSec -= dt;
       if (this.lastLiftValid) {
-        this.barHeightMetres = 2.15;
+        this.barHeightMetres = 2.18;
         this.barTiltRad *= Math.exp(-8 * dt);
       } else {
         this.barHeightMetres = Math.max(0.24, this.barHeightMetres - 3.6 * dt);
@@ -132,46 +181,51 @@ export class WeightliftingSimulation {
     const weightPenalty = this.selectedKg >= 195 ? 0.05 : this.selectedKg >= 165 ? 0.02 : 0;
 
     if (res.isFast) {
-      this.lockZoneHalf = Math.max(0.18, 0.36 - weightPenalty);
-      this.oscFreqHz = 0.68;
-      this.stabilityLabel = 'LOCKED CORE · WIDE LOCK ZONE';
+      this.lockZoneHalf = Math.max(0.22, 0.38 - weightPenalty);
+      this.oscFreqHz = 0.65;
+      this.stabilityLabel = 'LOCKED CORE · WIDE BALANCE ZONE';
     } else if (res.isCorrect) {
-      this.lockZoneHalf = Math.max(0.14, 0.25 - weightPenalty);
-      this.oscFreqHz = 1.02;
+      this.lockZoneHalf = Math.max(0.16, 0.27 - weightPenalty);
+      this.oscFreqHz = 0.95;
       this.stabilityLabel = 'STEADY OVERHEAD SPLIT';
     } else {
-      this.lockZoneHalf = 0.11;
-      this.oscFreqHz = 1.82;
-      this.stabilityLabel = 'UNSTABLE JERK · NARROW ZONE';
+      this.lockZoneHalf = 0.12;
+      this.oscFreqHz = 1.68;
+      this.stabilityLabel = 'UNSTABLE JERK · COUNTER WITH A/D!';
     }
 
-    this.oscClockSec = 0.22;
-    this.balanceTimerSec = 5.0;
-    this.barHeightMetres = 2.08;
-    this.phase = 'jerk-balance';
+    this.cleanElapsedSec = 0;
+    this.cleanMeterPos = 0.22;
+    this.oscClockSec = 0.12;
+    this.balancePos = res.isCorrect ? 0.08 : 0.24;
+    this.balanceVel = 0;
+    this.holdSteadySec = 0;
+    this.balanceTimerSec = 5.5;
+    this.barHeightMetres = 0.42;
+    this.phase = 'clean-pull';
   }
 
   public lockOutLift(): LiftAttemptRecord | null {
     if (this.phase !== 'jerk-balance' || !this.lastReview) return null;
     const err = Math.abs(this.balancePos);
-    const valid = err <= this.lockZoneHalf;
+    const valid = err <= this.lockZoneHalf || this.holdSteadySec >= HOLD_TARGET_SEC;
     this.lastLiftValid = valid;
     const reflectionCue = valid
-      ? 'Three White Lights! Balanced line of gravity kept the barbell centred over the midfoot.'
-      : 'Red Lights — reflect on your catch balance and core timing before adjusting bar weight.';
+      ? 'Three White Lights! Centred line of gravity kept the barbell locked over the midfoot.'
+      : 'Red Lights — reflect on bar path speed and active A/D balance recovery before picking load.';
 
     const rec: LiftAttemptRecord = {
       attemptNumber: this.currentAttempt,
       kg: this.selectedKg,
       valid,
       balanceError: Number(err.toFixed(2)),
-      lockZoneHalf: this.lockZoneHalf,
+      lockZoneHalf: Number(this.lockZoneHalf.toFixed(2)),
       reflectionCue,
       review: this.lastReview,
     };
     this.attempts.push(rec);
     this.lastAttemptRecord = rec;
-    this.outcomeTimerSec = 1.15;
+    this.outcomeTimerSec = 1.25;
     this.phase = 'lift-outcome';
     return rec;
   }

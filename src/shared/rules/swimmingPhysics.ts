@@ -5,6 +5,7 @@ import { medalForPoints, scoreSwimmingPoints } from './scoring';
 import { clamp, type TimingPresetId } from './timing';
 
 export type SwimmingPhase =
+  | 'dive-start'
   | 'swimming'
   | 'focus-reading'
   | 'focus-answering'
@@ -24,7 +25,8 @@ export const SWIM_TOTAL_DISTANCE = 200.0;
 export const SWIM_PACE_TARGET_SEC = 106.0;
 
 export class SwimmingSimulation {
-  public phase: SwimmingPhase = 'swimming';
+  public phase: SwimmingPhase = 'dive-start';
+  public diveWaitSec = 0;
   public raceClockSec = 0;
   public distanceMetres = 0;
   public speedMs = 1.82;
@@ -68,7 +70,18 @@ export class SwimmingSimulation {
     return lap % 2 === 0 ? { z: rem, dir: 1, lap: lap + 1 } : { z: 50 - rem, dir: -1, lap: lap + 1 };
   }
 
+  public triggerDiveStart(): boolean {
+    if (this.phase !== 'dive-start') return false;
+    this.phase = 'swimming';
+    this.turnBurstSec = 2.0;
+    this.speedMs = 2.35;
+    return true;
+  }
+
   public pulseStroke(): boolean {
+    if (this.phase === 'dive-start') {
+      return this.triggerDiveStart();
+    }
     if (this.phase !== 'swimming') return false;
     if (this.strokePhase >= 0.55 || this.strokePhase <= 0.30) {
       this.strokeBoostSec = 1.25;
@@ -84,6 +97,14 @@ export class SwimmingSimulation {
     if (this.verdictFlash) {
       this.verdictFlash.remainingSec -= dt;
       if (this.verdictFlash.remainingSec <= 0) this.verdictFlash = null;
+    }
+
+    if (this.phase === 'dive-start') {
+      this.diveWaitSec += dt;
+      if (this.diveWaitSec >= 2.2) {
+        this.phase = 'swimming';
+      }
+      return;
     }
 
     if (this.phase === 'focus-reading' || this.phase === 'focus-answering') {

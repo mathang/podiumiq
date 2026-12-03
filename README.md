@@ -5,7 +5,7 @@
 
 **PodiumIQ** is an interactive 3D browser-based multi-sport championship learning game for **SPX101 (Introduction to Sport and Exercise Science)** and **SPX100 (Physical Activity and Health)**, designed as a sibling companion to [CourtIQ](https://github.com/mathang/courtiq).
 
-Every week of course content unlocks an original 3D sporting venue set around the Sunshine Coast Sporting Precinct. Before high-leverage moments—clearing hurdles, sighting an air rifle, reading a kayak slalom gate, timing a velodrome slingshot, decoding a fencing lunge, or balancing an overhead jerk—time enters **Protected Reading Focus**, freezing answer choices briefly so students can read the stem without rushing before answering to gain an athletic advantage.
+Every week of course content unlocks an original 3D sporting venue set around the Sunshine Coast Sporting Precinct, opening cleanly with a **How to Play** briefing panel (`controls`, `Fast + Correct` rewards, and `Wrong / Slow` penalties) paused over the live venue camera. Before high-leverage moments—clearing hurdles, sighting an air rifle, timing a javelin release angle, reading a kayak slalom gate, slingshotting 42° velodrome banking, balancing an overhead split jerk, decoding an épée parry line, choosing overhanging climbing holds, or tucking for a 10 m platform rip entry—time enters **Protected Reading Focus**, freezing answer choices briefly so students can read the stem without rushing before answering to gain an athletic advantage.
 
 ## The 12 Playable Events (Weeks 1–12)
 
@@ -27,6 +27,7 @@ Every week of course content unlocks an original 3D sporting venue set around th
 ## Key Features
 
 - **Dual-Course Switcher (`SPX101` & `SPX100`)**: Seamlessly switch between all 24 validated question packs (`content/approved-packs/`) with separate per-course medal tallies, Personal Bests, 12-Event Radar mastery charts, learning logs, and verification codes.
+- **Pre-Event How-to-Play Briefings & Tactical HUD Overlays**: Every event opens with a concise 3-step controls & Focus reward card and overlays real-time biomechanical visual guides (release-angle protractor, piste measure bar, 360° dive compass, overhead CoM balance beam, route hold indicator).
 - **12-Event Sport Science Radar**: Inspect strengths and incomplete weeks across the entire 12-week Dodecathlon with one-click event launching and export controls.
 - **Coach Ross Clark (#15) Finale**: Race side-by-side from Alexandra Headland ocean surf onto the coastal bike esplanade and into the floodlit stadium straight; defeat Coach Ross Clark (#15) under the target clock to unlock the upgraded `PODIUM-SPX101GOLD-` / `PODIUM-SPX100GOLD-` verification seal.
 - **Sports Science Telemetry Labs**: Every post-event modal renders event-specific telemetry graphs (split velocity, diopter bias/SD scatter, energy system balance, barbell lock-out symmetry, dive entry precision) alongside full misconception feedback sourced back to course materials.

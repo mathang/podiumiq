@@ -168,6 +168,34 @@ export class SoundEngine {
     this.tone(playerTouch ? 1046.5 : 320, 0.24, 'triangle', 0.2, 0.04);
   }
 
+  public playSwordClash(parryWin = true): void {
+    this.unlock();
+    this.tone(1980, 0.09, 'triangle', 0.22, 0);
+    this.tone(2840, 0.12, 'sine', 0.16, 0.02);
+    this.noiseBurst(2600, 0.06, 'highpass', 0.18);
+    if (parryWin) {
+      this.tone(880, 0.14, 'sine', 0.15, 0.08);
+    } else {
+      this.tone(240, 0.18, 'sawtooth', 0.14, 0.08);
+    }
+  }
+
+  public playChalkClap(): void {
+    this.unlock();
+    this.noiseBurst(1100, 0.12, 'bandpass', 0.28);
+    this.tone(440, 0.1, 'sine', 0.1, 0.03);
+  }
+
+  public playDiveRip(isRip: boolean): void {
+    this.unlock();
+    if (isRip) {
+      this.noiseBurst(2200, 0.11, 'bandpass', 0.22);
+      this.tone(698.46, 0.22, 'sine', 0.16, 0.05);
+    } else {
+      this.noiseBurst(540, 0.38, 'lowpass', 0.48);
+    }
+  }
+
   public playChalkBuzzer(topReached: boolean): void {
     if (topReached) {
       this.tone(880, 0.3, 'triangle', 0.22, 0);

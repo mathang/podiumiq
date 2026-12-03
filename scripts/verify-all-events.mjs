@@ -41,6 +41,25 @@ async function debugState(page) {
   return page.evaluate(() => window.__PODIUMIQ_DEBUG__.getState());
 }
 
+async function dismissBriefing(page, shotPath) {
+  await page.waitForSelector('#btn-start-event', { timeout: 10000 });
+  const s = await debugState(page);
+  if (!s.briefingOpen) {
+    throw new Error(`Expected briefingOpen=true on event launch, got ${JSON.stringify(s)}`);
+  }
+  if (shotPath) {
+    await page.screenshot({ path: shotPath });
+  }
+  await page.click('#btn-start-event');
+  await page.waitForTimeout(120);
+}
+
+async function releaseHeldKeys(page) {
+  await page.keyboard.up('KeyA').catch(() => {});
+  await page.keyboard.up('KeyD').catch(() => {});
+  await page.keyboard.up('Space').catch(() => {});
+}
+
 const SCREENSHOT_TARGETS = {
   1: 'verify-w01-sprint.png',
   2: 'verify-w02-slalom.png',
@@ -54,185 +73,268 @@ const SCREENSHOT_TARGETS = {
   12: 'verify-w12-triathlon.png',
 };
 
+const BRIEFING_SHOTS = {
+  5: 'verify-w05-briefing.png',
+  11: 'verify-w11-briefing.png',
+};
+
 async function playWeekEvent(page, week) {
   const startedAt = Date.now();
   await page.click(`.week-pin-card[data-week="${week}"]`);
   await page.waitForSelector('canvas.podium-canvas');
+  await dismissBriefing(
+    page,
+    BRIEFING_SHOTS[week] ? path.join(OUT_DIR, BRIEFING_SHOTS[week]) : null
+  );
 
   let checkedReadingLock = false;
   let capturedActionShot = false;
+  let holdingDiveSpace = false;
+  let holdingFencingAdvance = false;
   let lastActionMs = 0;
   let lastFocusId = null;
 
   const deadlineMs = Date.now() + 260_000;
-  while (Date.now() < deadlineMs) {
-    const s = await debugState(page);
-    if (s.screen !== 'arena') {
-      await page.waitForTimeout(80);
-      continue;
-    }
-
-    if (s.phase === 'finished') {
-      await page.waitForSelector('#res-hub', { timeout: 10000 });
-      if (week === 12) {
-        await page.screenshot({ path: path.join(OUT_DIR, 'verify-w12-results.png') });
+  try {
+    while (Date.now() < deadlineMs) {
+      const s = await debugState(page);
+      if (s.screen !== 'arena') {
+        await page.waitForTimeout(80);
+        continue;
       }
-      await page.click('#res-hub');
-      await page.waitForSelector('.week-pin-card', { timeout: 10000 });
-      const elapsedSec = ((Date.now() - startedAt) / 1000).toFixed(1);
-      console.log(`[W${week}] ${s.event} completed in ${elapsedSec}s`);
-      return;
-    }
 
-    // Handle between-round review modal if open
-    const continueBtn = page.locator('#btn-single-review-continue');
-    if (await continueBtn.isVisible().catch(() => false)) {
-      await continueBtn.click();
-      await page.waitForTimeout(80);
-      continue;
-    }
-
-    if (s.phase === 'focus-reading') {
-      if ((week === 1 || week === 4 || week === 12) && !checkedReadingLock) {
-        const disabledCount = await page.locator('#focus-options-grid button:disabled').count();
-        if (disabledCount !== 4) {
-          throw new Error(`W${week} focus-reading lock expected 4 disabled options, got ${disabledCount}`);
+      if (s.phase === 'finished') {
+        await releaseHeldKeys(page);
+        holdingDiveSpace = false;
+        holdingFencingAdvance = false;
+        await page.waitForSelector('#res-hub', { timeout: 10000 });
+        if (week === 12) {
+          await page.screenshot({ path: path.join(OUT_DIR, 'verify-w12-results.png') });
         }
-        checkedReadingLock = true;
+        await page.click('#res-hub');
+        await page.waitForSelector('.week-pin-card', { timeout: 10000 });
+        const elapsedSec = ((Date.now() - startedAt) / 1000).toFixed(1);
+        console.log(`[W${week}] ${s.event} completed in ${elapsedSec}s`);
+        return;
       }
-      await page.waitForTimeout(60);
-      continue;
-    }
 
-    if (s.phase === 'focus-answering') {
-      if (s.correctOptionId && s.activeQuestionId !== lastFocusId) {
-        lastFocusId = s.activeQuestionId;
-        await page.click(`#focus-options-grid button[data-option-id="${s.correctOptionId}"]`);
-        await page.waitForTimeout(100);
-      } else {
-        await page.waitForTimeout(50);
+      const continueBtn = page.locator('#btn-single-review-continue');
+      if (await continueBtn.isVisible().catch(() => false)) {
+        if (holdingDiveSpace) {
+          await page.keyboard.up('Space');
+          holdingDiveSpace = false;
+        }
+        await continueBtn.click();
+        await page.waitForTimeout(80);
+        continue;
       }
-      continue;
-    }
 
-    const now = Date.now();
-    // Event-specific interactive phase driving + live 3D screenshot capture
-    if (week === 1) {
-      if (s.phase === 'running' && now - lastActionMs > 180) {
-        lastActionMs = now;
-        await page.keyboard.press('Space');
-        if (!capturedActionShot && (s.playerZ ?? 0) > 15) {
-          await page.screenshot({ path: path.join(OUT_DIR, SCREENSHOT_TARGETS[1]) });
-          capturedActionShot = true;
+      if (s.phase === 'focus-reading') {
+        if (holdingFencingAdvance) {
+          await page.keyboard.up('KeyD');
+          holdingFencingAdvance = false;
         }
+        if ((week === 1 || week === 4 || week === 12) && !checkedReadingLock) {
+          const disabledCount = await page.locator('#focus-options-grid button:disabled').count();
+          if (disabledCount !== 4) {
+            throw new Error(`W${week} focus-reading lock expected 4 disabled options, got ${disabledCount}`);
+          }
+          checkedReadingLock = true;
+        }
+        await page.waitForTimeout(60);
+        continue;
       }
-    } else if (week === 2) {
-      if (s.phase === 'paddling') {
-        if (!capturedActionShot && (s.kayakZ ?? 0) > 20) {
-          await page.screenshot({ path: path.join(OUT_DIR, SCREENSHOT_TARGETS[2]) });
-          capturedActionShot = true;
+
+      if (s.phase === 'focus-answering') {
+        if (holdingDiveSpace) {
+          await page.keyboard.up('Space');
+          holdingDiveSpace = false;
         }
-        if (now - lastActionMs > 220) {
+        if (holdingFencingAdvance) {
+          await page.keyboard.up('KeyD');
+          holdingFencingAdvance = false;
+        }
+        await page.keyboard.up('KeyA').catch(() => {});
+        if (s.correctOptionId && s.activeQuestionId !== lastFocusId) {
+          lastFocusId = s.activeQuestionId;
+          await page.click(`#focus-options-grid button[data-option-id="${s.correctOptionId}"]`);
+          await page.waitForTimeout(90);
+        } else {
+          await page.waitForTimeout(50);
+        }
+        continue;
+      }
+
+      const now = Date.now();
+      if (week === 1) {
+        if (s.phase === 'countdown-set' && s.canReactStart) {
+          await page.keyboard.press('Space');
+        } else if (s.phase === 'running' && now - lastActionMs > 180) {
           lastActionMs = now;
           await page.keyboard.press('Space');
+          if (!capturedActionShot && (s.playerZ ?? 0) > 25) {
+            await page.screenshot({ path: path.join(OUT_DIR, SCREENSHOT_TARGETS[1]) });
+            capturedActionShot = true;
+          }
         }
-      }
-    } else if (week === 3) {
-      if (s.phase === 'runway-aim' && now - lastActionMs > 250) {
-        lastActionMs = now;
-        await page.click('#dyn-primary-btn').catch(() => page.keyboard.press('Space'));
-      } else if (s.phase === 'flight' && !capturedActionShot) {
-        await page.waitForTimeout(160);
-        await page.screenshot({ path: path.join(OUT_DIR, SCREENSHOT_TARGETS[3]) });
-        capturedActionShot = true;
-      }
-    } else if (week === 5) {
-      if (s.phase === 'aiming' && now - lastActionMs > 200) {
-        lastActionMs = now;
-        await page.click('#btn-fire-rifle').catch(() => page.keyboard.press('Space'));
-      }
-    } else if (week === 6) {
-      if (s.phase === 'swimming') {
-        if (!capturedActionShot && (s.distanceMetres ?? 0) > 10) {
-          await page.screenshot({ path: path.join(OUT_DIR, SCREENSHOT_TARGETS[6]) });
-          capturedActionShot = true;
+      } else if (week === 2) {
+        if (s.phase === 'paddling') {
+          if (!capturedActionShot && (s.kayakZ ?? 0) > 16) {
+            await page.screenshot({ path: path.join(OUT_DIR, SCREENSHOT_TARGETS[2]) });
+            capturedActionShot = true;
+          }
+          if (now - lastActionMs > 200) {
+            lastActionMs = now;
+            await page.keyboard.press('Space');
+          }
         }
-        if (now - lastActionMs > 220) {
+      } else if (week === 3) {
+        if (s.phase === 'runway-sprint' && now - lastActionMs > 180) {
           lastActionMs = now;
           await page.keyboard.press('Space');
-        }
-      }
-    } else if (week === 7) {
-      if (s.phase === 'cycling') {
-        if (!capturedActionShot && (s.distanceMetres ?? 0) > 35) {
-          await page.screenshot({ path: path.join(OUT_DIR, SCREENSHOT_TARGETS[7]) });
+        } else if (s.phase === 'release-aim') {
+          if ((s.currentAngleDeg ?? 35) >= 32 && (s.currentAngleDeg ?? 35) <= 41) {
+            await page.click('#dyn-primary-btn').catch(() => page.keyboard.press('Space'));
+          }
+        } else if (s.phase === 'flight' && !capturedActionShot) {
+          await page.waitForTimeout(260);
+          await page.screenshot({ path: path.join(OUT_DIR, SCREENSHOT_TARGETS[3]) });
           capturedActionShot = true;
         }
-        if (now - lastActionMs > 450) {
+      } else if (week === 5) {
+        if (s.phase === 'aiming' && now - lastActionMs > 190) {
+          lastActionMs = now;
+          await page.click('#btn-fire-rifle').catch(() => page.keyboard.press('Space'));
+        }
+      } else if (week === 6) {
+        if (s.phase === 'dive-start') {
+          await page.keyboard.press('Space');
+        } else if (s.phase === 'swimming') {
+          if (!capturedActionShot && (s.distanceMetres ?? 0) > 15) {
+            await page.screenshot({ path: path.join(OUT_DIR, SCREENSHOT_TARGETS[6]) });
+            capturedActionShot = true;
+          }
+          if (now - lastActionMs > 200) {
+            lastActionMs = now;
+            await page.keyboard.press('Space');
+          }
+        }
+      } else if (week === 7) {
+        if (s.phase === 'cycling') {
+          if (!capturedActionShot && (s.distanceMetres ?? 0) > 185) {
+            await page.screenshot({ path: path.join(OUT_DIR, SCREENSHOT_TARGETS[7]) });
+            capturedActionShot = true;
+          }
+          if (Math.floor((s.distanceMetres ?? 0) / 55) % 2 === 0) {
+            await page.keyboard.up('KeyD');
+            await page.keyboard.down('KeyA');
+          } else {
+            await page.keyboard.up('KeyA');
+            await page.keyboard.down('KeyD');
+          }
+          if ((s.distanceMetres ?? 0) > 400 && now - lastActionMs > 320) {
+            lastActionMs = now;
+            await page.keyboard.press('Space');
+          }
+        }
+      } else if (week === 8) {
+        if (s.phase === 'choose-load' && now - lastActionMs > 180) {
+          lastActionMs = now;
+          await page.click('#event-controls-bar button[data-weight-id="165"]');
+        } else if (s.phase === 'clean-pull' && now - lastActionMs > 140) {
           lastActionMs = now;
           await page.keyboard.press('Space');
+        } else if (s.phase === 'jerk-balance') {
+          if (!capturedActionShot) {
+            await page.waitForTimeout(160);
+            await page.screenshot({ path: path.join(OUT_DIR, SCREENSHOT_TARGETS[8]) });
+            capturedActionShot = true;
+          }
+          if ((s.balanceError ?? 1) <= (s.lockZoneHalf ?? 0.2) && now - lastActionMs > 180) {
+            lastActionMs = now;
+            await page.keyboard.press('Space');
+          }
         }
-      }
-    } else if (week === 8) {
-      if (s.phase === 'choose-load' && now - lastActionMs > 180) {
-        lastActionMs = now;
-        if (!capturedActionShot) {
-          await page.screenshot({ path: path.join(OUT_DIR, SCREENSHOT_TARGETS[8]) });
-          capturedActionShot = true;
-        }
-        await page.click('#event-controls-bar button[data-weight-id="165"]');
-      } else if (s.phase === 'jerk-balance' && now - lastActionMs > 200) {
-        lastActionMs = now;
-        await page.click('#dyn-primary-btn').catch(() => page.keyboard.press('Space'));
-      }
-    } else if (week === 9) {
-      if (s.phase === 'parry-window' && now - lastActionMs > 150) {
-        lastActionMs = now;
-        if (!capturedActionShot) {
-          await page.screenshot({ path: path.join(OUT_DIR, SCREENSHOT_TARGETS[9]) });
-          capturedActionShot = true;
-        }
-        const targetBtn = s.rivalTargetLine === 'LOW' ? '#dyn-parry-low' : '#dyn-parry-high';
-        await page.click(targetBtn).catch(() => page.keyboard.press('Space'));
-      }
-    } else if (week === 10) {
-      if (s.phase === 'climbing') {
-        if (!capturedActionShot && (s.heightMetres ?? 0) >= 2.0) {
-          await page.screenshot({ path: path.join(OUT_DIR, SCREENSHOT_TARGETS[10]) });
-          capturedActionShot = true;
-        }
-        if (now - lastActionMs > 160) {
+      } else if (week === 9) {
+        if (s.phase === 'piste-footwork') {
+          if (!holdingFencingAdvance) {
+            await page.keyboard.down('KeyD');
+            holdingFencingAdvance = true;
+          }
+          if (now - lastActionMs > 180) {
+            lastActionMs = now;
+            await page.keyboard.press('Space');
+          }
+        } else if (s.phase === 'parry-window' && now - lastActionMs > 140) {
           lastActionMs = now;
-          await page.keyboard.press('Space');
+          if (!capturedActionShot) {
+            await page.waitForTimeout(140);
+            await page.screenshot({ path: path.join(OUT_DIR, SCREENSHOT_TARGETS[9]) });
+            capturedActionShot = true;
+          }
+          const targetBtn = s.rivalTargetLine === 'LOW' ? '#dyn-parry-low' : '#dyn-parry-high';
+          await page.click(targetBtn).catch(() => page.keyboard.press('Space'));
         }
-      }
-    } else if (week === 11) {
-      if (s.phase === 'flight-rip' && now - lastActionMs > 300) {
-        lastActionMs = now;
-        if (!capturedActionShot) {
-          await page.screenshot({ path: path.join(OUT_DIR, SCREENSHOT_TARGETS[11]) });
-          capturedActionShot = true;
-        }
-        await page.click('#dyn-primary-btn').catch(() => page.keyboard.press('Space'));
-      }
-    } else if (week === 12) {
-      if (s.phase === 'racing') {
-        if (!capturedActionShot && (s.distanceMetres ?? 0) > 35) {
-          await page.screenshot({ path: path.join(OUT_DIR, SCREENSHOT_TARGETS[12]) });
-          capturedActionShot = true;
-        }
-        if (now - lastActionMs > 250) {
+      } else if (week === 10) {
+        if (s.phase === 'climbing' && now - lastActionMs > 95) {
           lastActionMs = now;
+          if (!capturedActionShot && (s.heightMetres ?? 0) >= 3.8) {
+            await page.screenshot({ path: path.join(OUT_DIR, SCREENSHOT_TARGETS[10]) });
+            capturedActionShot = true;
+          }
+          if ((s.forearmPumpPct ?? 0) >= 58) {
+            await page.click('#dyn-secondary-btn').catch(() => {});
+          } else {
+            const lane = s.nextHoldLane || 'UP';
+            const btnId = lane === 'LEFT' ? '#dyn-climb-left' : lane === 'RIGHT' ? '#dyn-climb-right' : '#dyn-climb-up';
+            await page.click(btnId).catch(() => {});
+          }
+        }
+      } else if (week === 11) {
+        if (s.phase === 'takeoff-spring') {
           await page.keyboard.press('Space');
+        } else if (s.phase === 'flight-spin') {
+          if (!capturedActionShot && (s.completedSomersaults ?? 0) >= 0.8) {
+            await page.screenshot({ path: path.join(OUT_DIR, SCREENSHOT_TARGETS[11]) });
+            capturedActionShot = true;
+          }
+          const closeTucks = (s.completedSomersaults ?? 0) >= (s.targetSomersaults ?? 1.5) - 0.16;
+          if (!closeTucks) {
+            if (!holdingDiveSpace) {
+              await page.keyboard.down('Space');
+              holdingDiveSpace = true;
+            }
+          } else {
+            if (holdingDiveSpace) {
+              await page.keyboard.up('Space');
+              holdingDiveSpace = false;
+            }
+            if ((s.entryErrorDeg ?? 90) <= 24) {
+              await page.keyboard.press('Space');
+            }
+          }
+        }
+      } else if (week === 12) {
+        if (s.phase === 'racing') {
+          if (!capturedActionShot && (s.distanceMetres ?? 0) > 310) {
+            await page.screenshot({ path: path.join(OUT_DIR, SCREENSHOT_TARGETS[12]) });
+            capturedActionShot = true;
+          }
+          if (now - lastActionMs > 200) {
+            lastActionMs = now;
+            await page.keyboard.press('Space');
+          }
         }
       }
+
+      await page.waitForTimeout(55);
     }
 
-    await page.waitForTimeout(70);
+    const latest = await debugState(page);
+    throw new Error(`Week ${week} timed out; last state: ${JSON.stringify(latest)}`);
+  } finally {
+    await releaseHeldKeys(page);
   }
-
-  const latest = await debugState(page);
-  throw new Error(`Week ${week} timed out; last state: ${JSON.stringify(latest)}`);
 }
 
 async function run() {
@@ -307,12 +409,13 @@ async function run() {
     await page.screenshot({ path: path.join(OUT_DIR, 'verify-full-log-1440.png') });
     await page.click('#log-close');
 
-    // Mobile portrait check (390x844) on Hub & active W1 Sprint
+    // Mobile portrait check (390x844) on Hub + W12 briefing + active Triathlon
     await page.setViewportSize({ width: 390, height: 844 });
     await page.waitForTimeout(200);
     await page.screenshot({ path: path.join(OUT_DIR, 'verify-full-mobile-portrait-hub.png') });
     await page.click('.week-pin-card[data-week="12"]');
     await page.waitForSelector('canvas.podium-canvas');
+    await dismissBriefing(page, path.join(OUT_DIR, 'verify-full-mobile-portrait-briefing.png'));
     await page.waitForTimeout(350);
     await page.screenshot({ path: path.join(OUT_DIR, 'verify-full-mobile-portrait.png') });
 

@@ -6,15 +6,18 @@ import { medalForPoints, scoreJavelinPoints } from './scoring';
 import { clamp, type TimingPresetId } from './timing';
 
 export type JavelinPhase =
+  | 'runway-sprint'
   | 'focus-reading'
   | 'focus-answering'
-  | 'runway-aim'
+  | 'release-aim'
   | 'flight'
+  | 'impact-hold'
   | 'throw-feedback'
   | 'finished';
 
 export interface JavelinThrowRecord {
   readonly attemptNumber: number;
+  readonly isFoul: boolean;
   readonly releaseVelocityMs: number;
   readonly releaseAngleDeg: number;
   readonly sweetMinDeg: number;
@@ -25,24 +28,33 @@ export interface JavelinThrowRecord {
 }
 
 export const JAVELIN_TOTAL_THROWS = 3;
-export const JAVELIN_RUNWAY_LENGTH = 14.0;
+export const JAVELIN_START_Z = -20.0;
+export const JAVELIN_CROSSOVER_Z = -6.5;
+export const JAVELIN_FOUL_LINE_Z = 0.0;
 
 export class JavelinSimulation {
-  public phase: JavelinPhase = 'focus-reading';
+  public phase: JavelinPhase = 'runway-sprint';
   public currentAttempt = 1;
-  public runwayZ = 0;
+  public runwayZ = JAVELIN_START_Z;
+  public approachSpeedMs = 4.2;
+  public cadenceCursor = 0;
+
   public currentAngleDeg = 22;
   public angleDir = 1;
   public releaseVelocityMs = 28.0;
-  public sweetMinDeg = 33;
-  public sweetMaxDeg = 39;
-  public lastQualityLabel = 'FOCUS CHECK';
+  public windMs = 0.4;
+  public sweetMinDeg = 32;
+  public sweetMaxDeg = 40;
+  public lastQualityLabel = 'RUNWAY SPRINT';
 
   public flightElapsedSec = 0;
   public flightDurationSec = 2.0;
-  public javelinPos = { x: 0, y: 1.85, z: 14 };
-  public javelinPitchRad = 0.6;
+  public impactHoldSec = 0;
+  public javelinPos = { x: 0, y: 1.9, z: JAVELIN_START_Z };
+  public javelinPitchRad = 0.5;
   public targetDistanceMetres = 0;
+  public lastThrowFoul = false;
+  public markerFlagsZ: number[] = [];
 
   public readonly throws: JavelinThrowRecord[] = [];
   public readonly focus: FocusQuestionController;
@@ -68,17 +80,38 @@ export class JavelinSimulation {
 
   private startAttempt(num: number): void {
     this.currentAttempt = num;
-    this.runwayZ = 0;
+    this.runwayZ = JAVELIN_START_Z;
+    this.approachSpeedMs = 4.4;
     this.currentAngleDeg = 20;
     this.angleDir = 1;
-    this.javelinPos = { x: 0, y: 1.85, z: 0 };
-    this.focus.openNextPrompt();
-    this.phase = 'focus-reading';
+    this.lastThrowFoul = false;
+    this.lastReview = null;
+    this.javelinPos = { x: 0, y: 1.9, z: JAVELIN_START_Z };
+    this.phase = 'runway-sprint';
+  }
+
+  public driveRunwayStep(): boolean {
+    if (this.phase !== 'runway-sprint') return false;
+    const inGreen = this.cadenceCursor >= 0.58;
+    this.approachSpeedMs = clamp(this.approachSpeedMs + (inGreen ? 1.55 : 0.85), 4.0, 9.8);
+    return true;
   }
 
   public step(realDtSec: number): void {
     const dt = clamp(realDtSec, 0, 0.08);
     if (this.phase === 'finished' || this.phase === 'throw-feedback') return;
+
+    if (this.phase === 'runway-sprint') {
+      this.cadenceCursor = (this.cadenceCursor + dt * 1.9) % 1;
+      this.runwayZ += this.approachSpeedMs * dt;
+      this.javelinPos = { x: 0.28, y: 1.88, z: this.runwayZ };
+      if (this.runwayZ >= JAVELIN_CROSSOVER_Z) {
+        this.runwayZ = JAVELIN_CROSSOVER_Z;
+        this.focus.openNextPrompt();
+        this.phase = 'focus-reading';
+      }
+      return;
+    }
 
     if (this.phase === 'focus-reading' || this.phase === 'focus-answering') {
       const res = this.focus.step(dt);
@@ -87,9 +120,9 @@ export class JavelinSimulation {
       return;
     }
 
-    if (this.phase === 'runway-aim') {
-      this.runwayZ += 4.3 * dt;
-      this.currentAngleDeg += this.angleDir * 44 * dt;
+    if (this.phase === 'release-aim') {
+      this.runwayZ += 2.2 * dt;
+      this.currentAngleDeg += this.angleDir * 52 * dt;
       if (this.currentAngleDeg >= 58) {
         this.currentAngleDeg = 58;
         this.angleDir = -1;
@@ -97,38 +130,40 @@ export class JavelinSimulation {
         this.currentAngleDeg = 16;
         this.angleDir = 1;
       }
-      this.javelinPos = { x: 0, y: 1.85, z: this.runwayZ };
-      if (this.runwayZ >= JAVELIN_RUNWAY_LENGTH) {
-        // Auto-release slightly late with minor velocity drop at the foul arc
-        this.releaseJavelin(true);
+      this.javelinPos = { x: 0.25, y: 1.95, z: this.runwayZ };
+
+      if (this.runwayZ >= JAVELIN_FOUL_LINE_Z) {
+        this.triggerFoul();
       }
       return;
     }
 
     if (this.phase === 'flight') {
       this.flightElapsedSec += dt;
-      const u = clamp(this.flightElapsedSec / Math.max(0.2, this.flightDurationSec), 0, 1);
-      const startZ = JAVELIN_RUNWAY_LENGTH;
-      const endZ = startZ + this.targetDistanceMetres;
-      const maxH = clamp(this.targetDistanceMetres * 0.24, 6, 22);
-      const z = startZ + (endZ - startZ) * u;
-      const y = 1.9 * (1 - u) + 4 * maxH * u * (1 - u);
-      this.javelinPos = { x: 0, y: Math.max(0.15, y), z };
-      this.javelinPitchRad = 0.62 * (1 - 2 * u);
+      const u = clamp(this.flightElapsedSec / this.flightDurationSec, 0, 1);
+      const startZ = Math.min(-0.25, this.runwayZ);
+      const z = startZ + u * this.targetDistanceMetres;
+      const peakH =
+        Math.tan((this.currentAngleDeg * Math.PI) / 180) * this.targetDistanceMetres * 0.25 + 1.9;
+      const y = 1.95 * (1 - u) + Math.max(2.6, peakH) * 4 * u * (1 - u) + 0.14 * u;
+      const nextU = clamp(u + 0.03, 0, 1);
+      const nextPeakZ = startZ + nextU * this.targetDistanceMetres;
+      const nextY = 1.95 * (1 - nextU) + Math.max(2.6, peakH) * 4 * nextU * (1 - nextU) + 0.14 * nextU;
+      this.javelinPitchRad = Math.atan2(nextY - y, Math.max(0.01, nextPeakZ - z));
+      this.javelinPos = { x: 0, y, z };
 
       if (u >= 1) {
-        this.lastThrowRecord = {
-          attemptNumber: this.currentAttempt,
-          releaseVelocityMs: Number(this.releaseVelocityMs.toFixed(1)),
-          releaseAngleDeg: Number(this.currentAngleDeg.toFixed(1)),
-          sweetMinDeg: this.sweetMinDeg,
-          sweetMaxDeg: this.sweetMaxDeg,
-          inSweetSpot:
-            this.currentAngleDeg >= this.sweetMinDeg && this.currentAngleDeg <= this.sweetMaxDeg,
-          distanceMetres: this.targetDistanceMetres,
-          review: this.lastReview!,
-        };
-        this.throws.push(this.lastThrowRecord);
+        this.recordCompletedThrow(false);
+        this.markerFlagsZ.push(this.targetDistanceMetres);
+        this.impactHoldSec = 0.85;
+        this.phase = 'impact-hold';
+      }
+      return;
+    }
+
+    if (this.phase === 'impact-hold') {
+      this.impactHoldSec -= dt;
+      if (this.impactHoldSec <= 0) {
         this.phase = 'throw-feedback';
       }
     }
@@ -144,39 +179,72 @@ export class JavelinSimulation {
 
   private applyFocusResolution(res: FocusResolutionResult): void {
     this.lastReview = res.review;
+    const speedBonus = clamp((this.approachSpeedMs - 4.4) / 5.4, 0, 1) * 3.0;
     if (res.isFast) {
-      this.releaseVelocityMs = 30.2;
+      this.releaseVelocityMs = 27.6 + speedBonus;
+      this.windMs = 0.6;
       this.sweetMinDeg = 32;
       this.sweetMaxDeg = 40;
-      this.lastQualityLabel = 'OPTIMAL RUNWAY · WIDE 32°–40° ARC';
+      this.lastQualityLabel = 'OPTIMAL CROSSOVER · WIDE 32°–40° ARC';
     } else if (res.isCorrect) {
-      this.releaseVelocityMs = 27.6;
+      this.releaseVelocityMs = 25.4 + speedBonus * 0.85;
+      this.windMs = 0.0;
       this.sweetMinDeg = 34;
       this.sweetMaxDeg = 38;
-      this.lastQualityLabel = 'STEADY RUNWAY · 34°–38° ARC';
+      this.lastQualityLabel = 'STEADY APPROACH · 34°–38° ARC';
     } else {
-      this.releaseVelocityMs = 24.1;
+      this.releaseVelocityMs = 22.8 + speedBonus * 0.6;
+      this.windMs = -2.4;
       this.sweetMinDeg = 35.5;
-      this.sweetMaxDeg = 36.8;
-      this.lastQualityLabel = 'RUSHED APPROACH · NARROW ARC';
+      this.sweetMaxDeg = 37.0;
+      this.lastQualityLabel = 'HEADWIND DRAG · NARROW RELEASE';
     }
-    this.phase = 'runway-aim';
+    this.phase = 'release-aim';
   }
 
-  public releaseJavelin(lateAuto = false): boolean {
-    if (this.phase !== 'runway-aim') return false;
+  public releaseJavelin(): boolean {
+    if (this.phase !== 'release-aim') return false;
     const rad = (this.currentAngleDeg * Math.PI) / 180;
-    const vEff = lateAuto ? this.releaseVelocityMs * 0.90 : this.releaseVelocityMs;
+    const vEff = this.releaseVelocityMs + this.windMs * 0.55;
     const inSweet =
       this.currentAngleDeg >= this.sweetMinDeg && this.currentAngleDeg <= this.sweetMaxDeg;
     const aeroBonus = inSweet ? 1.07 : Math.max(0.76, 1 - Math.abs(this.currentAngleDeg - 36) * 0.012);
     const g = 9.81;
     const rawRange = ((vEff * vEff * Math.sin(2 * rad)) / g) * aeroBonus;
-    this.targetDistanceMetres = Number(clamp(rawRange, 28, 93.5).toFixed(2));
+    this.targetDistanceMetres = Number(clamp(rawRange, 28, 94.2).toFixed(2));
     this.flightElapsedSec = 0;
-    this.flightDurationSec = clamp(this.targetDistanceMetres / 36, 1.35, 2.45);
+    this.flightDurationSec = clamp(this.targetDistanceMetres / 36, 1.35, 2.4);
+    this.lastThrowFoul = false;
     this.phase = 'flight';
     return true;
+  }
+
+  private triggerFoul(): void {
+    this.targetDistanceMetres = 0;
+    this.lastThrowFoul = true;
+    this.recordCompletedThrow(true);
+    this.impactHoldSec = 0.85;
+    this.phase = 'impact-hold';
+  }
+
+  private recordCompletedThrow(isFoul: boolean): void {
+    const inSweet =
+      !isFoul &&
+      this.currentAngleDeg >= this.sweetMinDeg &&
+      this.currentAngleDeg <= this.sweetMaxDeg;
+    const rec: JavelinThrowRecord = {
+      attemptNumber: this.currentAttempt,
+      isFoul,
+      releaseVelocityMs: Number(this.releaseVelocityMs.toFixed(1)),
+      releaseAngleDeg: Number(this.currentAngleDeg.toFixed(1)),
+      sweetMinDeg: this.sweetMinDeg,
+      sweetMaxDeg: this.sweetMaxDeg,
+      inSweetSpot: inSweet,
+      distanceMetres: isFoul ? 0 : this.targetDistanceMetres,
+      review: this.lastReview!,
+    };
+    this.throws.push(rec);
+    this.lastThrowRecord = rec;
   }
 
   public continueAfterThrow(): void {

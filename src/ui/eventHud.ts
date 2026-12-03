@@ -5,6 +5,7 @@ import type { ShootingSimulation } from '../shared/rules/shootingPhysics';
 export interface HudActionCallbacks {
   onSelectOption: (optionId: string) => void;
   onPrimary: () => void;
+  onPrimaryHoldChange?: (held: boolean) => void;
   onSecondary: () => void;
   onCustom: (actionId: string) => void;
   onSteerChange: (steerX: number) => void;
@@ -14,7 +15,16 @@ export class EventHudController {
   private lastQuestionId: string | null = null;
   private lastControlsSignature = '';
   private lastShotSvgCount = -1;
+  private currentOnSelectOption: (optionId: string) => void = () => {};
+  private activeCallbacks: HudActionCallbacks = {
+    onSelectOption: () => {},
+    onPrimary: () => {},
+    onSecondary: () => {},
+    onCustom: () => {},
+    onSteerChange: () => {},
+  };
   private diopterCanvas = document.getElementById('diopter-overlay') as HTMLCanvasElement;
+  private tacticalCanvas = document.getElementById('tactical-overlay') as HTMLCanvasElement;
 
   public reset(): void {
     this.lastQuestionId = null;
@@ -29,6 +39,29 @@ export class EventHudController {
     document.getElementById('shooting-touch-bar')!.classList.add('hidden');
     document.getElementById('shooting-telemetry-stack')!.classList.add('hidden');
     this.diopterCanvas.classList.add('hidden');
+    this.tacticalCanvas.classList.add('hidden');
+  }
+
+  public syncTacticalOverlay(
+    renderer?: (ctx: CanvasRenderingContext2D, width: number, height: number) => void
+  ): void {
+    if (!renderer) {
+      this.tacticalCanvas.classList.add('hidden');
+      return;
+    }
+    this.tacticalCanvas.classList.remove('hidden');
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    const w = this.tacticalCanvas.clientWidth || window.innerWidth;
+    const h = this.tacticalCanvas.clientHeight || window.innerHeight;
+    if (this.tacticalCanvas.width !== Math.round(w * dpr) || this.tacticalCanvas.height !== Math.round(h * dpr)) {
+      this.tacticalCanvas.width = Math.round(w * dpr);
+      this.tacticalCanvas.height = Math.round(h * dpr);
+    }
+    const ctx = this.tacticalCanvas.getContext('2d');
+    if (!ctx) return;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    ctx.clearRect(0, 0, w, h);
+    renderer(ctx, w, h);
   }
 
   public sync(
@@ -36,6 +69,7 @@ export class EventHudController {
     shootingSim: ShootingSimulation | null,
     callbacks: HudActionCallbacks
   ): void {
+    this.activeCallbacks = callbacks;
     document.getElementById('hud-event-title')!.textContent = snap.eventTitle;
     document.getElementById('hud-week-pill')!.textContent = snap.weekPill;
     document.getElementById('hud-clock')!.textContent = snap.clockText;
@@ -128,6 +162,7 @@ export class EventHudController {
       r: cfg.rightLabel,
       c: cfg.customOptions,
     });
+    void callbacks;
 
     if (sig !== this.lastControlsSignature) {
       this.lastControlsSignature = sig;
@@ -144,7 +179,42 @@ export class EventHudController {
           </div>
           <button type="button" class="action-trigger-btn" id="dyn-primary-btn">${cfg.primaryLabel ?? 'ACTION [SPACE]'}</button>
         `;
-        bar.querySelector<HTMLButtonElement>('#dyn-primary-btn')!.onclick = callbacks.onPrimary;
+        const pBtn = bar.querySelector<HTMLButtonElement>('#dyn-primary-btn')!;
+        pBtn.onclick = () => this.activeCallbacks.onPrimary();
+        pBtn.addEventListener('pointerdown', () => this.activeCallbacks.onPrimaryHoldChange?.(true));
+        pBtn.addEventListener('pointerup', () => this.activeCallbacks.onPrimaryHoldChange?.(false));
+        pBtn.addEventListener('pointerleave', () => this.activeCallbacks.onPrimaryHoldChange?.(false));
+        pBtn.addEventListener('pointercancel', () => this.activeCallbacks.onPrimaryHoldChange?.(false));
+      } else if (cfg.mode === 'fencing-footwork') {
+        bar.innerHTML = `
+          <div class="steer-pad-row">
+            <button type="button" class="action-trigger-btn secondary" id="dyn-left-btn">${cfg.leftLabel ?? 'RETREAT [A]'}</button>
+            <button type="button" class="action-trigger-btn secondary" id="dyn-right-btn">${cfg.rightLabel ?? 'ADVANCE [D]'}</button>
+          </div>
+          <button type="button" class="action-trigger-btn" id="dyn-primary-btn">${cfg.primaryLabel ?? 'LUNGE! [SPACE]'}</button>
+        `;
+        const leftBtn = bar.querySelector<HTMLButtonElement>('#dyn-left-btn')!;
+        const rightBtn = bar.querySelector<HTMLButtonElement>('#dyn-right-btn')!;
+        leftBtn.addEventListener('pointerdown', () => this.activeCallbacks.onSteerChange(-1));
+        leftBtn.addEventListener('pointerup', () => this.activeCallbacks.onSteerChange(0));
+        leftBtn.addEventListener('pointerleave', () => this.activeCallbacks.onSteerChange(0));
+        rightBtn.addEventListener('pointerdown', () => this.activeCallbacks.onSteerChange(1));
+        rightBtn.addEventListener('pointerup', () => this.activeCallbacks.onSteerChange(0));
+        rightBtn.addEventListener('pointerleave', () => this.activeCallbacks.onSteerChange(0));
+        bar.querySelector<HTMLButtonElement>('#dyn-primary-btn')!.onclick = () => this.activeCallbacks.onPrimary();
+      } else if (cfg.mode === 'climb-holds') {
+        bar.innerHTML = `
+          <div class="steer-pad-row">
+            <button type="button" class="action-trigger-btn secondary" id="dyn-climb-left">HOLD LEFT [A]</button>
+            <button type="button" class="action-trigger-btn" id="dyn-climb-up">REACH UP [W]</button>
+            <button type="button" class="action-trigger-btn secondary" id="dyn-climb-right">HOLD RIGHT [D]</button>
+          </div>
+          <button type="button" class="action-trigger-btn secondary" id="dyn-secondary-btn">${cfg.secondaryLabel ?? 'CHALK [SHIFT]'}</button>
+        `;
+        bar.querySelector<HTMLButtonElement>('#dyn-climb-left')!.onclick = () => this.activeCallbacks.onCustom('LEFT');
+        bar.querySelector<HTMLButtonElement>('#dyn-climb-up')!.onclick = () => this.activeCallbacks.onCustom('UP');
+        bar.querySelector<HTMLButtonElement>('#dyn-climb-right')!.onclick = () => this.activeCallbacks.onCustom('RIGHT');
+        bar.querySelector<HTMLButtonElement>('#dyn-secondary-btn')!.onclick = () => this.activeCallbacks.onSecondary();
       } else if (cfg.mode === 'steer-boost') {
         bar.innerHTML = `
           <div class="steer-pad-row">
@@ -155,13 +225,13 @@ export class EventHudController {
         `;
         const leftBtn = bar.querySelector<HTMLButtonElement>('#dyn-left-btn')!;
         const rightBtn = bar.querySelector<HTMLButtonElement>('#dyn-right-btn')!;
-        leftBtn.addEventListener('pointerdown', () => callbacks.onSteerChange(-1));
-        leftBtn.addEventListener('pointerup', () => callbacks.onSteerChange(0));
-        leftBtn.addEventListener('pointerleave', () => callbacks.onSteerChange(0));
-        rightBtn.addEventListener('pointerdown', () => callbacks.onSteerChange(1));
-        rightBtn.addEventListener('pointerup', () => callbacks.onSteerChange(0));
-        rightBtn.addEventListener('pointerleave', () => callbacks.onSteerChange(0));
-        bar.querySelector<HTMLButtonElement>('#dyn-primary-btn')!.onclick = callbacks.onPrimary;
+        leftBtn.addEventListener('pointerdown', () => this.activeCallbacks.onSteerChange(-1));
+        leftBtn.addEventListener('pointerup', () => this.activeCallbacks.onSteerChange(0));
+        leftBtn.addEventListener('pointerleave', () => this.activeCallbacks.onSteerChange(0));
+        rightBtn.addEventListener('pointerdown', () => this.activeCallbacks.onSteerChange(1));
+        rightBtn.addEventListener('pointerup', () => this.activeCallbacks.onSteerChange(0));
+        rightBtn.addEventListener('pointerleave', () => this.activeCallbacks.onSteerChange(0));
+        bar.querySelector<HTMLButtonElement>('#dyn-primary-btn')!.onclick = () => this.activeCallbacks.onPrimary();
       } else if (cfg.mode === 'parry-duel') {
         bar.innerHTML = `
           <div class="steer-pad-row">
@@ -170,17 +240,17 @@ export class EventHudController {
           </div>
           ${cfg.primaryLabel ? `<button type="button" class="action-trigger-btn" id="dyn-primary-btn">${cfg.primaryLabel}</button>` : ''}
         `;
-        bar.querySelector<HTMLButtonElement>('#dyn-parry-high')!.onclick = () => callbacks.onCustom('HIGH');
-        bar.querySelector<HTMLButtonElement>('#dyn-parry-low')!.onclick = () => callbacks.onCustom('LOW');
+        bar.querySelector<HTMLButtonElement>('#dyn-parry-high')!.onclick = () => this.activeCallbacks.onCustom('HIGH');
+        bar.querySelector<HTMLButtonElement>('#dyn-parry-low')!.onclick = () => this.activeCallbacks.onCustom('LOW');
         const pb = bar.querySelector<HTMLButtonElement>('#dyn-primary-btn');
-        if (pb) pb.onclick = callbacks.onPrimary;
+        if (pb) pb.onclick = () => this.activeCallbacks.onPrimary();
       } else if (cfg.mode === 'chalk-climb') {
         bar.innerHTML = `
           <button type="button" class="action-trigger-btn secondary" id="dyn-secondary-btn">${cfg.secondaryLabel ?? 'CHALK [SHIFT]'}</button>
           <button type="button" class="action-trigger-btn" id="dyn-primary-btn">${cfg.primaryLabel ?? 'CLIMB [SPACE]'}</button>
         `;
-        bar.querySelector<HTMLButtonElement>('#dyn-secondary-btn')!.onclick = callbacks.onSecondary;
-        bar.querySelector<HTMLButtonElement>('#dyn-primary-btn')!.onclick = callbacks.onPrimary;
+        bar.querySelector<HTMLButtonElement>('#dyn-secondary-btn')!.onclick = () => this.activeCallbacks.onSecondary();
+        bar.querySelector<HTMLButtonElement>('#dyn-primary-btn')!.onclick = () => this.activeCallbacks.onPrimary();
       } else if (cfg.mode === 'weight-select' && cfg.customOptions) {
         bar.innerHTML = `<div class="weight-select-row">${cfg.customOptions
           .map(
@@ -189,7 +259,7 @@ export class EventHudController {
           )
           .join('')}</div>`;
         bar.querySelectorAll<HTMLButtonElement>('button[data-weight-id]').forEach((b) => {
-          b.onclick = () => callbacks.onCustom(b.dataset.weightId!);
+          b.onclick = () => this.activeCallbacks.onCustom(b.dataset.weightId!);
         });
       }
     }
@@ -371,6 +441,7 @@ export class EventHudController {
     pacePercent: number,
     onSelectOption: (optionId: string) => void
   ): void {
+    this.currentOnSelectOption = onSelectOption;
     const dock = document.getElementById('focus-question-dock')!;
     dock.classList.remove('hidden');
 
@@ -414,7 +485,7 @@ export class EventHudController {
         btn.dataset.optionId = opt.id;
         btn.dataset.optionIndex = String(idx + 1);
         btn.innerHTML = `<span class="opt-key">${letters[idx]}</span><span>${opt.text}</span>`;
-        btn.onclick = () => onSelectOption(opt.id);
+        btn.onclick = () => this.currentOnSelectOption(opt.id);
         grid.appendChild(btn);
       });
     }

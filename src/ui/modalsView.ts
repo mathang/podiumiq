@@ -24,6 +24,7 @@ export function showModalHtml(html: string): HTMLElement {
   const backdrop = document.getElementById('modal-backdrop') as HTMLElement;
   const panel = document.getElementById('modal-panel') as HTMLElement;
   panel.innerHTML = html;
+  panel.scrollTop = 0;
   backdrop.classList.remove('hidden');
   return panel;
 }

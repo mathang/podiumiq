@@ -11,6 +11,7 @@ export interface LiveEventInput {
   readonly steerX: number;
   readonly steerY: number;
   readonly breathHeld: boolean;
+  readonly primaryHeld?: boolean;
 }
 
 export interface EventVerdictToast {
@@ -26,7 +27,16 @@ export interface EventGaugeConfig {
 }
 
 export interface EventActionControlsConfig {
-  readonly mode: 'none' | 'primary-cadence' | 'steer-boost' | 'parry-duel' | 'weight-select' | 'aim-fire' | 'chalk-climb';
+  readonly mode:
+    | 'none'
+    | 'primary-cadence'
+    | 'steer-boost'
+    | 'parry-duel'
+    | 'fencing-footwork'
+    | 'climb-holds'
+    | 'weight-select'
+    | 'aim-fire'
+    | 'chalk-climb';
   readonly primaryLabel?: string;
   readonly secondaryLabel?: string;
   readonly leftLabel?: string;
@@ -102,6 +112,7 @@ export interface EventRuntimeController {
   readonly cameraNames: readonly string[];
   step(dtSec: number, input: LiveEventInput, cameraIndex: number, reducedMotion: boolean): void;
   getHudSnapshot(): EventHudSnapshot;
+  renderTacticalOverlay?(ctx: CanvasRenderingContext2D, width: number, height: number): void;
   submitAnswer(optionId: string): void;
   triggerPrimaryAction(): void;
   triggerSecondaryAction?(): void;

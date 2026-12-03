@@ -15,6 +15,7 @@ import {
   switchActiveCourse,
 } from './shared/storage/progressStore';
 import { EventHudController } from './ui/eventHud';
+import { hideEventBriefing, showEventBriefing } from './ui/briefingView';
 import { renderHub } from './ui/hubView';
 import {
   closeModal,
@@ -33,6 +34,7 @@ class PodiumIQApp {
   private runtime: EventRuntimeController | null = null;
   private activeWeek = 4;
   private paused = false;
+  private briefingOpen = false;
   private launching = false;
   private rafId = 0;
   private lastFrameMs = 0;
@@ -40,10 +42,11 @@ class PodiumIQApp {
   private recordedCompletion = false;
 
   // Input states
-  private keys = { left: false, right: false, up: false, down: false, breath: false };
+  private keys = { left: false, right: false, up: false, down: false, breath: false, space: false };
   private pointerAim = { active: false, x: 0, y: 0 };
   private touchSteerX = 0;
   private touchBreath = false;
+  private touchPrimaryHeld = false;
 
   constructor() {
     this.progress = loadProgress();
@@ -113,10 +116,13 @@ class PodiumIQApp {
     this.runtime = null;
     this.host?.clearScene();
     this.hud.reset();
+    hideEventBriefing();
     this.paused = false;
+    this.briefingOpen = false;
     this.activePauseModalTag = '';
     this.recordedCompletion = false;
     this.touchSteerX = 0;
+    this.touchPrimaryHeld = false;
   }
 
   public async startEvent(eventId: EventId, week: number): Promise<void> {
@@ -151,6 +157,30 @@ class PodiumIQApp {
         },
       });
 
+      this.briefingOpen = true;
+      const spec = getEventByWeek(week);
+      const topic = this.progress.activeCourse === 'SPX100' ? spec.spx100Topic : spec.spx101Topic;
+      this.runtime.step(
+        0,
+        { steerX: 0, steerY: 0, breathHeld: false, primaryHeld: false },
+        this.progress.settings.cameraIndex,
+        true
+      );
+      const initSnap = this.runtime.getHudSnapshot();
+      this.hud.sync(initSnap, null, {
+        onSelectOption: () => {},
+        onPrimary: () => {},
+        onSecondary: () => {},
+        onCustom: () => {},
+        onSteerChange: () => {},
+      });
+      showEventBriefing(spec, this.progress.activeCourse, topic, () => {
+        this.sound.unlock();
+        this.hud.reset();
+        this.briefingOpen = false;
+        this.lastFrameMs = performance.now();
+      });
+
       this.updateTopButtons();
       this.lastFrameMs = performance.now();
       this.rafId = requestAnimationFrame((t) => this.tick(t));
@@ -172,7 +202,7 @@ class PodiumIQApp {
     const dtSec = Math.min(0.1, Math.max(0.001, (nowMs - this.lastFrameMs) / 1000));
     this.lastFrameMs = nowMs;
 
-    if (this.runtime && !this.paused) {
+    if (this.runtime && !this.paused && !this.briefingOpen) {
       const steerX =
         (this.keys.right ? 1 : 0) -
         (this.keys.left ? 1 : 0) +
@@ -183,10 +213,11 @@ class PodiumIQApp {
         (this.keys.down ? 1 : 0) +
         (this.pointerAim.active ? this.pointerAim.y : 0);
       const breathHeld = this.keys.breath || this.touchBreath;
+      const primaryHeld = this.keys.space || this.touchPrimaryHeld;
 
       this.runtime.step(
         dtSec,
-        { steerX, steerY, breathHeld },
+        { steerX, steerY, breathHeld, primaryHeld },
         this.progress.settings.cameraIndex,
         this.progress.settings.reducedMotion
       );
@@ -200,12 +231,20 @@ class PodiumIQApp {
       this.hud.sync(snap, shootingSim, {
         onSelectOption: (optId) => this.runtime?.submitAnswer(optId),
         onPrimary: () => this.runtime?.triggerPrimaryAction(),
+        onPrimaryHoldChange: (held) => {
+          this.touchPrimaryHeld = held;
+        },
         onSecondary: () => this.runtime?.triggerSecondaryAction?.(),
         onCustom: (actionId) => this.runtime?.selectCustomControl?.(actionId),
         onSteerChange: (val) => {
           this.touchSteerX = val;
         },
       });
+      this.hud.syncTacticalOverlay(
+        this.runtime.renderTacticalOverlay
+          ? (ctx, w, h) => this.runtime?.renderTacticalOverlay?.(ctx, w, h)
+          : undefined
+      );
 
       if (snap.betweenRoundReview) {
         const tag = `${snap.betweenRoundReview.title}:${snap.betweenRoundReview.review.questionId}`;
@@ -254,6 +293,8 @@ class PodiumIQApp {
           onHub: () => this.showHub(),
         });
       }
+    } else if (this.runtime && this.briefingOpen) {
+      this.host?.render();
     }
 
     if (this.runtime) {
@@ -345,6 +386,14 @@ class PodiumIQApp {
         return;
       }
 
+      if (this.briefingOpen) {
+        if (e.code === 'Space' || e.code === 'Enter') {
+          e.preventDefault();
+          document.getElementById('btn-start-event')?.click();
+        }
+        return;
+      }
+
       if (!this.runtime || this.paused) return;
 
       const snap = this.runtime.getHudSnapshot();
@@ -366,12 +415,18 @@ class PodiumIQApp {
       }
       if (e.code === 'Space') {
         e.preventDefault();
+        this.keys.space = true;
         this.runtime.triggerPrimaryAction();
         return;
       }
       if ((e.code === 'ShiftLeft' || e.code === 'ShiftRight') && this.runtime.eventId === 'sport-climbing') {
         this.runtime.triggerSecondaryAction?.();
         return;
+      }
+      if (this.runtime.eventId === 'sport-climbing' && snap.phase === 'climbing') {
+        if (e.code === 'KeyA' || e.code === 'ArrowLeft') this.runtime.selectCustomControl?.('LEFT');
+        if (e.code === 'KeyW' || e.code === 'ArrowUp') this.runtime.selectCustomControl?.('UP');
+        if (e.code === 'KeyD' || e.code === 'ArrowRight') this.runtime.selectCustomControl?.('RIGHT');
       }
       if (this.runtime.eventId === 'epee-fencing' && snap.phase === 'parry-window') {
         if (e.code === 'KeyW' || e.code === 'ArrowUp') this.runtime.selectCustomControl?.('HIGH');
@@ -386,6 +441,7 @@ class PodiumIQApp {
     });
 
     window.addEventListener('keyup', (e) => {
+      if (e.code === 'Space') this.keys.space = false;
       if (e.code === 'ShiftLeft' || e.code === 'ShiftRight') this.keys.breath = false;
       if (e.code === 'ArrowLeft' || e.code === 'KeyA') this.keys.left = false;
       if (e.code === 'ArrowRight' || e.code === 'KeyD') this.keys.right = false;
@@ -400,7 +456,7 @@ class PodiumIQApp {
         if (!this.runtime) {
           return { screen: 'hub', activeCourse: this.progress.activeCourse };
         }
-        return this.runtime.getDebugState();
+        return { ...this.runtime.getDebugState(), briefingOpen: this.briefingOpen };
       },
     };
   }

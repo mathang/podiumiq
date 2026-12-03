@@ -11,7 +11,22 @@ export type AthletePoseMode =
   | 'hurdle-snap'
   | 'hurdle-clear'
   | 'hurdle-crash'
-  | 'finished';
+  | 'finished'
+  | 'fencing-guard'
+  | 'fencing-lunge'
+  | 'fencing-parry'
+  | 'javelin-windup'
+  | 'javelin-throw'
+  | 'climbing-reach'
+  | 'diving-poise'
+  | 'diving-tuck'
+  | 'diving-rip'
+  | 'weightlift-setup'
+  | 'weightlift-clean'
+  | 'weightlift-overhead'
+  | 'swimming-crawl'
+  | 'cycling-aero'
+  | 'kayak-paddle';
 
 export interface AthleteAppearanceOptions {
   modelId: AthleteModelId;
@@ -110,6 +125,37 @@ export class TrackAthlete3D {
   private ownedMaterials: THREE.Material[] = [];
   private disposed = false;
   private sprintTime = 0;
+  private pendingAttachments: Array<{
+    boneName: string;
+    object: THREE.Object3D;
+    localPos?: THREE.Vector3;
+    localRot?: THREE.Euler;
+  }> = [];
+
+  public attachToBone(
+    boneName: string,
+    object: THREE.Object3D,
+    localPos?: THREE.Vector3,
+    localRot?: THREE.Euler
+  ): void {
+    const entry = this.bones.get(boneName);
+    if (entry) {
+      if (localPos) object.position.copy(localPos);
+      if (localRot) object.rotation.copy(localRot);
+      entry.bone.add(object);
+      return;
+    }
+    // Keep visible on root/fallback until GLB bones resolve, then reparent onto exact bone
+    this.pendingAttachments.push({ boneName, object, localPos, localRot });
+    this.fallback.add(object);
+    if (boneName === 'Head') object.position.set(0, 1.56, 0.04);
+    else if (boneName === 'hand_r') object.position.set(0.32, 1.05, 0.35);
+    else object.position.set(0, 1.1, 0.25);
+  }
+
+  public setShadowVisible(visible: boolean): void {
+    this.shadowDisc.visible = visible;
+  }
 
   constructor(private readonly opts: AthleteAppearanceOptions) {
     this.jerseyCanvas.width = 512;
@@ -220,6 +266,18 @@ export class TrackAthlete3D {
         this.root.remove(this.fallback);
         this.root.add(avatar);
 
+        for (const att of this.pendingAttachments) {
+          const target = this.bones.get(att.boneName)?.bone;
+          if (target) {
+            att.object.position.copy(att.localPos ?? new THREE.Vector3(0, 0, 0));
+            if (att.localRot) att.object.rotation.copy(att.localRot);
+            target.add(att.object);
+          } else {
+            this.root.add(att.object);
+          }
+        }
+        this.pendingAttachments.length = 0;
+
         this.mixer = new THREE.AnimationMixer(avatar);
         const sprintClip =
           gltf.animations.find((a) => a.name === 'court_sprint') ??
@@ -305,9 +363,14 @@ export class TrackAthlete3D {
     mode: AthletePoseMode;
     flightFraction?: number;
     dipProgress?: number;
+    armPhase?: number;
+    rotationY?: number;
     dtSec: number;
   }): void {
     this.root.position.set(params.x, 0, params.z);
+    if (params.rotationY !== undefined) {
+      this.root.rotation.y = params.rotationY;
+    }
 
     // Shadow shrinks & softens smoothly as athlete rises over hurdles
     const heightNorm = clamp(params.y / 1.35, 0, 1);
@@ -425,7 +488,232 @@ export class TrackAthlete3D {
       this.rotateBone('upperarm_r', -0.80 * stumble, 0, 0.55 * stumble);
       this.rotateBone('thigh_r', -0.55 * stumble, 0, 0);
       this.rotateBone('calf_r', 0.95 * stumble, 0, 0);
+      return;
     }
+
+    const ap = params.armPhase ?? 0;
+
+    if (params.mode === 'fencing-guard' || params.mode === 'fencing-lunge' || params.mode === 'fencing-parry') {
+      this.resetAdditiveBones();
+      if (this.idleAction) {
+        this.idleAction.paused = false;
+        this.idleAction.weight = 1;
+        this.sprintAction && (this.sprintAction.weight = 0);
+        this.mixer.update(0);
+        this.idleAction.paused = true;
+      }
+      const lungeAmt = params.mode === 'fencing-lunge' ? 1.0 : 0.0;
+      const isLow = params.mode === 'fencing-parry' && (params.flightFraction ?? 0) < 0.5;
+      // En-garde bend & fencing lunge geometry in character-root frame (+Z forward, -X right arm, +X left arm)
+      this.rotateBoneChar('spine_01', 0.14 + lungeAmt * 0.24, -0.25, 0);
+      this.rotateBoneChar('thigh_r', -0.52 - lungeAmt * 0.58, 0, 0.12);
+      this.rotateBoneChar('calf_r', 0.64 - lungeAmt * 0.16, 0, 0);
+      this.rotateBoneChar('thigh_l', 0.34 + lungeAmt * 0.45, 0, -0.14);
+      this.rotateBoneChar('calf_l', 0.38 - lungeAmt * 0.2, 0, 0);
+      // Right weapon arm aimed forward (+Z): rotate -X arm around +Y by +1.25 rad
+      this.rotateBoneChar('upperarm_r', 0, 1.32, isLow ? 0.36 : -0.12);
+      this.rotateBoneChar('lowerarm_r', lungeAmt > 0.5 ? 0 : -0.45, 0, 0);
+      // Left rear balance arm curled gracefully behind
+      this.rotateBoneChar('upperarm_l', 0, -0.55, -0.35);
+      this.rotateBoneChar('lowerarm_l', -1.25, 0, 0);
+      return;
+    }
+
+    if (params.mode === 'javelin-windup' || params.mode === 'javelin-throw') {
+      const u = clamp(params.flightFraction ?? 0.5, 0, 1);
+      if (params.mode === 'javelin-windup') {
+        this.rotateBoneChar('spine_01', -0.12, -0.35, 0);
+        // Throwing right arm drawn back over shoulder, left lead arm pointing toward target (+Z)
+        this.rotateBoneChar('upperarm_r', 0, -0.85, -0.55);
+        this.rotateBoneChar('lowerarm_r', -0.3, 0, 0);
+        this.rotateBoneChar('upperarm_l', 0, -1.2, -0.2);
+      } else {
+        const follow = Math.sin(u * Math.PI * 0.7);
+        this.rotateBoneChar('spine_01', 0.38 * follow, 0.3 * follow, 0);
+        this.rotateBoneChar('upperarm_r', 0, 1.45 * follow, -0.85 * follow);
+        this.rotateBoneChar('upperarm_l', 0, 0.4 * follow, -0.95);
+      }
+      return;
+    }
+
+    if (params.mode === 'climbing-reach') {
+      this.resetAdditiveBones();
+      if (this.idleAction) {
+        this.idleAction.paused = false;
+        this.idleAction.weight = 1;
+        this.sprintAction && (this.sprintAction.weight = 0);
+        this.mixer.update(0);
+        this.idleAction.paused = true;
+      }
+      const reachWave = Math.sin(ap * Math.PI * 2);
+      const biasX = clamp(params.dipProgress ?? 0, -1, 1);
+      this.rotateBoneChar('spine_01', -0.08, biasX * 0.22, biasX * 0.14);
+      // Arms raised overhead reaching up (+Y / +Z)
+      this.rotateBoneChar('upperarm_l', -0.25, -0.75, 1.1 + reachWave * 0.28);
+      this.rotateBoneChar('lowerarm_l', -0.55 + reachWave * 0.3, 0, 0);
+      this.rotateBoneChar('upperarm_r', -0.25, 0.75, -1.1 - reachWave * 0.28);
+      this.rotateBoneChar('lowerarm_r', -0.55 - reachWave * 0.3, 0, 0);
+      this.rotateBoneChar('thigh_l', -0.75 + reachWave * 0.32, 0, 0.18);
+      this.rotateBoneChar('calf_l', 1.15 - reachWave * 0.3, 0, 0);
+      this.rotateBoneChar('thigh_r', -0.75 - reachWave * 0.32, 0, -0.18);
+      this.rotateBoneChar('calf_r', 1.15 + reachWave * 0.3, 0, 0);
+      return;
+    }
+
+    if (params.mode === 'diving-poise' || params.mode === 'diving-tuck' || params.mode === 'diving-rip') {
+      this.resetAdditiveBones();
+      if (this.idleAction) {
+        this.idleAction.paused = false;
+        this.idleAction.weight = 1;
+        this.sprintAction && (this.sprintAction.weight = 0);
+        this.mixer.update(0);
+        this.idleAction.paused = true;
+      }
+      if (params.mode === 'diving-poise') {
+        this.rotateBoneChar('upperarm_l', -2.95, 0, 0.14);
+        this.rotateBoneChar('upperarm_r', -2.95, 0, -0.14);
+      } else if (params.mode === 'diving-tuck') {
+        this.rotateBoneChar('spine_01', 0.62, 0, 0);
+        this.rotateBoneChar('spine_02', 0.42, 0, 0);
+        this.rotateBoneChar('thigh_l', -1.62, 0, 0);
+        this.rotateBoneChar('calf_l', 2.02, 0, 0);
+        this.rotateBoneChar('thigh_r', -1.62, 0, 0);
+        this.rotateBoneChar('calf_r', 2.02, 0, 0);
+        this.rotateBoneChar('upperarm_l', -1.35, 0, 0.14);
+        this.rotateBoneChar('lowerarm_l', -0.55, 0, 0);
+        this.rotateBoneChar('upperarm_r', -1.35, 0, -0.14);
+        this.rotateBoneChar('lowerarm_r', -0.55, 0, 0);
+      } else {
+        // Streamlined Rip entry: arms locked overhead along +Y!
+        this.rotateBoneChar('upperarm_l', -2.95, 0, 0.1);
+        this.rotateBoneChar('upperarm_r', -2.95, 0, -0.1);
+      }
+      return;
+    }
+
+    if (params.mode === 'weightlift-setup' || params.mode === 'weightlift-clean' || params.mode === 'weightlift-overhead') {
+      this.resetAdditiveBones();
+      if (this.idleAction) {
+        this.idleAction.paused = false;
+        this.idleAction.weight = 1;
+        this.sprintAction && (this.sprintAction.weight = 0);
+        this.mixer.update(0);
+        this.idleAction.paused = true;
+      }
+      if (params.mode === 'weightlift-setup') {
+        this.rotateBoneChar('spine_01', 0.46, 0, 0);
+        this.rotateBoneChar('thigh_l', -0.78, 0, 0.14);
+        this.rotateBoneChar('calf_l', 0.95, 0, 0);
+        this.rotateBoneChar('thigh_r', -0.78, 0, -0.14);
+        this.rotateBoneChar('calf_r', 0.95, 0, 0);
+        this.rotateBoneChar('upperarm_l', -0.52, 0, 0.14);
+        this.rotateBoneChar('upperarm_r', -0.52, 0, -0.14);
+      } else if (params.mode === 'weightlift-clean') {
+        this.rotateBoneChar('spine_01', 0.1, 0, 0);
+        this.rotateBoneChar('thigh_l', -0.35, 0, 0.1);
+        this.rotateBoneChar('calf_l', 0.45, 0, 0);
+        this.rotateBoneChar('thigh_r', -0.35, 0, -0.1);
+        this.rotateBoneChar('calf_r', 0.45, 0, 0);
+        this.rotateBoneChar('upperarm_l', -0.98, 0, 0.22);
+        this.rotateBoneChar('lowerarm_l', -1.35, 0, 0);
+        this.rotateBoneChar('upperarm_r', -0.98, 0, -0.22);
+        this.rotateBoneChar('lowerarm_r', -1.35, 0, 0);
+      } else {
+        const tilt = clamp(params.dipProgress ?? 0, -0.4, 0.4);
+        this.rotateBoneChar('spine_01', 0.08, 0, tilt);
+        this.rotateBoneChar('thigh_l', -0.68, 0, 0);
+        this.rotateBoneChar('calf_l', 0.85, 0, 0);
+        this.rotateBoneChar('thigh_r', 0.52, 0, 0);
+        this.rotateBoneChar('calf_r', 0.45, 0, 0);
+        // Overhead lock holding barbell cleanly up (+Y)
+        this.rotateBoneChar('upperarm_l', -2.95, 0, 0.14 + tilt * 0.4);
+        this.rotateBoneChar('upperarm_r', -2.95, 0, -0.14 + tilt * 0.4);
+      }
+      return;
+    }
+
+    if (params.mode === 'swimming-crawl') {
+      this.resetAdditiveBones();
+      if (this.idleAction) {
+        this.idleAction.paused = false;
+        this.idleAction.weight = 1;
+        this.sprintAction && (this.sprintAction.weight = 0);
+        this.mixer.update(0);
+        this.idleAction.paused = true;
+      }
+      const angle = ap * Math.PI * 2;
+      this.rotateBoneChar('pelvis', 1.5, 0, Math.sin(angle) * 0.22);
+      this.rotateBoneChar('upperarm_l', angle - Math.PI, 0, -0.18);
+      this.rotateBoneChar('upperarm_r', angle, 0, 0.18);
+      this.rotateBoneChar('thigh_l', Math.sin(angle * 3) * 0.25, 0, 0);
+      this.rotateBoneChar('thigh_r', -Math.sin(angle * 3) * 0.25, 0, 0);
+      return;
+    }
+
+    if (params.mode === 'cycling-aero') {
+      this.resetAdditiveBones();
+      if (this.idleAction) {
+        this.idleAction.paused = false;
+        this.idleAction.weight = 1;
+        this.sprintAction && (this.sprintAction.weight = 0);
+        this.mixer.update(0);
+        this.idleAction.paused = true;
+      }
+      const crank = ap * Math.PI * 2;
+      this.rotateBoneChar('spine_01', 0.62, 0, 0);
+      this.rotateBoneChar('spine_02', 0.20, 0, 0);
+      this.rotateBoneChar('Head', -0.48, 0, 0);
+      // Negative rx rotates hanging -Y arms forward (+Z) onto bullhorn handlebars
+      this.rotateBoneChar('upperarm_l', -1.26, 0.14, -0.14);
+      this.rotateBoneChar('lowerarm_l', -0.25, 0, 0);
+      this.rotateBoneChar('upperarm_r', -1.26, -0.14, 0.14);
+      this.rotateBoneChar('lowerarm_r', -0.25, 0, 0);
+      this.rotateBoneChar('thigh_l', -1.16 + Math.sin(crank) * 0.34, 0, -0.06);
+      this.rotateBoneChar('calf_l', 1.24 - Math.cos(crank) * 0.34, 0, 0);
+      this.rotateBoneChar('thigh_r', -1.16 - Math.sin(crank) * 0.34, 0, 0.06);
+      this.rotateBoneChar('calf_r', 1.24 + Math.cos(crank) * 0.34, 0, 0);
+      return;
+    }
+
+    if (params.mode === 'kayak-paddle') {
+      this.resetAdditiveBones();
+      if (this.idleAction) {
+        this.idleAction.paused = false;
+        this.idleAction.weight = 1;
+        this.sprintAction && (this.sprintAction.weight = 0);
+        this.mixer.update(0);
+        this.idleAction.paused = true;
+      }
+      const stroke = Math.sin(ap * Math.PI * 2);
+      this.rotateBoneChar('spine_01', 0.12, stroke * 0.28, 0);
+      this.rotateBoneChar('upperarm_l', -1.05 + stroke * 0.32, 0.15, -0.22);
+      this.rotateBoneChar('lowerarm_l', -0.45, 0, 0);
+      this.rotateBoneChar('upperarm_r', -1.05 - stroke * 0.32, -0.15, 0.22);
+      this.rotateBoneChar('lowerarm_r', -0.45, 0, 0);
+    }
+  }
+
+  public getBoneWorldPosition(boneName: string, out: THREE.Vector3): boolean {
+    if (!this.modelRoot) return false;
+    const entry = this.bones.get(boneName);
+    if (!entry) return false;
+    this.root.updateMatrixWorld(true);
+    entry.bone.getWorldPosition(out);
+    return true;
+  }
+
+  private rotateBoneChar(name: string, rx: number, ry: number, rz: number): void {
+    const entry = this.bones.get(name);
+    if (!entry || !entry.bone.parent) return;
+    this.root.updateMatrixWorld(true);
+    const rootWorld = new THREE.Quaternion();
+    this.root.getWorldQuaternion(rootWorld);
+    const parentWorld = new THREE.Quaternion();
+    entry.bone.parent.getWorldQuaternion(parentWorld);
+    const toParentFromRoot = parentWorld.clone().invert().multiply(rootWorld);
+    const charDelta = new THREE.Quaternion().setFromEuler(new THREE.Euler(rx, ry, rz, 'XYZ'));
+    const parentDelta = toParentFromRoot.clone().multiply(charDelta).multiply(toParentFromRoot.invert());
+    entry.bone.quaternion.premultiply(parentDelta);
   }
 
   private resetAdditiveBones(): void {
