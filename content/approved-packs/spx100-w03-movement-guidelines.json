@@ -1,0 +1,791 @@
+{
+  "packId": "spx100-w03-movement-guidelines",
+  "packVersion": 1,
+  "title": "SPX100 Week 3: Movement guidelines and exercise dose",
+  "course": "SPX100",
+  "description": "Original formative practice based on the SPX100 canonical chatbot knowledge base. Movement guidelines and exercise dose.",
+  "approvedBy": "CourtIQ source check (original formative practice)",
+  "approvedAtIso": "2026-12-01T00:00:00.000Z",
+  "questions": [
+    {
+      "id": "spx100-w03-practice-001",
+      "version": 1,
+      "course": "SPX100",
+      "week": 3,
+      "topic": "Guideline translation",
+      "learningOutcome": "Apply guideline translation to the course content.",
+      "stem": "Which opening best uses an adult guideline with someone who has never exercised regularly?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Make the entire weekly guideline the minimum for their first session"
+        },
+        {
+          "id": "b",
+          "text": "Use the age group benchmark as a fixed prescription regardless of context"
+        },
+        {
+          "id": "c",
+          "text": "Only discuss recommendations after the person can run continuously"
+        },
+        {
+          "id": "d",
+          "text": "Discuss a reachable starting bout and progress towards the guideline over time"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Guidelines provide a population anchor. A starting plan is individualised according to capacity, risk and access.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 3 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Guidelines provide a population anchor. A starting plan is individualised according to capacity, risk and access.",
+        "b": "Check which response addresses the situation described. Guidelines provide a population anchor. A starting plan is individualised according to capacity, risk and access.",
+        "c": "That would leave part of the question unanswered. Guidelines provide a population anchor. A starting plan is individualised according to capacity, risk and access."
+      }
+    },
+    {
+      "id": "spx100-w03-practice-002",
+      "version": 1,
+      "course": "SPX100",
+      "week": 3,
+      "topic": "Talk test",
+      "learningOutcome": "Apply talk test to the course content.",
+      "stem": "A walker can hold a conversation but would struggle to sing comfortably. Which description is most consistent with the teaching example?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Complete rest"
+        },
+        {
+          "id": "b",
+          "text": "Maximal exercise"
+        },
+        {
+          "id": "c",
+          "text": "Moderate relative intensity"
+        },
+        {
+          "id": "d",
+          "text": "A direct reading of oxygen uptake"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "The talk test is a practical relative effort cue. Comfortable conversation is more compatible with moderate effort than a vigorous bout.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 3 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. The talk test is a practical relative effort cue. Comfortable conversation is more compatible with moderate effort than a vigorous bout.",
+        "b": "Check which response addresses the situation described. The talk test is a practical relative effort cue. Comfortable conversation is more compatible with moderate effort than a vigorous bout.",
+        "d": "Check which response addresses the situation described. The talk test is a practical relative effort cue. Comfortable conversation is more compatible with moderate effort than a vigorous bout."
+      }
+    },
+    {
+      "id": "spx100-w03-practice-003",
+      "version": 1,
+      "course": "SPX100",
+      "week": 3,
+      "topic": "Talk test",
+      "learningOutcome": "Apply talk test to the course content.",
+      "stem": "A participant can say only a few words without pausing for breath during an exercise bout. What does the talk test suggest?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The bout is sedentary because speech is limited"
+        },
+        {
+          "id": "b",
+          "text": "The bout is likely vigorous for that participant"
+        },
+        {
+          "id": "c",
+          "text": "The bout always equals the same MET value across people"
+        },
+        {
+          "id": "d",
+          "text": "The programme has already reached all guideline components"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Speech limitation can indicate high relative intensity but does not provide an exact MET measurement or weekly total.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 3 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Speech limitation can indicate high relative intensity but does not provide an exact MET measurement or weekly total.",
+        "c": "That conclusion is too broad for the evidence given. Speech limitation can indicate high relative intensity but does not provide an exact MET measurement or weekly total.",
+        "d": "Check which response addresses the situation described. Speech limitation can indicate high relative intensity but does not provide an exact MET measurement or weekly total."
+      }
+    },
+    {
+      "id": "spx100-w03-practice-004",
+      "version": 1,
+      "course": "SPX100",
+      "week": 3,
+      "topic": "Move-sit-sleep",
+      "learningOutcome": "Apply move-sit-sleep to the course content.",
+      "stem": "A school wellness programme considers activity, sedentary screen use and sleep routines. Which framework is it applying?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A 24-hour movement framework"
+        },
+        {
+          "id": "b",
+          "text": "An exercise-only intensity scale"
+        },
+        {
+          "id": "c",
+          "text": "A one-session fitness score"
+        },
+        {
+          "id": "d",
+          "text": "An APSS decision made from heart rate alone"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "The movement-guideline lens considers the way movement, sitting and sleep share a day.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 3 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "That would leave part of the question unanswered. The movement-guideline lens considers the way movement, sitting and sleep share a day.",
+        "c": "Check which response addresses the situation described. The movement-guideline lens considers the way movement, sitting and sleep share a day.",
+        "d": "That would leave part of the question unanswered. The movement-guideline lens considers the way movement, sitting and sleep share a day."
+      }
+    },
+    {
+      "id": "spx100-w03-practice-005",
+      "version": 1,
+      "course": "SPX100",
+      "week": 3,
+      "topic": "Active couch potato",
+      "learningOutcome": "Apply active couch potato to the course content.",
+      "stem": "A student fits several vigorous sessions each week around an otherwise seated day. What should they monitor in addition to sessions?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Total and prolonged sitting exposure"
+        },
+        {
+          "id": "b",
+          "text": "Only the highest heart rate they reached"
+        },
+        {
+          "id": "c",
+          "text": "Their shoe brand for each session"
+        },
+        {
+          "id": "d",
+          "text": "Their total sleep counted as sedentary time"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Sedentary behaviour and exercise attainment describe different exposures. It is possible to have both a high exercise dose and lots of sitting.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 3 learning materials",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "That would leave part of the question unanswered. Sedentary behaviour and exercise attainment describe different exposures. It is possible to have both a high exercise dose and lots of sitting.",
+        "c": "Check which response addresses the situation described. Sedentary behaviour and exercise attainment describe different exposures. It is possible to have both a high exercise dose and lots of sitting.",
+        "d": "Check which response addresses the situation described. Sedentary behaviour and exercise attainment describe different exposures. It is possible to have both a high exercise dose and lots of sitting."
+      }
+    },
+    {
+      "id": "spx100-w03-practice-006",
+      "version": 1,
+      "course": "SPX100",
+      "week": 3,
+      "topic": "FITT-VP",
+      "learningOutcome": "Apply fitt-vp to the course content.",
+      "stem": "A plan moves from one walking session per week to three, with each walk unchanged. Which main parameter changed?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Type"
+        },
+        {
+          "id": "b",
+          "text": "Intensity"
+        },
+        {
+          "id": "c",
+          "text": "Time per session"
+        },
+        {
+          "id": "d",
+          "text": "Frequency"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Frequency is the number of sessions per period. Changing it can also change total weekly volume.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 3 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Frequency is the number of sessions per period. Changing it can also change total weekly volume.",
+        "b": "Check which response addresses the situation described. Frequency is the number of sessions per period. Changing it can also change total weekly volume.",
+        "c": "Check which response addresses the situation described. Frequency is the number of sessions per period. Changing it can also change total weekly volume."
+      }
+    },
+    {
+      "id": "spx100-w03-practice-007",
+      "version": 1,
+      "course": "SPX100",
+      "week": 3,
+      "topic": "FITT-VP",
+      "learningOutcome": "Apply fitt-vp to the course content.",
+      "stem": "An instructor keeps session frequency and duration fixed but changes walking to seated cycling. Which variable has been adjusted?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Frequency"
+        },
+        {
+          "id": "b",
+          "text": "Time"
+        },
+        {
+          "id": "c",
+          "text": "Type"
+        },
+        {
+          "id": "d",
+          "text": "Week number"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Type specifies the activity mode.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 3 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Type specifies the activity mode.",
+        "b": "Check which response addresses the situation described. Type specifies the activity mode.",
+        "d": "Check which response addresses the situation described. Type specifies the activity mode."
+      }
+    },
+    {
+      "id": "spx100-w03-practice-008",
+      "version": 1,
+      "course": "SPX100",
+      "week": 3,
+      "topic": "FITT-VP",
+      "learningOutcome": "Apply fitt-vp to the course content.",
+      "stem": "An exercise plan states two 15-minute light walks every week for a month, moving to 20 minutes when tolerated. Which feature describes progression?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Using a walk as the activity type"
+        },
+        {
+          "id": "b",
+          "text": "Increasing per-session time after a tolerable starting block"
+        },
+        {
+          "id": "c",
+          "text": "Walking on two days per week"
+        },
+        {
+          "id": "d",
+          "text": "Starting with a light effort"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Progression states how the programme changes as readiness or tolerance changes.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 3 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Progression states how the programme changes as readiness or tolerance changes.",
+        "c": "Check which response addresses the situation described. Progression states how the programme changes as readiness or tolerance changes.",
+        "d": "Check which response addresses the situation described. Progression states how the programme changes as readiness or tolerance changes."
+      }
+    },
+    {
+      "id": "spx100-w03-practice-009",
+      "version": 1,
+      "course": "SPX100",
+      "week": 3,
+      "topic": "FITT-VP",
+      "learningOutcome": "Apply fitt-vp to the course content.",
+      "stem": "Two people do three moderate walks each week. One walks 20 minutes per session and the other 30. What weekly difference follows?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The second person's frequency is twice as high"
+        },
+        {
+          "id": "b",
+          "text": "The second person accumulates 30 more minutes per week"
+        },
+        {
+          "id": "c",
+          "text": "The two people's weekly volumes are identical"
+        },
+        {
+          "id": "d",
+          "text": "The first plan is automatically vigorous"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Multiplying session duration by weekly frequency yields 60 versus 90 minutes.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 3 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Multiplying session duration by weekly frequency yields 60 versus 90 minutes.",
+        "c": "That conclusion is too broad for the evidence given. Multiplying session duration by weekly frequency yields 60 versus 90 minutes.",
+        "d": "That conclusion is too broad for the evidence given. Multiplying session duration by weekly frequency yields 60 versus 90 minutes."
+      }
+    },
+    {
+      "id": "spx100-w03-practice-010",
+      "version": 1,
+      "course": "SPX100",
+      "week": 3,
+      "topic": "Youth context",
+      "learningOutcome": "Apply youth context to the course content.",
+      "stem": "A young person's screen use often delays bedtime. Which planning question best fits the whole-day model?",
+      "options": [
+        {
+          "id": "a",
+          "text": "How can evening routines protect sleep and still leave time for enjoyable movement?"
+        },
+        {
+          "id": "b",
+          "text": "How can all screen use be counted as moderate exercise?"
+        },
+        {
+          "id": "c",
+          "text": "How can exercise replace the need for sleep on school days?"
+        },
+        {
+          "id": "d",
+          "text": "How can an adult-only programme be copied without adaptation?"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Whole-day planning recognises that prolonged screen use, movement and adequate sleep interact within a finite day.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 3 learning materials",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "Check which response addresses the situation described. Whole-day planning recognises that prolonged screen use, movement and adequate sleep interact within a finite day.",
+        "c": "Check which response addresses the situation described. Whole-day planning recognises that prolonged screen use, movement and adequate sleep interact within a finite day.",
+        "d": "That would leave part of the question unanswered. Whole-day planning recognises that prolonged screen use, movement and adequate sleep interact within a finite day."
+      }
+    },
+    {
+      "id": "spx100-w03-practice-011",
+      "version": 1,
+      "course": "SPX100",
+      "week": 3,
+      "topic": "Older adult context",
+      "learningOutcome": "Apply older adult context to the course content.",
+      "stem": "In class, a programme example targets day-to-day mobility as well as endurance. Which addition best fits a broad functional approach?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Only longer bouts of sitting"
+        },
+        {
+          "id": "b",
+          "text": "Stretching scored as proof of bone density changes"
+        },
+        {
+          "id": "c",
+          "text": "A single high-intensity test for everyone"
+        },
+        {
+          "id": "d",
+          "text": "Appropriately planned strength and balance activities"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Older-adult planning can consider strength and balance alongside aerobic movement and each person's functional aims.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 3 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That would leave part of the question unanswered. Older-adult planning can consider strength and balance alongside aerobic movement and each person's functional aims.",
+        "b": "Check which response addresses the situation described. Older-adult planning can consider strength and balance alongside aerobic movement and each person's functional aims.",
+        "c": "Check which response addresses the situation described. Older-adult planning can consider strength and balance alongside aerobic movement and each person's functional aims."
+      }
+    },
+    {
+      "id": "spx100-w03-practice-012",
+      "version": 1,
+      "course": "SPX100",
+      "week": 3,
+      "topic": "Socio-ecological lens",
+      "learningOutcome": "Apply socio-ecological lens to the course content.",
+      "stem": "People want to walk after work but local streets lack safe crossings. Which lever directly targets the reported barrier?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Provide a chart of each individual's maximal heart rate"
+        },
+        {
+          "id": "b",
+          "text": "Assign a harder exercise goal to each member"
+        },
+        {
+          "id": "c",
+          "text": "Improve the crossing infrastructure"
+        },
+        {
+          "id": "d",
+          "text": "Assume they are unmotivated if their walking declines"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "The barrier is in the physical environment, so an environment-level modification fits.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 3 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. The barrier is in the physical environment, so an environment-level modification fits.",
+        "b": "Check which response addresses the situation described. The barrier is in the physical environment, so an environment-level modification fits.",
+        "d": "That approach loses information needed for the decision. The barrier is in the physical environment, so an environment-level modification fits."
+      }
+    },
+    {
+      "id": "spx100-w03-practice-013",
+      "version": 1,
+      "course": "SPX100",
+      "week": 3,
+      "topic": "Socio-ecological lens",
+      "learningOutcome": "Apply socio-ecological lens to the course content.",
+      "stem": "A community programme offers a weekend time because carers cannot attend weekday sessions. What changed?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The definition of vigorous activity for all participants"
+        },
+        {
+          "id": "b",
+          "text": "The tests used to diagnose disease"
+        },
+        {
+          "id": "c",
+          "text": "An access condition rather than the physiological exercise dose"
+        },
+        {
+          "id": "d",
+          "text": "The population guideline benchmark itself"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Session scheduling can remove a contextual constraint and make an otherwise suitable plan feasible.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 3 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Session scheduling can remove a contextual constraint and make an otherwise suitable plan feasible.",
+        "b": "The information in the case supports a limited decision. Session scheduling can remove a contextual constraint and make an otherwise suitable plan feasible.",
+        "d": "Check which response addresses the situation described. Session scheduling can remove a contextual constraint and make an otherwise suitable plan feasible."
+      }
+    },
+    {
+      "id": "spx100-w03-practice-014",
+      "version": 1,
+      "course": "SPX100",
+      "week": 3,
+      "topic": "Activity and safety",
+      "learningOutcome": "Apply activity and safety to the course content.",
+      "stem": "A novice wants the most demanding programme in a generic online guide. What comes first in a course planning case?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Assume readiness because they requested the programme"
+        },
+        {
+          "id": "b",
+          "text": "Clarify current activity, screen appropriately and agree a realistic entry point"
+        },
+        {
+          "id": "c",
+          "text": "Begin with a vigorous session to see if any symptoms appear"
+        },
+        {
+          "id": "d",
+          "text": "Assign an adult target unchanged to every participant"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Screening, baseline activity and context help determine the appropriate starting load and referrals.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 3 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That approach loses information needed for the decision. Screening, baseline activity and context help determine the appropriate starting load and referrals.",
+        "c": "Check which response addresses the situation described. Screening, baseline activity and context help determine the appropriate starting load and referrals.",
+        "d": "That conclusion is too broad for the evidence given. Screening, baseline activity and context help determine the appropriate starting load and referrals."
+      }
+    },
+    {
+      "id": "spx100-w03-practice-015",
+      "version": 1,
+      "course": "SPX100",
+      "week": 3,
+      "topic": "Guideline use",
+      "learningOutcome": "Apply guideline use to the course content.",
+      "stem": "Which additional activity category is important when interpreting a weekly profile that meets aerobic targets?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Strengthening activity and any population-relevant elements"
+        },
+        {
+          "id": "b",
+          "text": "Only days with high step counts"
+        },
+        {
+          "id": "c",
+          "text": "Maximal lifting attempts for every participant"
+        },
+        {
+          "id": "d",
+          "text": "Treat all minutes of sleep as inactive days"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Aerobic minutes are only part of guideline interpretation. Strength, balance and other elements may matter by population.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 3 learning materials",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "That would leave part of the question unanswered. Aerobic minutes are only part of guideline interpretation. Strength, balance and other elements may matter by population.",
+        "c": "That conclusion is too broad for the evidence given. Aerobic minutes are only part of guideline interpretation. Strength, balance and other elements may matter by population.",
+        "d": "Check which response addresses the situation described. Aerobic minutes are only part of guideline interpretation. Strength, balance and other elements may matter by population."
+      }
+    },
+    {
+      "id": "spx100-w03-practice-016",
+      "version": 1,
+      "course": "SPX100",
+      "week": 3,
+      "topic": "Intensity choice",
+      "learningOutcome": "Apply intensity choice to the course content.",
+      "stem": "Why can the same pace be too easy for one participant and suitable for another?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A fixed pace sets identical relative intensity for everyone"
+        },
+        {
+          "id": "b",
+          "text": "The talk test overrides all screening information"
+        },
+        {
+          "id": "c",
+          "text": "The person with fewer steps automatically has higher relative effort"
+        },
+        {
+          "id": "d",
+          "text": "Internal demand depends on fitness, movement ability and circumstances"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Relative intensity expresses demand for a given person, so a pace alone is insufficient.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 3 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That conclusion is too broad for the evidence given. Relative intensity expresses demand for a given person, so a pace alone is insufficient.",
+        "b": "Check which response addresses the situation described. Relative intensity expresses demand for a given person, so a pace alone is insufficient.",
+        "c": "That conclusion is too broad for the evidence given. Relative intensity expresses demand for a given person, so a pace alone is insufficient."
+      }
+    },
+    {
+      "id": "spx100-w03-practice-017",
+      "version": 1,
+      "course": "SPX100",
+      "week": 3,
+      "topic": "Context and preferences",
+      "learningOutcome": "Apply context and preferences to the course content.",
+      "stem": "A participant enjoys dancing with family but dislikes treadmills. Which plan is more person-centred?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Insist that only machine-based activity counts"
+        },
+        {
+          "id": "b",
+          "text": "Set a distance target they cannot track at home"
+        },
+        {
+          "id": "c",
+          "text": "Remove their chosen activity to simplify the plan"
+        },
+        {
+          "id": "d",
+          "text": "Start with enjoyable dance bouts at an appropriate intensity"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Meaningful modes can support adherence while still contributing to appropriate intensity and volume.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 3 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That would leave part of the question unanswered. Meaningful modes can support adherence while still contributing to appropriate intensity and volume.",
+        "b": "Check which response addresses the situation described. Meaningful modes can support adherence while still contributing to appropriate intensity and volume.",
+        "c": "Check which response addresses the situation described. Meaningful modes can support adherence while still contributing to appropriate intensity and volume."
+      }
+    },
+    {
+      "id": "spx100-w03-practice-018",
+      "version": 1,
+      "course": "SPX100",
+      "week": 3,
+      "topic": "Benefits and risk",
+      "learningOutcome": "Apply benefits and risk to the course content.",
+      "stem": "What is the strongest explanation for gradually building volume in a previously inactive group?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It guarantees nobody will experience discomfort"
+        },
+        {
+          "id": "b",
+          "text": "It creates the same adaptation regardless of attendance"
+        },
+        {
+          "id": "c",
+          "text": "It allows practice and adaptation while respecting current capacity"
+        },
+        {
+          "id": "d",
+          "text": "It means screening is unnecessary"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Gradual progression supports adaptation and risk management without promising an outcome for every person.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 3 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Gradual progression supports adaptation and risk management without promising an outcome for every person.",
+        "b": "Check which response addresses the situation described. Gradual progression supports adaptation and risk management without promising an outcome for every person.",
+        "d": "Check which response addresses the situation described. Gradual progression supports adaptation and risk management without promising an outcome for every person."
+      }
+    },
+    {
+      "id": "spx100-w03-practice-019",
+      "version": 1,
+      "course": "SPX100",
+      "week": 3,
+      "topic": "Moderate equivalent",
+      "learningOutcome": "Apply moderate equivalent to the course content.",
+      "stem": "A planning case adds a short moderate walk at lunch to an otherwise inactive day. How should its value be described?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It should be ignored until the person reaches the full guideline"
+        },
+        {
+          "id": "b",
+          "text": "It can improve the daily pattern even before the guideline total is reached"
+        },
+        {
+          "id": "c",
+          "text": "It is vigorous because it occurred at lunch"
+        },
+        {
+          "id": "d",
+          "text": "It automatically removes exposure from all other sitting time"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Incremental activity is worthwhile. Total weekly minutes and sedentary exposure can both be considered.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 3 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Incremental activity is worthwhile. Total weekly minutes and sedentary exposure can both be considered.",
+        "c": "Check which response addresses the situation described. Incremental activity is worthwhile. Total weekly minutes and sedentary exposure can both be considered.",
+        "d": "That conclusion is too broad for the evidence given. Incremental activity is worthwhile. Total weekly minutes and sedentary exposure can both be considered."
+      }
+    },
+    {
+      "id": "spx100-w03-practice-020",
+      "version": 1,
+      "course": "SPX100",
+      "week": 3,
+      "topic": "Programme interpretation",
+      "learningOutcome": "Apply programme interpretation to the course content.",
+      "stem": "A parent asks why a youth recommendation mentions recreational screen time as well as exercise. What is the best explanation?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The framework also considers behaviours that can displace movement or sleep"
+        },
+        {
+          "id": "b",
+          "text": "Every screen task has the same physiological effects"
+        },
+        {
+          "id": "c",
+          "text": "The guideline categorises schoolwork as vigorous movement"
+        },
+        {
+          "id": "d",
+          "text": "Meeting any screen-time advice makes active time irrelevant"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Youth guidance addresses several linked behaviours across the day, with attention to context.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 3 learning materials",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "That conclusion is too broad for the evidence given. Youth guidance addresses several linked behaviours across the day, with attention to context.",
+        "c": "Check which response addresses the situation described. Youth guidance addresses several linked behaviours across the day, with attention to context.",
+        "d": "Check which response addresses the situation described. Youth guidance addresses several linked behaviours across the day, with attention to context."
+      }
+    }
+  ]
+}

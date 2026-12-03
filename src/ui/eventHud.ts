@@ -1,152 +1,206 @@
-import { clamp } from '../shared/rules/timing';
-import type { QuestionItem, QuestionOption } from '../shared/content/question-schema';
-import type { HurdlesSimulation } from '../shared/rules/hurdlesPhysics';
-import { scoreHurdlesPoints, scoreShootingPoints } from '../shared/rules/scoring';
+import type { EventActionControlsConfig, EventHudSnapshot } from '../game/core/eventContract';
+import type { FocusPromptState } from '../shared/rules/focusQuestionSession';
 import type { ShootingSimulation } from '../shared/rules/shootingPhysics';
 
-export interface FocusQuestionRenderState {
-  readonly week: number;
-  readonly topic: string;
-  readonly question: QuestionItem;
-  readonly options: readonly QuestionOption[];
-  readonly readingMs: number;
-  readonly answerWindowMs: number;
-  readonly elapsedMs: number;
-  readonly untimed: boolean;
-  readonly lockedForReading: boolean;
-  readonly pacePercent: number;
+export interface HudActionCallbacks {
+  onSelectOption: (optionId: string) => void;
+  onPrimary: () => void;
+  onSecondary: () => void;
+  onCustom: (actionId: string) => void;
+  onSteerChange: (steerX: number) => void;
 }
 
 export class EventHudController {
   private lastQuestionId: string | null = null;
+  private lastControlsSignature = '';
   private lastShotSvgCount = -1;
   private diopterCanvas = document.getElementById('diopter-overlay') as HTMLCanvasElement;
 
   public reset(): void {
     this.lastQuestionId = null;
+    this.lastControlsSignature = '';
     this.lastShotSvgCount = -1;
     this.hideFocusDock();
     document.getElementById('hurdles-callout')!.classList.add('hidden');
     document.getElementById('verdict-toast')!.classList.add('hidden');
-    document.getElementById('hurdles-touch-bar')!.classList.add('hidden');
+    document.getElementById('commentary-ticker')!.classList.add('hidden');
+    document.getElementById('event-gauge-strip')!.classList.add('hidden');
+    document.getElementById('event-controls-bar')!.classList.add('hidden');
     document.getElementById('shooting-touch-bar')!.classList.add('hidden');
     document.getElementById('shooting-telemetry-stack')!.classList.add('hidden');
     this.diopterCanvas.classList.add('hidden');
   }
 
-  public setHeader(eventTitle: string, weekPill: string): void {
-    document.getElementById('hud-event-title')!.textContent = eventTitle;
-    document.getElementById('hud-week-pill')!.textContent = weekPill;
-  }
-
-  public syncHurdles(
-    sim: HurdlesSimulation,
-    onSelectOption: (optionId: string) => void
+  public sync(
+    snap: EventHudSnapshot,
+    shootingSim: ShootingSimulation | null,
+    callbacks: HudActionCallbacks
   ): void {
-    document.getElementById('shooting-telemetry-stack')!.classList.add('hidden');
-    document.getElementById('shooting-touch-bar')!.classList.add('hidden');
-    this.diopterCanvas.classList.add('hidden');
+    document.getElementById('hud-event-title')!.textContent = snap.eventTitle;
+    document.getElementById('hud-week-pill')!.textContent = snap.weekPill;
+    document.getElementById('hud-clock')!.textContent = snap.clockText;
+    document.getElementById('hud-points')!.textContent = snap.rightStatText;
 
-    const timeSec = sim.displayedTimeSec;
-    document.getElementById('hud-clock')!.textContent = `${timeSec.toFixed(2)}s`;
-    if (sim.phase === 'finished') {
-      document.getElementById('hud-points')!.textContent = `${scoreHurdlesPoints(timeSec)} PTS`;
-    } else if (sim.playerZ < 12) {
-      document.getElementById('hud-points')!.textContent = `H1/8 · RACE`;
+    // Commentary ticker
+    const ticker = document.getElementById('commentary-ticker')!;
+    if (snap.commentaryText) {
+      ticker.textContent = snap.commentaryText;
+      ticker.classList.remove('hidden');
     } else {
-      const projected = clamp(
-        sim.raceClockSec * (110 / Math.max(12, sim.playerZ)) + sim.penaltySec,
-        12.6,
-        24
-      );
-      const hurdleBadge = Math.min(8, sim.nextHurdleIndex + 1);
-      document.getElementById('hud-points')!.textContent = `H${hurdleBadge}/8 · ~${scoreHurdlesPoints(projected)} PTS`;
+      ticker.classList.add('hidden');
     }
 
+    // Callout banner
     const callout = document.getElementById('hurdles-callout')!;
-    if (sim.falseStartFlashSec > 0) {
-      callout.textContent = 'FALSE START — WAIT FOR THE GUN!';
-      callout.classList.remove('hidden');
-    } else if (sim.phase === 'countdown-ready') {
-      callout.textContent = 'ON YOUR MARKS…';
-      callout.classList.remove('hidden');
-    } else if (sim.phase === 'countdown-set') {
-      callout.textContent =
-        sim.countdownElapsedSec >= sim.setTriggerDelaySec ? 'GO! PRESS SPACE / TAP!' : 'SET…';
-      callout.classList.remove('hidden');
-    } else if (sim.canDipNow) {
-      callout.textContent = 'FINISH TAPE — PRESS SPACE / DIP NOW!';
+    if (snap.calloutText) {
+      callout.textContent = snap.calloutText;
       callout.classList.remove('hidden');
     } else {
       callout.classList.add('hidden');
     }
 
+    // Verdict toast
     const toast = document.getElementById('verdict-toast')!;
-    if (sim.verdictFlash) {
+    if (snap.toast) {
       toast.classList.remove('hidden');
-      toast.classList.toggle('bad', !sim.verdictFlash.isCorrect);
-      toast.innerHTML = `<strong>${sim.verdictFlash.title}</strong><span>${sim.verdictFlash.detail}</span>`;
+      toast.classList.toggle('bad', !snap.toast.isGood);
+      toast.innerHTML = `<strong>${snap.toast.title}</strong><span>${snap.toast.detail}</span>`;
     } else {
       toast.classList.add('hidden');
     }
 
-    const touchBar = document.getElementById('hurdles-touch-bar')!;
-    const actionBtn = document.getElementById('btn-hurdles-action') as HTMLButtonElement;
-    const cursor = document.getElementById('cadence-cursor') as HTMLElement;
-    const isFocus =
-      sim.phase === 'focus-reading' || sim.phase === 'focus-answering' || sim.phase === 'study-pause';
-
-    if (isFocus || sim.phase === 'finished') {
-      touchBar.classList.add('hidden');
+    // Live metric gauge strip
+    const gaugeEl = document.getElementById('event-gauge-strip')!;
+    if (snap.gauge) {
+      gaugeEl.classList.remove('hidden');
+      const g2 = snap.secondaryGauge
+        ? `<div class="gauge-item"><span>${snap.secondaryGauge.label}</span><div class="gauge-track"><div class="gauge-fill" style="width:${Math.round(snap.secondaryGauge.pct)}%;background:${snap.secondaryGauge.accent ?? '#34d399'}"></div></div></div>`
+        : '';
+      gaugeEl.innerHTML = `
+        <div class="gauge-item">
+          <span>${snap.gauge.label}</span>
+          <div class="gauge-track"><div class="gauge-fill" style="width:${Math.round(snap.gauge.pct)}%;background:${snap.gauge.accent ?? '#fbbf24'}"></div></div>
+        </div>${g2}
+      `;
     } else {
-      touchBar.classList.remove('hidden');
-      cursor.style.left = `${Math.round(sim.cadencePhase * 92)}%`;
-      if (sim.phase === 'countdown-ready' || sim.phase === 'countdown-set') {
-        actionBtn.textContent =
-          sim.phase === 'countdown-set' && sim.countdownElapsedSec >= sim.setTriggerDelaySec
-            ? 'SPRINT! [SPACE]'
-            : 'HOLD FOR GUN…';
-      } else if (sim.canDipNow) {
-        actionBtn.textContent = 'CHEST DIP! [SPACE]';
-      } else {
-        actionBtn.textContent = 'STRIDE PULSE [SPACE]';
-      }
+      gaugeEl.classList.add('hidden');
     }
 
-    if ((sim.phase === 'focus-reading' || sim.phase === 'focus-answering') && sim.activeQuestion) {
-      const q = sim.activeQuestion;
+    // Shooting special optical overlay + right telemetry cards
+    if (shootingSim) {
+      this.syncShootingOverlay(shootingSim);
+    } else {
+      document.getElementById('shooting-telemetry-stack')!.classList.add('hidden');
+      document.getElementById('shooting-touch-bar')!.classList.add('hidden');
+      this.diopterCanvas.classList.add('hidden');
+    }
+
+    // Polymorphic controls bar (for non-aim-fire events)
+    this.syncControlsBar(snap.controls, callbacks);
+
+    // Protected-reading Focus dock
+    if (snap.activeQuestion && (snap.phase === 'focus-reading' || snap.phase === 'focus-answering')) {
       this.renderFocusDock(
-        {
-          week: q.question.week,
-          topic: q.question.topic,
-          question: q.question,
-          options: q.options,
-          readingMs: q.readingMs,
-          answerWindowMs: q.answerWindowMs,
-          elapsedMs: q.elapsedMs,
-          untimed: q.untimed,
-          lockedForReading: sim.phase === 'focus-reading',
-          pacePercent: sim.adaptiveTiming.pacePercent,
-        },
-        onSelectOption
+        snap.activeQuestion,
+        snap.phase === 'focus-reading',
+        snap.pacePercent,
+        callbacks.onSelectOption
       );
     } else {
       this.hideFocusDock();
     }
   }
 
-  public syncShooting(
-    sim: ShootingSimulation,
-    onSelectOption: (optionId: string) => void
-  ): void {
-    document.getElementById('hurdles-callout')!.classList.add('hidden');
-    document.getElementById('verdict-toast')!.classList.add('hidden');
-    document.getElementById('hurdles-touch-bar')!.classList.add('hidden');
+  private syncControlsBar(cfg: EventActionControlsConfig, callbacks: HudActionCallbacks): void {
+    const bar = document.getElementById('event-controls-bar')!;
+    if (cfg.mode === 'none' || cfg.mode === 'aim-fire') {
+      bar.classList.add('hidden');
+      this.lastControlsSignature = '';
+      return;
+    }
 
-    const total = sim.runningTotalScore;
-    document.getElementById('hud-clock')!.textContent = `SHOT ${Math.min(5, sim.currentShotNumber)}/5`;
-    document.getElementById('hud-points')!.textContent = `${scoreShootingPoints(total)} PTS`;
+    bar.classList.remove('hidden');
+    const sig = JSON.stringify({
+      mode: cfg.mode,
+      p: cfg.primaryLabel,
+      s: cfg.secondaryLabel,
+      l: cfg.leftLabel,
+      r: cfg.rightLabel,
+      c: cfg.customOptions,
+    });
 
+    if (sig !== this.lastControlsSignature) {
+      this.lastControlsSignature = sig;
+      bar.replaceChildren();
+
+      if (cfg.mode === 'primary-cadence') {
+        bar.innerHTML = `
+          <div class="cadence-meter">
+            <span>TIMING ZONE</span>
+            <div class="cadence-track">
+              <div class="cadence-sweet-spot"></div>
+              <div class="cadence-cursor" id="cadence-cursor"></div>
+            </div>
+          </div>
+          <button type="button" class="action-trigger-btn" id="dyn-primary-btn">${cfg.primaryLabel ?? 'ACTION [SPACE]'}</button>
+        `;
+        bar.querySelector<HTMLButtonElement>('#dyn-primary-btn')!.onclick = callbacks.onPrimary;
+      } else if (cfg.mode === 'steer-boost') {
+        bar.innerHTML = `
+          <div class="steer-pad-row">
+            <button type="button" class="action-trigger-btn secondary" id="dyn-left-btn">${cfg.leftLabel ?? 'LEFT'}</button>
+            <button type="button" class="action-trigger-btn secondary" id="dyn-right-btn">${cfg.rightLabel ?? 'RIGHT'}</button>
+          </div>
+          <button type="button" class="action-trigger-btn" id="dyn-primary-btn">${cfg.primaryLabel ?? 'BOOST [SPACE]'}</button>
+        `;
+        const leftBtn = bar.querySelector<HTMLButtonElement>('#dyn-left-btn')!;
+        const rightBtn = bar.querySelector<HTMLButtonElement>('#dyn-right-btn')!;
+        leftBtn.addEventListener('pointerdown', () => callbacks.onSteerChange(-1));
+        leftBtn.addEventListener('pointerup', () => callbacks.onSteerChange(0));
+        leftBtn.addEventListener('pointerleave', () => callbacks.onSteerChange(0));
+        rightBtn.addEventListener('pointerdown', () => callbacks.onSteerChange(1));
+        rightBtn.addEventListener('pointerup', () => callbacks.onSteerChange(0));
+        rightBtn.addEventListener('pointerleave', () => callbacks.onSteerChange(0));
+        bar.querySelector<HTMLButtonElement>('#dyn-primary-btn')!.onclick = callbacks.onPrimary;
+      } else if (cfg.mode === 'parry-duel') {
+        bar.innerHTML = `
+          <div class="steer-pad-row">
+            <button type="button" class="action-trigger-btn secondary" id="dyn-parry-high">${cfg.leftLabel ?? 'PARRY HIGH'}</button>
+            <button type="button" class="action-trigger-btn secondary" id="dyn-parry-low">${cfg.rightLabel ?? 'PARRY LOW'}</button>
+          </div>
+          ${cfg.primaryLabel ? `<button type="button" class="action-trigger-btn" id="dyn-primary-btn">${cfg.primaryLabel}</button>` : ''}
+        `;
+        bar.querySelector<HTMLButtonElement>('#dyn-parry-high')!.onclick = () => callbacks.onCustom('HIGH');
+        bar.querySelector<HTMLButtonElement>('#dyn-parry-low')!.onclick = () => callbacks.onCustom('LOW');
+        const pb = bar.querySelector<HTMLButtonElement>('#dyn-primary-btn');
+        if (pb) pb.onclick = callbacks.onPrimary;
+      } else if (cfg.mode === 'chalk-climb') {
+        bar.innerHTML = `
+          <button type="button" class="action-trigger-btn secondary" id="dyn-secondary-btn">${cfg.secondaryLabel ?? 'CHALK [SHIFT]'}</button>
+          <button type="button" class="action-trigger-btn" id="dyn-primary-btn">${cfg.primaryLabel ?? 'CLIMB [SPACE]'}</button>
+        `;
+        bar.querySelector<HTMLButtonElement>('#dyn-secondary-btn')!.onclick = callbacks.onSecondary;
+        bar.querySelector<HTMLButtonElement>('#dyn-primary-btn')!.onclick = callbacks.onPrimary;
+      } else if (cfg.mode === 'weight-select' && cfg.customOptions) {
+        bar.innerHTML = `<div class="weight-select-row">${cfg.customOptions
+          .map(
+            (opt) =>
+              `<button type="button" class="action-trigger-btn" data-weight-id="${opt.id}"><strong>${opt.label}</strong><small style="display:block;font-size:11px;font-weight:600">${opt.sub ?? ''}</small></button>`
+          )
+          .join('')}</div>`;
+        bar.querySelectorAll<HTMLButtonElement>('button[data-weight-id]').forEach((b) => {
+          b.onclick = () => callbacks.onCustom(b.dataset.weightId!);
+        });
+      }
+    }
+
+    if (cfg.mode === 'primary-cadence' && cfg.cadenceCursorPct !== undefined) {
+      const cur = bar.querySelector<HTMLElement>('#cadence-cursor');
+      if (cur) cur.style.left = `${cfg.cadenceCursorPct}%`;
+    }
+  }
+
+  private syncShootingOverlay(sim: ShootingSimulation): void {
     const stack = document.getElementById('shooting-telemetry-stack')!;
     stack.classList.remove('hidden');
 
@@ -159,11 +213,10 @@ export class EventHudController {
       badge.textContent = sim.currentWobble.label;
     }
 
-    const breathFill = document.getElementById('breath-fill') as HTMLElement;
-    breathFill.style.width = `${Math.round((sim.breathRemainingSec / 1.5) * 100)}%`;
+    (document.getElementById('breath-fill') as HTMLElement).style.width = `${Math.round((sim.breathRemainingSec / 1.5) * 100)}%`;
     document.getElementById('aim-clock-label')!.textContent = `${sim.aimRemainingSec.toFixed(1)}s`;
     document.getElementById('shot-count-label')!.textContent = `${sim.shots.length}/5`;
-    document.getElementById('shot-score-label')!.textContent = total.toFixed(1);
+    document.getElementById('shot-score-label')!.textContent = sim.runningTotalScore.toFixed(1);
 
     if (sim.shots.length !== this.lastShotSvgCount) {
       this.lastShotSvgCount = sim.shots.length;
@@ -179,34 +232,13 @@ export class EventHudController {
       touchBar.classList.add('hidden');
       this.diopterCanvas.classList.add('hidden');
     }
-
-    if ((sim.phase === 'focus-reading' || sim.phase === 'focus-answering') && sim.activeQuestion) {
-      const q = sim.activeQuestion;
-      this.renderFocusDock(
-        {
-          week: q.question.week,
-          topic: q.question.topic,
-          question: q.question,
-          options: q.options,
-          readingMs: q.readingMs,
-          answerWindowMs: q.answerWindowMs,
-          elapsedMs: q.elapsedMs,
-          untimed: q.untimed,
-          lockedForReading: sim.phase === 'focus-reading',
-          pacePercent: sim.adaptiveTiming.pacePercent,
-        },
-        onSelectOption
-      );
-    } else {
-      this.hideFocusDock();
-    }
   }
 
   private renderLiveTargetSvg(sim: ShootingSimulation): void {
     const wrap = document.getElementById('live-target-svg-wrap')!;
     const cx = 50;
     const cy = 50;
-    const scale = 6.2; // 6 rings radius = 37px
+    const scale = 6.2;
     const circles = [6, 4, 2, 1]
       .map(
         (r) =>
@@ -250,10 +282,8 @@ export class EventHudController {
     const cx = w * 0.5;
     const cy = h * 0.5;
     const apertureR = Math.min(w, h) * 0.25;
-    // Matches 12.5° optical FOV at 10.16m range where 1 ring = 0.03266m
     const ringPx = h * 0.01467;
 
-    // Machined dark diopter housing ring + knurled turret silhouettes around optical sight
     ctx.save();
     ctx.beginPath();
     ctx.rect(0, 0, w, h);
@@ -261,7 +291,6 @@ export class EventHudController {
     ctx.fillStyle = 'rgba(7, 13, 24, 0.34)';
     ctx.fill();
 
-    // Knurled top, left, right & lower-left elevation/windage turrets
     const tubeWall = Math.max(14, apertureR * 0.14);
     ctx.fillStyle = '#0c1526';
     ctx.strokeStyle = 'rgba(203, 213, 225, 0.35)';
@@ -291,14 +320,11 @@ export class EventHudController {
     ctx.strokeStyle = 'rgba(203, 213, 225, 0.45)';
     ctx.stroke();
 
-    // Clip wobble trace & sight reticle inside optical aperture
     ctx.beginPath();
     ctx.arc(cx, cy, apertureR - 8, 0, Math.PI * 2);
     ctx.clip();
 
     const colour = sim.currentWobble?.accentColour ?? '#22d3ee';
-
-    // Glowing wobble trace path
     if (sim.sightTrail.length > 1) {
       ctx.beginPath();
       sim.sightTrail.forEach((pt, idx) => {
@@ -315,7 +341,6 @@ export class EventHudController {
       ctx.shadowBlur = 0;
     }
 
-    // Live diopter foresight ring & hairline cross
     const rx = cx + sim.reticleX * ringPx;
     const ry = cy - sim.reticleY * ringPx;
     ctx.beginPath();
@@ -341,21 +366,24 @@ export class EventHudController {
   }
 
   private renderFocusDock(
-    q: FocusQuestionRenderState,
+    q: FocusPromptState,
+    lockedForReading: boolean,
+    pacePercent: number,
     onSelectOption: (optionId: string) => void
   ): void {
     const dock = document.getElementById('focus-question-dock')!;
     dock.classList.remove('hidden');
 
-    document.getElementById('focus-week-badge')!.textContent = `WEEK ${q.week} · ${q.topic.toUpperCase()}`;
+    document.getElementById('focus-week-badge')!.textContent =
+      `WEEK ${q.question.week} · ${q.question.topic.toUpperCase()}`;
     document.getElementById('focus-pace-badge')!.textContent = q.untimed
       ? 'Untimed Practice'
-      : `Pace ${q.pacePercent}%`;
+      : `Pace ${pacePercent}%`;
     document.getElementById('focus-stem')!.textContent = q.question.stem;
 
     const timerLabel = document.getElementById('focus-timer-label')!;
     const timerFill = document.getElementById('focus-timer-fill')!;
-    if (q.lockedForReading) {
+    if (lockedForReading) {
       const frac = Math.min(1, q.elapsedMs / Math.max(1, q.readingMs));
       timerLabel.textContent = 'READING PERIOD…';
       timerFill.className = 'focus-timer-fill reading';
@@ -365,7 +393,10 @@ export class EventHudController {
       timerFill.className = 'focus-timer-fill';
       timerFill.style.width = '100%';
     } else {
-      const rem = Math.max(0, 1 - (q.elapsedMs - q.readingMs) / Math.max(1, q.answerWindowMs - q.readingMs));
+      const rem = Math.max(
+        0,
+        1 - (q.elapsedMs - q.readingMs) / Math.max(1, q.answerWindowMs - q.readingMs)
+      );
       timerLabel.textContent = 'SPEED-BONUS TIMER';
       timerFill.className = 'focus-timer-fill';
       timerFill.style.width = `${Math.round(rem * 100)}%`;
@@ -389,13 +420,12 @@ export class EventHudController {
     }
 
     grid.querySelectorAll<HTMLButtonElement>('button.focus-option-btn').forEach((btn) => {
-      btn.disabled = q.lockedForReading;
+      btn.disabled = lockedForReading;
     });
   }
 
   private hideFocusDock(): void {
-    const dock = document.getElementById('focus-question-dock')!;
-    dock.classList.add('hidden');
+    document.getElementById('focus-question-dock')!.classList.add('hidden');
     this.lastQuestionId = null;
   }
 }

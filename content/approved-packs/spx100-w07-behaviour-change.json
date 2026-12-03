@@ -1,0 +1,791 @@
+{
+  "packId": "spx100-w07-behaviour-change",
+  "packVersion": 1,
+  "title": "SPX100 Week 7: Behaviour change and communication",
+  "course": "SPX100",
+  "description": "Original formative practice based on the SPX100 canonical chatbot knowledge base. Behaviour change and communication.",
+  "approvedBy": "CourtIQ source check (original formative practice)",
+  "approvedAtIso": "2026-12-01T00:00:00.000Z",
+  "questions": [
+    {
+      "id": "spx100-w07-practice-001",
+      "version": 1,
+      "course": "SPX100",
+      "week": 7,
+      "topic": "Readiness",
+      "learningOutcome": "Apply readiness to the course content.",
+      "stem": "A participant is considering activity and sees benefits, but has made no plan to start. Which stage is most consistent?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Maintenance"
+        },
+        {
+          "id": "b",
+          "text": "Action"
+        },
+        {
+          "id": "c",
+          "text": "Preparation with a scheduled commitment"
+        },
+        {
+          "id": "d",
+          "text": "Contemplation"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Contemplation involves considering a change while still weighing it up.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 7 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Contemplation involves considering a change while still weighing it up.",
+        "b": "Check which response addresses the situation described. Contemplation involves considering a change while still weighing it up.",
+        "c": "Check which response addresses the situation described. Contemplation involves considering a change while still weighing it up."
+      }
+    },
+    {
+      "id": "spx100-w07-practice-002",
+      "version": 1,
+      "course": "SPX100",
+      "week": 7,
+      "topic": "Readiness",
+      "learningOutcome": "Apply readiness to the course content.",
+      "stem": "A participant has organised shoes and chosen next week's first short walk, but hasn't started consistently. Which stage best fits?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Maintenance"
+        },
+        {
+          "id": "b",
+          "text": "Precontemplation"
+        },
+        {
+          "id": "c",
+          "text": "Preparation"
+        },
+        {
+          "id": "d",
+          "text": "Long-established action"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Preparation includes concrete steps and an intention to act soon.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 7 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Preparation includes concrete steps and an intention to act soon.",
+        "b": "Check which response addresses the situation described. Preparation includes concrete steps and an intention to act soon.",
+        "d": "Check which response addresses the situation described. Preparation includes concrete steps and an intention to act soon."
+      }
+    },
+    {
+      "id": "spx100-w07-practice-003",
+      "version": 1,
+      "course": "SPX100",
+      "week": 7,
+      "topic": "Readiness",
+      "learningOutcome": "Apply readiness to the course content.",
+      "stem": "A client has maintained a routine for months and wants to get through an upcoming schedule change. What focus fits?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Return automatically to the first stage because a disruption is possible"
+        },
+        {
+          "id": "b",
+          "text": "Plan for sustaining the routine and handling disruptions"
+        },
+        {
+          "id": "c",
+          "text": "Assume they have never considered exercise"
+        },
+        {
+          "id": "d",
+          "text": "Provide only generic awareness materials"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Maintenance addresses persistence and how to respond when a familiar pattern is threatened.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 7 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That conclusion is too broad for the evidence given. Maintenance addresses persistence and how to respond when a familiar pattern is threatened.",
+        "c": "That conclusion is too broad for the evidence given. Maintenance addresses persistence and how to respond when a familiar pattern is threatened.",
+        "d": "That would leave part of the question unanswered. Maintenance addresses persistence and how to respond when a familiar pattern is threatened."
+      }
+    },
+    {
+      "id": "spx100-w07-practice-004",
+      "version": 1,
+      "course": "SPX100",
+      "week": 7,
+      "topic": "Self-efficacy",
+      "learningOutcome": "Apply self-efficacy to the course content.",
+      "stem": "A student rates how sure they are that they can walk despite their shift schedule. What are they describing?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Self-efficacy for the behaviour in that context"
+        },
+        {
+          "id": "b",
+          "text": "Objective aerobic capacity measured in a lab"
+        },
+        {
+          "id": "c",
+          "text": "A diagnosis of low motivation"
+        },
+        {
+          "id": "d",
+          "text": "Total weekly exercise already completed"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Self-efficacy is belief in one's ability to perform a specific action under particular conditions.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 7 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "Check which response addresses the situation described. Self-efficacy is belief in one's ability to perform a specific action under particular conditions.",
+        "c": "The information in the case supports a limited decision. Self-efficacy is belief in one's ability to perform a specific action under particular conditions.",
+        "d": "Check which response addresses the situation described. Self-efficacy is belief in one's ability to perform a specific action under particular conditions."
+      }
+    },
+    {
+      "id": "spx100-w07-practice-005",
+      "version": 1,
+      "course": "SPX100",
+      "week": 7,
+      "topic": "COM-B capability",
+      "learningOutcome": "Apply com-b capability to the course content.",
+      "stem": "A participant wants to join and can access a class, but cannot follow the movements without instruction. Which COM-B target comes first?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Capability through teaching and accessible cues"
+        },
+        {
+          "id": "b",
+          "text": "Opportunity through setting a different fee only"
+        },
+        {
+          "id": "c",
+          "text": "Reflective motivation through a poster only"
+        },
+        {
+          "id": "d",
+          "text": "Attendance recorded without changing support"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "The obstacle is being able to perform the movements, which is a capability issue.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 7 learning materials",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "That would leave part of the question unanswered. The obstacle is being able to perform the movements, which is a capability issue.",
+        "c": "That would leave part of the question unanswered. The obstacle is being able to perform the movements, which is a capability issue.",
+        "d": "Check which response addresses the situation described. The obstacle is being able to perform the movements, which is a capability issue."
+      }
+    },
+    {
+      "id": "spx100-w07-practice-006",
+      "version": 1,
+      "course": "SPX100",
+      "week": 7,
+      "topic": "COM-B opportunity",
+      "learningOutcome": "Apply com-b opportunity to the course content.",
+      "stem": "A client wants to walk and can do it, but has no safe route near home. Which COM-B barrier is most immediate?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Psychological capability"
+        },
+        {
+          "id": "b",
+          "text": "Physiological adaptation"
+        },
+        {
+          "id": "c",
+          "text": "Reflective motivation by default"
+        },
+        {
+          "id": "d",
+          "text": "Physical opportunity"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "The environment prevents access to a suitable place for the behaviour.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 7 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. The environment prevents access to a suitable place for the behaviour.",
+        "b": "Check which response addresses the situation described. The environment prevents access to a suitable place for the behaviour.",
+        "c": "Check which response addresses the situation described. The environment prevents access to a suitable place for the behaviour."
+      }
+    },
+    {
+      "id": "spx100-w07-practice-007",
+      "version": 1,
+      "course": "SPX100",
+      "week": 7,
+      "topic": "COM-B motivation",
+      "learningOutcome": "Apply com-b motivation to the course content.",
+      "stem": "A person has access and movement skills, but expects activity to be unpleasant and avoids it. Which COM-B element needs exploration?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The distance from the nearest venue only"
+        },
+        {
+          "id": "b",
+          "text": "The objective accuracy of the clock only"
+        },
+        {
+          "id": "c",
+          "text": "Motivation and expected experience"
+        },
+        {
+          "id": "d",
+          "text": "Their technical movement capability alone"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "The example identifies a belief and anticipated feeling that influence willingness to act.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 7 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That would leave part of the question unanswered. The example identifies a belief and anticipated feeling that influence willingness to act.",
+        "b": "That would leave part of the question unanswered. The example identifies a belief and anticipated feeling that influence willingness to act.",
+        "d": "That would leave part of the question unanswered. The example identifies a belief and anticipated feeling that influence willingness to act."
+      }
+    },
+    {
+      "id": "spx100-w07-practice-008",
+      "version": 1,
+      "course": "SPX100",
+      "week": 7,
+      "topic": "Ambivalence",
+      "learningOutcome": "Apply ambivalence to the course content.",
+      "stem": "A participant says they want more energy but dislike the prospect of exercise. Which response fits motivational interviewing?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Correct the participant immediately and prescribe a programme"
+        },
+        {
+          "id": "b",
+          "text": "Reflect both sides and invite them to explore what could work for them"
+        },
+        {
+          "id": "c",
+          "text": "Act as if they are fully ready for a high-volume plan"
+        },
+        {
+          "id": "d",
+          "text": "Tell them their concerns are excuses"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Ambivalence is common. A reflection respects both sides and invites the participant's own reasons or choices.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 7 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Ambivalence is common. A reflection respects both sides and invites the participant's own reasons or choices.",
+        "c": "Check which response addresses the situation described. Ambivalence is common. A reflection respects both sides and invites the participant's own reasons or choices.",
+        "d": "Check which response addresses the situation described. Ambivalence is common. A reflection respects both sides and invites the participant's own reasons or choices."
+      }
+    },
+    {
+      "id": "spx100-w07-practice-009",
+      "version": 1,
+      "course": "SPX100",
+      "week": 7,
+      "topic": "OARS",
+      "learningOutcome": "Apply oars to the course content.",
+      "stem": "Which question is open and likely to support a meaningful discussion?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Are you active, yes or no?"
+        },
+        {
+          "id": "b",
+          "text": "What might help you feel more comfortable trying a short activity session?"
+        },
+        {
+          "id": "c",
+          "text": "Can I mark every concern as resolved now?"
+        },
+        {
+          "id": "d",
+          "text": "Will you agree to train at this exact time?"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Open questions invite the person to explain their own situation and priorities.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 7 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Open questions invite the person to explain their own situation and priorities.",
+        "c": "That conclusion is too broad for the evidence given. Open questions invite the person to explain their own situation and priorities.",
+        "d": "Check which response addresses the situation described. Open questions invite the person to explain their own situation and priorities."
+      }
+    },
+    {
+      "id": "spx100-w07-practice-010",
+      "version": 1,
+      "course": "SPX100",
+      "week": 7,
+      "topic": "OARS",
+      "learningOutcome": "Apply oars to the course content.",
+      "stem": "A client says, “I hate rushed sessions, but I like feeling stronger.” Which response is a reflection?",
+      "options": [
+        {
+          "id": "a",
+          "text": "You value feeling stronger and would prefer a pace that feels manageable."
+        },
+        {
+          "id": "b",
+          "text": "What is your full weekly distance?"
+        },
+        {
+          "id": "c",
+          "text": "Here is a fixed workout for tomorrow."
+        },
+        {
+          "id": "d",
+          "text": "Your coach should decide what you value."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "A reflection restates or deepens the meaning of the person's account.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 7 learning materials",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "Check which response addresses the situation described. A reflection restates or deepens the meaning of the person's account.",
+        "c": "Check which response addresses the situation described. A reflection restates or deepens the meaning of the person's account.",
+        "d": "Check which response addresses the situation described. A reflection restates or deepens the meaning of the person's account."
+      }
+    },
+    {
+      "id": "spx100-w07-practice-011",
+      "version": 1,
+      "course": "SPX100",
+      "week": 7,
+      "topic": "OARS",
+      "learningOutcome": "Apply oars to the course content.",
+      "stem": "The practitioner says, “Even during that busy week, you tried two alternatives.” What kind of communication is this?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A hidden judgement that the client failed"
+        },
+        {
+          "id": "b",
+          "text": "A closed eligibility question"
+        },
+        {
+          "id": "c",
+          "text": "A new diagnostic label"
+        },
+        {
+          "id": "d",
+          "text": "An affirmation of effort or strength"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "An affirmation recognises a concrete effort or personal resource.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 7 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. An affirmation recognises a concrete effort or personal resource.",
+        "b": "Check which response addresses the situation described. An affirmation recognises a concrete effort or personal resource.",
+        "c": "The information in the case supports a limited decision. An affirmation recognises a concrete effort or personal resource."
+      }
+    },
+    {
+      "id": "spx100-w07-practice-012",
+      "version": 1,
+      "course": "SPX100",
+      "week": 7,
+      "topic": "Change talk",
+      "learningOutcome": "Apply change talk to the course content.",
+      "stem": "Which statement is change talk?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I see no reason to change anything."
+        },
+        {
+          "id": "b",
+          "text": "The gym timetable begins at six."
+        },
+        {
+          "id": "c",
+          "text": "I could take a short walk after lunch with my colleague."
+        },
+        {
+          "id": "d",
+          "text": "My screen has a step-count setting."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Change talk expresses the client's own reasons, desire, ability, need or commitment for change.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 7 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Change talk expresses the client's own reasons, desire, ability, need or commitment for change.",
+        "b": "Check which response addresses the situation described. Change talk expresses the client's own reasons, desire, ability, need or commitment for change.",
+        "d": "Check which response addresses the situation described. Change talk expresses the client's own reasons, desire, ability, need or commitment for change."
+      }
+    },
+    {
+      "id": "spx100-w07-practice-013",
+      "version": 1,
+      "course": "SPX100",
+      "week": 7,
+      "topic": "Righting reflex",
+      "learningOutcome": "Apply righting reflex to the course content.",
+      "stem": "A practitioner hears hesitation and starts arguing the person into joining. What is the problem?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Arguments reliably increase autonomy"
+        },
+        {
+          "id": "b",
+          "text": "Persuasion is the same as reflecting the person's own words"
+        },
+        {
+          "id": "c",
+          "text": "Direct persuasion can invite defensiveness and weaken ownership"
+        },
+        {
+          "id": "d",
+          "text": "A stronger argument removes every environmental barrier"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "The righting reflex is the urge to fix a problem by persuasion, even when listening would help engagement.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 7 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. The righting reflex is the urge to fix a problem by persuasion, even when listening would help engagement.",
+        "b": "Check which response addresses the situation described. The righting reflex is the urge to fix a problem by persuasion, even when listening would help engagement.",
+        "d": "That conclusion is too broad for the evidence given. The righting reflex is the urge to fix a problem by persuasion, even when listening would help engagement."
+      }
+    },
+    {
+      "id": "spx100-w07-practice-014",
+      "version": 1,
+      "course": "SPX100",
+      "week": 7,
+      "topic": "Teach-back",
+      "learningOutcome": "Apply teach-back to the course content.",
+      "stem": "Which request checks whether an activity instruction was understood?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Do you understand everything?"
+        },
+        {
+          "id": "b",
+          "text": "How would you describe the plan in your own words when you get home?"
+        },
+        {
+          "id": "c",
+          "text": "Can you repeat my technical terms exactly?"
+        },
+        {
+          "id": "d",
+          "text": "Would you sign that this is easy?"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Teach-back asks for an explanation in the person's words and gives the practitioner a chance to clarify.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 7 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Teach-back asks for an explanation in the person's words and gives the practitioner a chance to clarify.",
+        "c": "Check which response addresses the situation described. Teach-back asks for an explanation in the person's words and gives the practitioner a chance to clarify.",
+        "d": "Check which response addresses the situation described. Teach-back asks for an explanation in the person's words and gives the practitioner a chance to clarify."
+      }
+    },
+    {
+      "id": "spx100-w07-practice-015",
+      "version": 1,
+      "course": "SPX100",
+      "week": 7,
+      "topic": "Cultural humility",
+      "learningOutcome": "Apply cultural humility to the course content.",
+      "stem": "A practitioner is unsure whether a proposed session format is appropriate for a community. Which starting action fits cultural humility?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ask and listen to preferences while examining their own assumptions"
+        },
+        {
+          "id": "b",
+          "text": "Treat one prior client as a guide for every member"
+        },
+        {
+          "id": "c",
+          "text": "Assume professional intentions guarantee cultural safety"
+        },
+        {
+          "id": "d",
+          "text": "Choose the plan before talking with the community"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Cultural humility is ongoing self-reflection and respectful learning from the people involved.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 7 learning materials",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "That conclusion is too broad for the evidence given. Cultural humility is ongoing self-reflection and respectful learning from the people involved.",
+        "c": "That conclusion is too broad for the evidence given. Cultural humility is ongoing self-reflection and respectful learning from the people involved.",
+        "d": "Check which response addresses the situation described. Cultural humility is ongoing self-reflection and respectful learning from the people involved."
+      }
+    },
+    {
+      "id": "spx100-w07-practice-016",
+      "version": 1,
+      "course": "SPX100",
+      "week": 7,
+      "topic": "Implementation intention",
+      "learningOutcome": "Apply implementation intention to the course content.",
+      "stem": "Which plan addresses when and how to act in response to a cue?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I hope to improve fitness eventually."
+        },
+        {
+          "id": "b",
+          "text": "Exercise is recommended for many people."
+        },
+        {
+          "id": "c",
+          "text": "I will buy shoes because walking can be healthy."
+        },
+        {
+          "id": "d",
+          "text": "If I finish lunch at work, I will take a ten-minute walk with Mia."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "An if-then plan connects an identifiable cue with a specific behaviour.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 7 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. An if-then plan connects an identifiable cue with a specific behaviour.",
+        "b": "Check which response addresses the situation described. An if-then plan connects an identifiable cue with a specific behaviour.",
+        "c": "Check which response addresses the situation described. An if-then plan connects an identifiable cue with a specific behaviour."
+      }
+    },
+    {
+      "id": "spx100-w07-practice-017",
+      "version": 1,
+      "course": "SPX100",
+      "week": 7,
+      "topic": "Habit stacking",
+      "learningOutcome": "Apply habit stacking to the course content.",
+      "stem": "A person plans a simple movement break immediately after their first coffee. Which strategy is this?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Waiting for motivation to increase before choosing any cue"
+        },
+        {
+          "id": "b",
+          "text": "Using fitness testing to diagnose a barrier"
+        },
+        {
+          "id": "c",
+          "text": "Changing the formal population guideline"
+        },
+        {
+          "id": "d",
+          "text": "Linking a new behaviour to an existing routine"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Habit stacking uses a routine that already happens to prompt the target behaviour.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 7 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Habit stacking uses a routine that already happens to prompt the target behaviour.",
+        "b": "The information in the case supports a limited decision. Habit stacking uses a routine that already happens to prompt the target behaviour.",
+        "c": "Check which response addresses the situation described. Habit stacking uses a routine that already happens to prompt the target behaviour."
+      }
+    },
+    {
+      "id": "spx100-w07-practice-018",
+      "version": 1,
+      "course": "SPX100",
+      "week": 7,
+      "topic": "Stimulus control",
+      "learningOutcome": "Apply stimulus control to the course content.",
+      "stem": "What example changes the immediate environment to prompt a walk?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Set a future fitness target without any action cue"
+        },
+        {
+          "id": "b",
+          "text": "Measure blood pressure before every phone call"
+        },
+        {
+          "id": "c",
+          "text": "Put walking shoes beside the front door they use every morning"
+        },
+        {
+          "id": "d",
+          "text": "Ask others to praise an unrelated task"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "A visible cue in a relevant location can make the action easier to remember.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 7 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. A visible cue in a relevant location can make the action easier to remember.",
+        "b": "That conclusion is too broad for the evidence given. A visible cue in a relevant location can make the action easier to remember.",
+        "d": "Check which response addresses the situation described. A visible cue in a relevant location can make the action easier to remember."
+      }
+    },
+    {
+      "id": "spx100-w07-practice-019",
+      "version": 1,
+      "course": "SPX100",
+      "week": 7,
+      "topic": "Coping planning",
+      "learningOutcome": "Apply coping planning to the course content.",
+      "stem": "It often rains at the usual outdoor session time. Which is a coping plan?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Walk at the park every Tuesday."
+        },
+        {
+          "id": "b",
+          "text": "If the path is unusable, walk in the covered centre at the same time."
+        },
+        {
+          "id": "c",
+          "text": "Believe that rain is uncommon."
+        },
+        {
+          "id": "d",
+          "text": "Measure total fitness at the end of term."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "A coping plan pairs a foreseeable barrier with a workable alternative.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 7 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That conclusion is too broad for the evidence given. A coping plan pairs a foreseeable barrier with a workable alternative.",
+        "c": "Check which response addresses the situation described. A coping plan pairs a foreseeable barrier with a workable alternative.",
+        "d": "Check which response addresses the situation described. A coping plan pairs a foreseeable barrier with a workable alternative."
+      }
+    },
+    {
+      "id": "spx100-w07-practice-020",
+      "version": 1,
+      "course": "SPX100",
+      "week": 7,
+      "topic": "Intention-behaviour gap",
+      "learningOutcome": "Apply intention-behaviour gap to the course content.",
+      "stem": "A participant says activity is important and still has difficulty getting started. What should the practitioner explore?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Specific barriers, cues and feasible action planning"
+        },
+        {
+          "id": "b",
+          "text": "Whether they can be made to say activity matters more"
+        },
+        {
+          "id": "c",
+          "text": "Whether stated intentions are an exact measure of activity"
+        },
+        {
+          "id": "d",
+          "text": "Which diagnosis explains it without asking about context"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Positive intentions may need supportive capability, opportunities and practical plans to become behaviour.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 7 learning materials",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "Check which response addresses the situation described. Positive intentions may need supportive capability, opportunities and practical plans to become behaviour.",
+        "c": "Check which response addresses the situation described. Positive intentions may need supportive capability, opportunities and practical plans to become behaviour.",
+        "d": "The information in the case supports a limited decision. Positive intentions may need supportive capability, opportunities and practical plans to become behaviour."
+      }
+    }
+  ]
+}

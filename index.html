@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>PodiumIQ: The 12-Event Games — SPX101 Sport Science Championship</title>
+  <title>PodiumIQ: The 12-Event Games — SPX101 &amp; SPX100 Sport Science Championship</title>
   <link rel="icon" type="image/jpeg" href="/assets/art/hero-key-art.jpg" />
 </head>
 <body>
@@ -15,17 +15,17 @@
 
       <aside class="hub-sidebar" aria-label="Championship Control Panel">
         <div class="brand-lockup">
-          <span class="brand-kicker">SUNSHINE COAST PRECINCT · 12 WEEKS</span>
+          <span class="brand-kicker">SUNSHINE COAST PRECINCT · ALL 12 EVENTS</span>
           <h1 class="brand-title">PODIUM<span>IQ</span></h1>
-          <p class="brand-sub">The 12-Event Sport Science Games</p>
+          <p class="brand-sub" id="hub-course-subtitle">Introduction to Sport and Exercise Science</p>
         </div>
 
         <div class="course-tabs" role="tablist" aria-label="Course selector">
           <button type="button" class="course-tab active" role="tab" aria-selected="true" id="tab-spx101">
-            SPX101 <small>Active</small>
+            SPX101 <small>Sport Sci</small>
           </button>
-          <button type="button" class="course-tab disabled" role="tab" aria-selected="false" disabled title="SPX100 question banks unlock in Phase 2">
-            SPX100 <small>Phase 2</small>
+          <button type="button" class="course-tab" role="tab" aria-selected="false" id="tab-spx100">
+            SPX100 <small>PA &amp; Health</small>
           </button>
         </div>
 
@@ -36,7 +36,7 @@
         </div>
 
         <div class="total-points-card">
-          <span>TOTAL DODECATHLON SCORE</span>
+          <span>DODECATHLON TOTAL (<span id="tally-completed">0/12</span>)</span>
           <strong id="tally-total-pts">0 PTS</strong>
         </div>
 
@@ -49,36 +49,35 @@
         </div>
 
         <p class="privacy-note">
-          Use a nickname only — never enter your full name, email, or student number. Progress stays local on this browser.
+          Use a nickname only — never enter your full name, email, or student number. Progress stays local per course.
         </p>
 
         <div class="hub-quick-launch">
-          <div class="quick-launch-heading">PHASE 1 PLAYABLE EVENTS</div>
-          <button type="button" class="btn-primary launch-btn" id="btn-play-hurdles">
-            <span class="ev-badge">W4</span>
+          <button type="button" class="btn-primary gold launch-btn" id="btn-play-next-tour">
+            <span class="ev-badge" id="next-tour-badge">W1</span>
             <span>
-              <strong>Play 110m Hurdles</strong>
-              <small>Biomechanics · Snap vs Topple</small>
+              <strong id="next-tour-title">Start Dodecathlon Tour</strong>
+              <small id="next-tour-sub">Week 1 · 100m Sprint</small>
             </span>
           </button>
-          <button type="button" class="btn-primary accent launch-btn" id="btn-play-shooting">
-            <span class="ev-badge">W5</span>
+          <button type="button" class="btn-primary launch-btn" id="btn-open-radar">
+            <span class="ev-badge">12</span>
             <span>
-              <strong>Play 10m Air Rifle</strong>
-              <small>Measurement Quality · Sight Wobble</small>
+              <strong>12-Event Sport Science Radar</strong>
+              <small>View Week 1–12 mastery &amp; medals</small>
             </span>
           </button>
         </div>
 
         <div class="hub-footer-actions">
-          <button type="button" class="btn-secondary" id="btn-open-log">Learning Report &amp; Export</button>
+          <button type="button" class="btn-secondary" id="btn-open-log">Report &amp; Export</button>
           <button type="button" class="btn-ghost" id="btn-hub-mute">Sound: On</button>
         </div>
       </aside>
 
       <main class="hub-map-stage">
         <div class="hub-top-banner">
-          <span class="pill-tag">SELECT ANY WEEK PIN (1–12) TO LAUNCH OR PRACTISE THAT TOPIC</span>
+          <span class="pill-tag" id="hub-banner-note">ALL 12 WEEKS LIVE · CLICK ANY EVENT CARD TO COMPETE</span>
         </div>
         <div id="hub-pins-layer" class="hub-pins-layer"></div>
       </main>
@@ -106,9 +105,12 @@
         </div>
       </header>
 
-      <!-- Hurdles Live Race Callouts -->
+      <div id="commentary-ticker" class="commentary-ticker hidden"></div>
       <div id="hurdles-callout" class="hurdles-callout hidden"></div>
       <div id="verdict-toast" class="verdict-toast hidden"></div>
+
+      <!-- Universal Live Metric Gauges (O2, ATP-PCr, Forearm Pump, Angle, Balance) -->
+      <div id="event-gauge-strip" class="event-gauge-strip hidden"></div>
 
       <!-- Shooting Right-Third Telemetry Stack -->
       <aside id="shooting-telemetry-stack" class="shooting-telemetry-stack hidden">
@@ -135,18 +137,10 @@
         </div>
       </aside>
 
-      <!-- Tactile Controls for Desktop Mouse & Mobile Touch -->
-      <div id="hurdles-touch-bar" class="touch-bar hidden">
-        <div class="cadence-meter" id="cadence-meter">
-          <span>STRIDE RHYTHM</span>
-          <div class="cadence-track">
-            <div class="cadence-sweet-spot"></div>
-            <div class="cadence-cursor" id="cadence-cursor"></div>
-          </div>
-        </div>
-        <button type="button" class="action-trigger-btn" id="btn-hurdles-action">GO / PULSE [SPACE]</button>
-      </div>
+      <!-- Polymorphic Action Controls Bar -->
+      <div id="event-controls-bar" class="touch-bar hidden"></div>
 
+      <!-- Dedicated Aim-Pad Touch Controls for 10m Air Rifle -->
       <div id="shooting-touch-bar" class="shooting-touch-bar hidden">
         <div class="aim-pad" id="shooting-aim-pad" aria-label="Aim Sight Pad">
           <div class="aim-pad-cross"></div>

@@ -1,0 +1,947 @@
+{
+  "packId": "spx100-w02-measuring-activity",
+  "packVersion": 1,
+  "title": "SPX100 Week 2: Measuring physical activity and sedentary behaviour",
+  "course": "SPX100",
+  "description": "Original formative practice based on the SPX100 canonical chatbot knowledge base. Measuring physical activity and sedentary behaviour.",
+  "approvedBy": "CourtIQ source check (original formative practice)",
+  "approvedAtIso": "2026-12-01T00:00:00.000Z",
+  "questions": [
+    {
+      "id": "spx100-w02-practice-001",
+      "version": 1,
+      "course": "SPX100",
+      "week": 2,
+      "topic": "Measurement design",
+      "learningOutcome": "Apply measurement design to the course content.",
+      "stem": "A student wants to know why a participant moves, not simply how much. What should be added to a step counter?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A second step counter on the same wrist"
+        },
+        {
+          "id": "b",
+          "text": "A faster sampling rate by itself"
+        },
+        {
+          "id": "c",
+          "text": "A brief context diary or interview"
+        },
+        {
+          "id": "d",
+          "text": "A new step threshold with no context question"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Steps can quantify events, but a diary or interview gives occupation, travel, household or leisure context.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 2 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Steps can quantify events, but a diary or interview gives occupation, travel, household or leisure context.",
+        "b": "Check which response addresses the situation described. Steps can quantify events, but a diary or interview gives occupation, travel, household or leisure context.",
+        "d": "Check which response addresses the situation described. Steps can quantify events, but a diary or interview gives occupation, travel, household or leisure context."
+      }
+    },
+    {
+      "id": "spx100-w02-practice-002",
+      "version": 1,
+      "course": "SPX100",
+      "week": 2,
+      "topic": "Measurement trade-offs",
+      "learningOutcome": "Apply measurement trade-offs to the course content.",
+      "stem": "A study chooses a short phone questionnaire over a long lab visit because participants live far away. Which trade-off matters most?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Better feasibility always produces criterion-level accuracy"
+        },
+        {
+          "id": "b",
+          "text": "Better feasibility can come with more recall and reporting error"
+        },
+        {
+          "id": "c",
+          "text": "A telephone format eliminates participant burden"
+        },
+        {
+          "id": "d",
+          "text": "The change makes both measures answer posture equally well"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Choosing a tool balances accuracy, feasibility and burden for the study question.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 2 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That conclusion is too broad for the evidence given. Choosing a tool balances accuracy, feasibility and burden for the study question.",
+        "c": "Check which response addresses the situation described. Choosing a tool balances accuracy, feasibility and burden for the study question.",
+        "d": "Check which response addresses the situation described. Choosing a tool balances accuracy, feasibility and burden for the study question."
+      }
+    },
+    {
+      "id": "spx100-w02-practice-003",
+      "version": 1,
+      "course": "SPX100",
+      "week": 2,
+      "topic": "Wearable interpretation",
+      "learningOutcome": "Apply wearable interpretation to the course content.",
+      "stem": "Two wrist trackers give different MVPA minutes from the same raw-looking activity trace. What should the researcher check?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Their intensity algorithms, thresholds and placement"
+        },
+        {
+          "id": "b",
+          "text": "Which screen has higher resolution"
+        },
+        {
+          "id": "c",
+          "text": "That each device measured oxygen uptake directly"
+        },
+        {
+          "id": "d",
+          "text": "Whether the participant used the same amount of time in both calendars"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "The units on the screen can look identical while device-specific rules classify the signals differently.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 2 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "Check which response addresses the situation described. The units on the screen can look identical while device-specific rules classify the signals differently.",
+        "c": "Check which response addresses the situation described. The units on the screen can look identical while device-specific rules classify the signals differently.",
+        "d": "Check which response addresses the situation described. The units on the screen can look identical while device-specific rules classify the signals differently."
+      }
+    },
+    {
+      "id": "spx100-w02-practice-004",
+      "version": 1,
+      "course": "SPX100",
+      "week": 2,
+      "topic": "Posture",
+      "learningOutcome": "Apply posture to the course content.",
+      "stem": "A study needs the number of sit-to-stand transitions during a working day. Which instrument best matches that outcome?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A waist accelerometer analysed only for step totals"
+        },
+        {
+          "id": "b",
+          "text": "One daily average heart rate"
+        },
+        {
+          "id": "c",
+          "text": "A questionnaire asking about vigorous sport only"
+        },
+        {
+          "id": "d",
+          "text": "A validated thigh-mounted posture monitor"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Thigh inclination can distinguish posture and transitions more directly than a count of steps or a daily heart-rate mean.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 2 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That would leave part of the question unanswered. Thigh inclination can distinguish posture and transitions more directly than a count of steps or a daily heart-rate mean.",
+        "b": "Check which response addresses the situation described. Thigh inclination can distinguish posture and transitions more directly than a count of steps or a daily heart-rate mean.",
+        "c": "That would leave part of the question unanswered. Thigh inclination can distinguish posture and transitions more directly than a count of steps or a daily heart-rate mean."
+      }
+    },
+    {
+      "id": "spx100-w02-practice-005",
+      "version": 1,
+      "course": "SPX100",
+      "week": 2,
+      "topic": "Stationary time",
+      "learningOutcome": "Apply stationary time to the course content.",
+      "stem": "A waist monitor shows very little acceleration during a seated meeting and while the participant stands still. What does this illustrate?",
+      "options": [
+        {
+          "id": "a",
+          "text": "All stationary time is necessarily sedentary"
+        },
+        {
+          "id": "b",
+          "text": "No participant can stand still for a minute"
+        },
+        {
+          "id": "c",
+          "text": "Every stationary minute is a period of non-wear"
+        },
+        {
+          "id": "d",
+          "text": "Low acceleration alone may not distinguish sitting from standing"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Sedentary classification requires posture as well as low energy expenditure and waking state.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 2 learning materials",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Sedentary classification requires posture as well as low energy expenditure and waking state.",
+        "b": "Check which response addresses the situation described. Sedentary classification requires posture as well as low energy expenditure and waking state.",
+        "c": "That conclusion is too broad for the evidence given. Sedentary classification requires posture as well as low energy expenditure and waking state."
+      }
+    },
+    {
+      "id": "spx100-w02-practice-006",
+      "version": 1,
+      "course": "SPX100",
+      "week": 2,
+      "topic": "Self-report bias",
+      "learningOutcome": "Apply self-report bias to the course content.",
+      "stem": "A participant reports more weekly exercise on a survey when a coach sits beside them. Which bias is plausible?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A change to the scale's units"
+        },
+        {
+          "id": "b",
+          "text": "Device drift from low battery"
+        },
+        {
+          "id": "c",
+          "text": "Social desirability bias"
+        },
+        {
+          "id": "d",
+          "text": "A posture calibration problem"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Participants may report behaviour they believe is expected of them, even if their actual activity is unchanged.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 2 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Participants may report behaviour they believe is expected of them, even if their actual activity is unchanged.",
+        "b": "Check which response addresses the situation described. Participants may report behaviour they believe is expected of them, even if their actual activity is unchanged.",
+        "d": "Check which response addresses the situation described. Participants may report behaviour they believe is expected of them, even if their actual activity is unchanged."
+      }
+    },
+    {
+      "id": "spx100-w02-practice-007",
+      "version": 1,
+      "course": "SPX100",
+      "week": 2,
+      "topic": "Recall and logging",
+      "learningOutcome": "Apply recall and logging to the course content.",
+      "stem": "Which design best reduces the recall interval when studying short incidental trips?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ask for all minor trips once a year"
+        },
+        {
+          "id": "b",
+          "text": "Ask for a brief entry soon after each trip"
+        },
+        {
+          "id": "c",
+          "text": "Ask for typical travel as a single category with no time reference"
+        },
+        {
+          "id": "d",
+          "text": "Ask participants to guess a day from last month"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Recording near the event reduces the memory demands of recalling brief activity.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 2 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Recording near the event reduces the memory demands of recalling brief activity.",
+        "c": "Check which response addresses the situation described. Recording near the event reduces the memory demands of recalling brief activity.",
+        "d": "Check which response addresses the situation described. Recording near the event reduces the memory demands of recalling brief activity."
+      }
+    },
+    {
+      "id": "spx100-w02-practice-008",
+      "version": 1,
+      "course": "SPX100",
+      "week": 2,
+      "topic": "Accelerometry",
+      "learningOutcome": "Apply accelerometry to the course content.",
+      "stem": "A wrist accelerometer misses much of a cyclist's workload while the hands rest on the bars. What explains the discrepancy?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Wrist movement can be low during metabolically demanding cycling"
+        },
+        {
+          "id": "b",
+          "text": "The cyclist was necessarily inactive"
+        },
+        {
+          "id": "c",
+          "text": "Wrist acceleration directly measures pedalling power"
+        },
+        {
+          "id": "d",
+          "text": "Cycling always produces more wrist movement than running"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "What a device measures depends on where it is worn and how the task moves that body segment.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 2 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "Check which response addresses the situation described. What a device measures depends on where it is worn and how the task moves that body segment.",
+        "c": "Check which response addresses the situation described. What a device measures depends on where it is worn and how the task moves that body segment.",
+        "d": "That conclusion is too broad for the evidence given. What a device measures depends on where it is worn and how the task moves that body segment."
+      }
+    },
+    {
+      "id": "spx100-w02-practice-009",
+      "version": 1,
+      "course": "SPX100",
+      "week": 2,
+      "topic": "Heart-rate measurement",
+      "learningOutcome": "Apply heart-rate measurement to the course content.",
+      "stem": "Two sessions have similar step counts, but one produces a higher heart rate in heat. Which interpretation is strongest?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Heart rate reflects internal load and can respond to heat and hydration"
+        },
+        {
+          "id": "b",
+          "text": "The higher rate proves more steps occurred"
+        },
+        {
+          "id": "c",
+          "text": "Step counts fully account for cardiovascular stress"
+        },
+        {
+          "id": "d",
+          "text": "Heart rate directly measures body posture"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Heart rate can vary for the same external work, so context is necessary.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 2 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "That conclusion is too broad for the evidence given. Heart rate can vary for the same external work, so context is necessary.",
+        "c": "Check which response addresses the situation described. Heart rate can vary for the same external work, so context is necessary.",
+        "d": "Check which response addresses the situation described. Heart rate can vary for the same external work, so context is necessary."
+      }
+    },
+    {
+      "id": "spx100-w02-practice-010",
+      "version": 1,
+      "course": "SPX100",
+      "week": 2,
+      "topic": "Wearable blind spots",
+      "learningOutcome": "Apply wearable blind spots to the course content.",
+      "stem": "Which activity is most likely to be underrepresented by a step-total-only report despite requiring substantial muscular effort?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A long outdoor walk with normal gait"
+        },
+        {
+          "id": "b",
+          "text": "Walking from one room to another"
+        },
+        {
+          "id": "c",
+          "text": "A continuous walk at a fixed pace"
+        },
+        {
+          "id": "d",
+          "text": "Repeated stationary resistance sets"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "A step count captures ambulatory movement better than force production while standing in one place.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 2 learning materials",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. A step count captures ambulatory movement better than force production while standing in one place.",
+        "b": "Check which response addresses the situation described. A step count captures ambulatory movement better than force production while standing in one place.",
+        "c": "Check which response addresses the situation described. A step count captures ambulatory movement better than force production while standing in one place."
+      }
+    },
+    {
+      "id": "spx100-w02-practice-011",
+      "version": 1,
+      "course": "SPX100",
+      "week": 2,
+      "topic": "Use of METs",
+      "learningOutcome": "Apply use of mets to the course content.",
+      "stem": "A log assigns a conventional 3 MET value to two people's walking. What should a student avoid concluding?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Both logs used the same tabulated intensity"
+        },
+        {
+          "id": "b",
+          "text": "The value is an estimate based on a resting reference"
+        },
+        {
+          "id": "c",
+          "text": "Both people necessarily used the same fraction of their capacity"
+        },
+        {
+          "id": "d",
+          "text": "The conventional assignment can be compared across entries"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "An absolute coding convention does not individualise capacity or the physiological challenge.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 2 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. An absolute coding convention does not individualise capacity or the physiological challenge.",
+        "b": "Check which response addresses the situation described. An absolute coding convention does not individualise capacity or the physiological challenge.",
+        "d": "Check which response addresses the situation described. An absolute coding convention does not individualise capacity or the physiological challenge."
+      }
+    },
+    {
+      "id": "spx100-w02-practice-012",
+      "version": 1,
+      "course": "SPX100",
+      "week": 2,
+      "topic": "Intensity classification",
+      "learningOutcome": "Apply intensity classification to the course content.",
+      "stem": "What does MVPA aggregate in an activity report?",
+      "options": [
+        {
+          "id": "a",
+          "text": "All time the person was awake"
+        },
+        {
+          "id": "b",
+          "text": "Moderate and vigorous physical activity"
+        },
+        {
+          "id": "c",
+          "text": "Sitting and standing stationary periods"
+        },
+        {
+          "id": "d",
+          "text": "Only planned exercise sessions"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "MVPA combines moderate and vigorous intensities across domains, including incidental activity when it qualifies.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 2 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. MVPA combines moderate and vigorous intensities across domains, including incidental activity when it qualifies.",
+        "c": "Check which response addresses the situation described. MVPA combines moderate and vigorous intensities across domains, including incidental activity when it qualifies.",
+        "d": "That would leave part of the question unanswered. MVPA combines moderate and vigorous intensities across domains, including incidental activity when it qualifies."
+      }
+    },
+    {
+      "id": "spx100-w02-practice-013",
+      "version": 1,
+      "course": "SPX100",
+      "week": 2,
+      "topic": "Wear time",
+      "learningOutcome": "Apply wear time to the course content.",
+      "stem": "A participant removes their monitor for a long swim. How should the missing period be handled?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Set the whole swim to zero movement and call it sitting"
+        },
+        {
+          "id": "b",
+          "text": "Flag non-wear and where possible record the swim separately"
+        },
+        {
+          "id": "c",
+          "text": "Fill the gap with the average of participants who never swam"
+        },
+        {
+          "id": "d",
+          "text": "Ignore wear time when comparing daily totals"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "No signal is missing observation. A log can add useful context without turning it into a direct sensor measurement.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 2 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. No signal is missing observation. A log can add useful context without turning it into a direct sensor measurement.",
+        "c": "That conclusion is too broad for the evidence given. No signal is missing observation. A log can add useful context without turning it into a direct sensor measurement.",
+        "d": "That approach loses information needed for the decision. No signal is missing observation. A log can add useful context without turning it into a direct sensor measurement."
+      }
+    },
+    {
+      "id": "spx100-w02-practice-014",
+      "version": 1,
+      "course": "SPX100",
+      "week": 2,
+      "topic": "Comparison protocol",
+      "learningOutcome": "Apply comparison protocol to the course content.",
+      "stem": "Which change most improves comparison between two accelerometer groups?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Use consistent settings, wear criteria and processing for both groups"
+        },
+        {
+          "id": "b",
+          "text": "Use a different cut-point for each without reporting it"
+        },
+        {
+          "id": "c",
+          "text": "Compare raw counts with estimates of energy intake"
+        },
+        {
+          "id": "d",
+          "text": "Have one group wear a wrist device and the other a waist device without validation"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Consistent or appropriately validated protocols reduce differences introduced by measurement methods.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 2 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "Check which response addresses the situation described. Consistent or appropriately validated protocols reduce differences introduced by measurement methods.",
+        "c": "Check which response addresses the situation described. Consistent or appropriately validated protocols reduce differences introduced by measurement methods.",
+        "d": "Check which response addresses the situation described. Consistent or appropriately validated protocols reduce differences introduced by measurement methods."
+      }
+    },
+    {
+      "id": "spx100-w02-practice-015",
+      "version": 1,
+      "course": "SPX100",
+      "week": 2,
+      "topic": "Energy calculations",
+      "learningOutcome": "Apply energy calculations to the course content.",
+      "stem": "A log codes an activity as 5 METs for 20 minutes. How many MET-minutes are credited to that activity?",
+      "options": [
+        {
+          "id": "a",
+          "text": "25 MET-minutes"
+        },
+        {
+          "id": "b",
+          "text": "0.25 MET-minutes"
+        },
+        {
+          "id": "c",
+          "text": "60 MET-minutes"
+        },
+        {
+          "id": "d",
+          "text": "100 MET-minutes"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "A MET-minute quantity is the intensity code multiplied by duration in minutes.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 2 learning materials",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. A MET-minute quantity is the intensity code multiplied by duration in minutes.",
+        "b": "Check which response addresses the situation described. A MET-minute quantity is the intensity code multiplied by duration in minutes.",
+        "c": "Check which response addresses the situation described. A MET-minute quantity is the intensity code multiplied by duration in minutes."
+      }
+    },
+    {
+      "id": "spx100-w02-practice-016",
+      "version": 1,
+      "course": "SPX100",
+      "week": 2,
+      "topic": "Measurement paradox",
+      "learningOutcome": "Apply measurement paradox to the course content.",
+      "stem": "A phone app reports a large score just because it records many small hand movements. What question should the evaluator ask?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Can a larger score be preferred because the number is larger?"
+        },
+        {
+          "id": "b",
+          "text": "Will collecting more seconds make the algorithm automatically valid?"
+        },
+        {
+          "id": "c",
+          "text": "Do recorded signals align with the physical activity construct we want to infer?"
+        },
+        {
+          "id": "d",
+          "text": "Is a precise display enough evidence of correct classification?"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "The measurement paradox highlights that numerical precision does not resolve mismatch between the sensor and the target construct.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 2 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. The measurement paradox highlights that numerical precision does not resolve mismatch between the sensor and the target construct.",
+        "b": "That conclusion is too broad for the evidence given. The measurement paradox highlights that numerical precision does not resolve mismatch between the sensor and the target construct.",
+        "d": "Check which response addresses the situation described. The measurement paradox highlights that numerical precision does not resolve mismatch between the sensor and the target construct."
+      }
+    },
+    {
+      "id": "spx100-w02-practice-017",
+      "version": 1,
+      "course": "SPX100",
+      "week": 2,
+      "topic": "Validity and feasibility",
+      "learningOutcome": "Apply validity and feasibility to the course content.",
+      "stem": "The study question is whether office workers replace sitting with standing. Which outcome would be least defensible by itself?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Time in sitting posture from a validated posture monitor"
+        },
+        {
+          "id": "b",
+          "text": "Counts of sit-to-stand transitions from a validated device"
+        },
+        {
+          "id": "c",
+          "text": "Weekly distance walked from a step calculation"
+        },
+        {
+          "id": "d",
+          "text": "A supported diary that separates sitting and standing"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Walking distance is related to locomotion, not the time spent in a particular posture.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 2 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Walking distance is related to locomotion, not the time spent in a particular posture.",
+        "b": "Check which response addresses the situation described. Walking distance is related to locomotion, not the time spent in a particular posture.",
+        "d": "Check which response addresses the situation described. Walking distance is related to locomotion, not the time spent in a particular posture."
+      }
+    },
+    {
+      "id": "spx100-w02-practice-018",
+      "version": 1,
+      "course": "SPX100",
+      "week": 2,
+      "topic": "Complementary measures",
+      "learningOutcome": "Apply complementary measures to the course content.",
+      "stem": "A watch and diary disagree about a day's activity. What should the student do first?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Discard the diary simply because a device was used"
+        },
+        {
+          "id": "b",
+          "text": "Check wear time, task context and how each measure defined the outcome"
+        },
+        {
+          "id": "c",
+          "text": "Average both reported values without checking their units"
+        },
+        {
+          "id": "d",
+          "text": "Treat the two values as direct measures of the same physiological quantity"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Different measures answer different questions. Disagreement is a reason to inspect the inputs and assumptions.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 2 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That approach loses information needed for the decision. Different measures answer different questions. Disagreement is a reason to inspect the inputs and assumptions.",
+        "c": "Check which response addresses the situation described. Different measures answer different questions. Disagreement is a reason to inspect the inputs and assumptions.",
+        "d": "Check which response addresses the situation described. Different measures answer different questions. Disagreement is a reason to inspect the inputs and assumptions."
+      }
+    },
+    {
+      "id": "spx100-w02-practice-019",
+      "version": 1,
+      "course": "SPX100",
+      "week": 2,
+      "topic": "Workplace assessment",
+      "learningOutcome": "Apply workplace assessment to the course content.",
+      "stem": "Which method would best show how much time an observed group spends seated, standing or moving during one supervised meeting?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A standardised observation protocol with posture categories"
+        },
+        {
+          "id": "b",
+          "text": "A general survey of lifetime sport participation"
+        },
+        {
+          "id": "c",
+          "text": "A monthly summary of maximal heart rate"
+        },
+        {
+          "id": "d",
+          "text": "One record of an exercise goal entered by each worker"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Direct observation can classify posture in its observed setting, although scaling it to many days takes resources.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 2 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "Check which response addresses the situation described. Direct observation can classify posture in its observed setting, although scaling it to many days takes resources.",
+        "c": "Check which response addresses the situation described. Direct observation can classify posture in its observed setting, although scaling it to many days takes resources.",
+        "d": "Check which response addresses the situation described. Direct observation can classify posture in its observed setting, although scaling it to many days takes resources."
+      }
+    },
+    {
+      "id": "spx100-w02-practice-020",
+      "version": 1,
+      "course": "SPX100",
+      "week": 2,
+      "topic": "Activity domains",
+      "learningOutcome": "Apply activity domains to the course content.",
+      "stem": "A person has high walking totals on work days and very little exercise in their free time. Which information best explains the pattern?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Replace the totals with their fastest running time"
+        },
+        {
+          "id": "b",
+          "text": "Use the device brand to infer why they moved"
+        },
+        {
+          "id": "c",
+          "text": "Describe all workday activity as leisure exercise"
+        },
+        {
+          "id": "d",
+          "text": "Separate activity volumes by work, transport and leisure domain"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Grouping by domain clarifies where movement happens and what drives it.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 2 learning materials",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Grouping by domain clarifies where movement happens and what drives it.",
+        "b": "That approach loses information needed for the decision. Grouping by domain clarifies where movement happens and what drives it.",
+        "c": "Check which response addresses the situation described. Grouping by domain clarifies where movement happens and what drives it."
+      }
+    },
+    {
+      "id": "spx100-w02-practice-021",
+      "version": 1,
+      "course": "SPX100",
+      "week": 2,
+      "topic": "Monitor settings",
+      "learningOutcome": "Apply monitor settings to the course content.",
+      "stem": "A researcher changes accelerometer epoch length mid-study. Why document that?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A shorter epoch changes the participant's age"
+        },
+        {
+          "id": "b",
+          "text": "All epoch choices give identical patterns of MVPA"
+        },
+        {
+          "id": "c",
+          "text": "Only device screen brightness could influence recorded intensity"
+        },
+        {
+          "id": "d",
+          "text": "Aggregation can change the detection of short bursts and intensity totals"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Grouping data in time windows changes how brief high-movement periods are summarised.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 2 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Grouping data in time windows changes how brief high-movement periods are summarised.",
+        "b": "That conclusion is too broad for the evidence given. Grouping data in time windows changes how brief high-movement periods are summarised.",
+        "c": "That would leave part of the question unanswered. Grouping data in time windows changes how brief high-movement periods are summarised."
+      }
+    },
+    {
+      "id": "spx100-w02-practice-022",
+      "version": 1,
+      "course": "SPX100",
+      "week": 2,
+      "topic": "Sedentary measurement",
+      "learningOutcome": "Apply sedentary measurement to the course content.",
+      "stem": "What observation would give stronger evidence of a sedentary bout than low step count alone?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A moderate stationary cycling interval"
+        },
+        {
+          "id": "b",
+          "text": "A standing still balance exercise"
+        },
+        {
+          "id": "c",
+          "text": "Waking seated posture sustained at low movement demand"
+        },
+        {
+          "id": "d",
+          "text": "Time the accelerometer was in a drawer"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "The sedentary construct combines posture and energy expenditure during waking behaviour.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 2 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. The sedentary construct combines posture and energy expenditure during waking behaviour.",
+        "b": "Check which response addresses the situation described. The sedentary construct combines posture and energy expenditure during waking behaviour.",
+        "d": "Check which response addresses the situation described. The sedentary construct combines posture and energy expenditure during waking behaviour."
+      }
+    },
+    {
+      "id": "spx100-w02-practice-023",
+      "version": 1,
+      "course": "SPX100",
+      "week": 2,
+      "topic": "Practical burden",
+      "learningOutcome": "Apply practical burden to the course content.",
+      "stem": "Why might a seven-day detailed diary improve context while reducing compliance?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Longer records remove diary burden in all participants"
+        },
+        {
+          "id": "b",
+          "text": "Repeated recording makes many entries informative but demanding"
+        },
+        {
+          "id": "c",
+          "text": "Repeated recording is objective and cannot alter behaviour"
+        },
+        {
+          "id": "d",
+          "text": "More entries give complete coverage even when days are missing"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Information detail and sustained participation are practical trade-offs in study design.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 2 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Information detail and sustained participation are practical trade-offs in study design.",
+        "c": "Check which response addresses the situation described. Information detail and sustained participation are practical trade-offs in study design.",
+        "d": "Check which response addresses the situation described. Information detail and sustained participation are practical trade-offs in study design."
+      }
+    },
+    {
+      "id": "spx100-w02-practice-024",
+      "version": 1,
+      "course": "SPX100",
+      "week": 2,
+      "topic": "Comparison of estimates",
+      "learningOutcome": "Apply comparison of estimates to the course content.",
+      "stem": "A person reports 30 minutes of exercise but their watch records 18 minutes of MVPA. What explanation can account for both values?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The report can include warm-up and pauses below the device's MVPA thresholds"
+        },
+        {
+          "id": "b",
+          "text": "The watch's lower value proves the person did no physical activity"
+        },
+        {
+          "id": "c",
+          "text": "Time in a session must equal time at moderate or vigorous intensity"
+        },
+        {
+          "id": "d",
+          "text": "Exercise minutes are the same construct as heart rate variability"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Total session duration and time reaching a threshold within that session are distinct outcomes.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 2 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "That conclusion is too broad for the evidence given. Total session duration and time reaching a threshold within that session are distinct outcomes.",
+        "c": "Check which response addresses the situation described. Total session duration and time reaching a threshold within that session are distinct outcomes.",
+        "d": "Check which response addresses the situation described. Total session duration and time reaching a threshold within that session are distinct outcomes."
+      }
+    }
+  ]
+}

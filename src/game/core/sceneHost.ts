@@ -55,23 +55,35 @@ export class SceneHost {
     this.renderer.setSize(width, height, false);
   }
 
+  public clearScene(): void {
+    const toRemove = [...this.scene.children];
+    for (const child of toRemove) {
+      child.traverse((obj) => {
+        if (obj instanceof THREE.Mesh || obj instanceof THREE.InstancedMesh || obj instanceof THREE.Points) {
+          obj.geometry.dispose();
+          const mats = Array.isArray(obj.material) ? obj.material : [obj.material];
+          for (const m of mats) {
+            if (m && typeof m.dispose === 'function') {
+              m.dispose();
+            }
+          }
+        }
+      });
+      this.scene.remove(child);
+    }
+    this.scene.fog = null;
+    this.scene.background = new THREE.Color('#09111f');
+    this.camera.fov = 48;
+    this.camera.updateProjectionMatrix();
+  }
+
   public render(): void {
     this.renderer.render(this.scene, this.camera);
   }
 
   public dispose(): void {
     window.removeEventListener('resize', this.resizeHandler);
-    this.scene.traverse((obj) => {
-      if (obj instanceof THREE.Mesh || obj instanceof THREE.InstancedMesh) {
-        obj.geometry.dispose();
-        const mats = Array.isArray(obj.material) ? obj.material : [obj.material];
-        for (const m of mats) {
-          if (m && typeof m.dispose === 'function') {
-            m.dispose();
-          }
-        }
-      }
-    });
+    this.clearScene();
     this.renderer.dispose();
     if (this.renderer.domElement.parentNode === this.container) {
       this.container.removeChild(this.renderer.domElement);

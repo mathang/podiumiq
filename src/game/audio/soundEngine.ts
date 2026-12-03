@@ -1,8 +1,7 @@
 import { clamp } from '../../shared/rules/timing';
 
 /**
- * Procedural Web Audio synthesizer for PodiumIQ events.
- * Zero external audio assets required; unlocks cleanly on first user interaction.
+ * Procedural Web Audio synthesizer covering all 12 PodiumIQ sporting events.
  */
 export class SoundEngine {
   private ctx: AudioContext | null = null;
@@ -24,7 +23,9 @@ export class SoundEngine {
   public unlock(): void {
     if (typeof window === 'undefined') return;
     if (!this.ctx) {
-      const AudioCtx = window.AudioContext || (window as unknown as { webkitAudioContext?: typeof AudioContext }).webkitAudioContext;
+      const AudioCtx =
+        window.AudioContext ||
+        (window as unknown as { webkitAudioContext?: typeof AudioContext }).webkitAudioContext;
       if (!AudioCtx) return;
       this.ctx = new AudioCtx();
       this.master = this.ctx.createGain();
@@ -60,19 +61,15 @@ export class SoundEngine {
     if (!audio || !this.noiseBuffer) return;
     const { ctx, out } = audio;
     const now = ctx.currentTime;
-
     const src = ctx.createBufferSource();
     src.buffer = this.noiseBuffer;
-
     const filter = ctx.createBiquadFilter();
     filter.type = 'bandpass';
     filter.frequency.setValueAtTime(1600, now);
     filter.frequency.exponentialRampToValueAtTime(320, now + 0.32);
-
     const gain = ctx.createGain();
     gain.gain.setValueAtTime(0.95, now);
     gain.gain.exponentialRampToValueAtTime(0.01, now + 0.36);
-
     src.connect(filter).connect(gain).connect(out);
     src.start(now);
     src.stop(now + 0.38);
@@ -80,39 +77,11 @@ export class SoundEngine {
 
   public playSetTone(): void {
     this.unlock();
-    const audio = this.ready();
-    if (!audio) return;
-    const { ctx, out } = audio;
-    const now = ctx.currentTime;
-    const osc = ctx.createOscillator();
-    const gain = ctx.createGain();
-    osc.type = 'sine';
-    osc.frequency.setValueAtTime(520, now);
-    gain.gain.setValueAtTime(0.12, now);
-    gain.gain.exponentialRampToValueAtTime(0.001, now + 0.14);
-    osc.connect(gain).connect(out);
-    osc.start(now);
-    osc.stop(now + 0.16);
+    this.tone(520, 0.14, 'sine', 0.12);
   }
 
   public playFootstep(speedRatio = 1): void {
-    const audio = this.ready();
-    if (!audio || !this.noiseBuffer) return;
-    const { ctx, out } = audio;
-    const now = ctx.currentTime;
-
-    const src = ctx.createBufferSource();
-    src.buffer = this.noiseBuffer;
-    const filter = ctx.createBiquadFilter();
-    filter.type = 'lowpass';
-    filter.frequency.value = 650 + speedRatio * 260;
-
-    const gain = ctx.createGain();
-    gain.gain.setValueAtTime(0.09, now);
-    gain.gain.exponentialRampToValueAtTime(0.001, now + 0.055);
-    src.connect(filter).connect(gain).connect(out);
-    src.start(now);
-    src.stop(now + 0.06);
+    this.noiseBurst(650 + speedRatio * 260, 0.055, 'lowpass', 0.09);
   }
 
   public playFocusEnter(): void {
@@ -133,45 +102,18 @@ export class SoundEngine {
   }
 
   public playHurdleSnap(): void {
-    const audio = this.ready();
-    if (!audio) return;
-    const { ctx, out } = audio;
-    const now = ctx.currentTime;
-
-    [587.33, 880].forEach((freq, idx) => {
-      const osc = ctx.createOscillator();
-      const gain = ctx.createGain();
-      osc.type = 'sine';
-      osc.frequency.setValueAtTime(freq, now + idx * 0.045);
-      gain.gain.setValueAtTime(0.18, now + idx * 0.045);
-      gain.gain.exponentialRampToValueAtTime(0.001, now + idx * 0.045 + 0.22);
-      osc.connect(gain).connect(out);
-      osc.start(now + idx * 0.045);
-      osc.stop(now + idx * 0.045 + 0.24);
-    });
+    this.tone(587.33, 0.20, 'sine', 0.18, 0);
+    this.tone(880, 0.22, 'sine', 0.18, 0.045);
   }
 
   public playHurdleCrash(): void {
     const audio = this.ready();
     if (!audio || !this.noiseBuffer) return;
+    [0, 0.09, 0.21].forEach((offset, i) => {
+      this.noiseBurst(540 - i * 110, 0.14, 'bandpass', 0.45 / (i + 1), offset);
+    });
     const { ctx, out } = audio;
     const now = ctx.currentTime;
-
-    // Multi-bounce wooden/aluminium topple clatter
-    [0, 0.09, 0.21].forEach((offset, i) => {
-      const src = ctx.createBufferSource();
-      src.buffer = this.noiseBuffer!;
-      const filter = ctx.createBiquadFilter();
-      filter.type = 'bandpass';
-      filter.frequency.value = 540 - i * 110;
-      const gain = ctx.createGain();
-      gain.gain.setValueAtTime(0.45 / (i + 1), now + offset);
-      gain.gain.exponentialRampToValueAtTime(0.001, now + offset + 0.14);
-      src.connect(filter).connect(gain).connect(out);
-      src.start(now + offset);
-      src.stop(now + offset + 0.15);
-    });
-
     const thud = ctx.createOscillator();
     const tGain = ctx.createGain();
     thud.type = 'sawtooth';
@@ -186,54 +128,103 @@ export class SoundEngine {
 
   public playAirRifleShot(scoreDecimal: number): void {
     this.unlock();
-    const audio = this.ready();
-    if (!audio || !this.noiseBuffer) return;
-    const { ctx, out } = audio;
-    const now = ctx.currentTime;
-
-    // Crisp compressed-air pellet snap
-    const src = ctx.createBufferSource();
-    src.buffer = this.noiseBuffer;
-    const hp = ctx.createBiquadFilter();
-    hp.type = 'highpass';
-    hp.frequency.value = 1800;
-    const g = ctx.createGain();
-    g.gain.setValueAtTime(0.55, now);
-    g.gain.exponentialRampToValueAtTime(0.001, now + 0.085);
-    src.connect(hp).connect(g).connect(out);
-    src.start(now);
-    src.stop(now + 0.095);
-
-    // Electronic target confirmation chime pitched by score
-    const osc = ctx.createOscillator();
-    const cGain = ctx.createGain();
-    osc.type = 'sine';
+    this.noiseBurst(1800, 0.085, 'highpass', 0.55);
     const norm = clamp((scoreDecimal - 5) / 5.9, 0, 1);
-    osc.frequency.setValueAtTime(360 + norm * 620, now + 0.09);
-    cGain.gain.setValueAtTime(0.22, now + 0.09);
-    cGain.gain.exponentialRampToValueAtTime(0.001, now + 0.36);
-    osc.connect(cGain).connect(out);
-    osc.start(now + 0.09);
-    osc.stop(now + 0.38);
+    this.tone(360 + norm * 620, 0.27, 'sine', 0.22, 0.09);
+  }
+
+  public playWaterSplash(heavy = false): void {
+    this.noiseBurst(heavy ? 620 : 1200, heavy ? 0.35 : 0.16, 'bandpass', heavy ? 0.45 : 0.22);
+  }
+
+  public playGateSuccess(): void {
+    this.tone(659.25, 0.14, 'sine', 0.16, 0);
+    this.tone(987.77, 0.18, 'sine', 0.15, 0.05);
+  }
+
+  public playJavelinLaunch(): void {
+    this.noiseBurst(1400, 0.24, 'bandpass', 0.32);
+    this.tone(340, 0.22, 'triangle', 0.15);
+  }
+
+  public playVelodromeBell(): void {
+    this.tone(1180, 0.42, 'sine', 0.22, 0);
+    this.tone(1760, 0.38, 'sine', 0.14, 0.06);
+  }
+
+  public playBarbellResult(success: boolean): void {
+    if (success) {
+      this.tone(523.25, 0.2, 'sine', 0.18, 0);
+      this.tone(659.25, 0.2, 'sine', 0.18, 0.08);
+      this.tone(783.99, 0.28, 'sine', 0.20, 0.16);
+    } else {
+      this.noiseBurst(260, 0.28, 'lowpass', 0.55);
+      this.tone(110, 0.24, 'sawtooth', 0.22);
+    }
+  }
+
+  public playBladeClash(playerTouch: boolean): void {
+    this.tone(2400, 0.09, 'square', 0.10, 0);
+    this.tone(playerTouch ? 1046.5 : 320, 0.24, 'triangle', 0.2, 0.04);
+  }
+
+  public playChalkBuzzer(topReached: boolean): void {
+    if (topReached) {
+      this.tone(880, 0.3, 'triangle', 0.22, 0);
+      this.tone(1318.5, 0.36, 'triangle', 0.22, 0.08);
+    } else {
+      this.noiseBurst(1600, 0.08, 'highpass', 0.15);
+    }
   }
 
   public playFinishFanfare(isGoldOrSilver: boolean): void {
+    const notes = isGoldOrSilver ? [523.25, 659.25, 783.99, 1046.5] : [440, 554.37, 659.25];
+    notes.forEach((f, idx) => this.tone(f, 0.34, 'triangle', 0.18, idx * 0.09));
+  }
+
+  private tone(
+    freq: number,
+    durationSec: number,
+    type: OscillatorType,
+    vol: number,
+    delaySec = 0
+  ): void {
     const audio = this.ready();
     if (!audio) return;
     const { ctx, out } = audio;
-    const now = ctx.currentTime;
-    const notes = isGoldOrSilver ? [523.25, 659.25, 783.99, 1046.5] : [440, 554.37, 659.25];
-    notes.forEach((f, idx) => {
-      const osc = ctx.createOscillator();
-      const gain = ctx.createGain();
-      osc.type = 'triangle';
-      const t = now + idx * 0.09;
-      osc.frequency.setValueAtTime(f, t);
-      gain.gain.setValueAtTime(0.18, t);
-      gain.gain.exponentialRampToValueAtTime(0.001, t + 0.35);
-      osc.connect(gain).connect(out);
-      osc.start(t);
-      osc.stop(t + 0.37);
-    });
+    const t = ctx.currentTime + delaySec;
+    const osc = ctx.createOscillator();
+    const gain = ctx.createGain();
+    osc.type = type;
+    osc.frequency.setValueAtTime(freq, t);
+    gain.gain.setValueAtTime(vol, t);
+    gain.gain.exponentialRampToValueAtTime(0.001, t + durationSec);
+    osc.connect(gain).connect(out);
+    osc.start(t);
+    osc.stop(t + durationSec + 0.02);
+  }
+
+  private noiseBurst(
+    freq: number,
+    durationSec: number,
+    filterType: BiquadFilterType,
+    vol: number,
+    delaySec = 0
+  ): void {
+    const audio = this.ready();
+    if (!audio || !this.noiseBuffer) return;
+    const { ctx, out } = audio;
+    const t = ctx.currentTime + delaySec;
+    const src = ctx.createBufferSource();
+    src.buffer = this.noiseBuffer;
+    const filter = ctx.createBiquadFilter();
+    filter.type = filterType;
+    filter.frequency.value = freq;
+    const gain = ctx.createGain();
+    gain.gain.setValueAtTime(vol, t);
+    gain.gain.exponentialRampToValueAtTime(0.001, t + durationSec);
+    src.connect(filter).connect(gain).connect(out);
+    src.start(t);
+    src.stop(t + durationSec + 0.02);
   }
 }

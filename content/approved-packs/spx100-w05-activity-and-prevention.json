@@ -1,0 +1,791 @@
+{
+  "packId": "spx100-w05-activity-and-prevention",
+  "packVersion": 1,
+  "title": "SPX100 Week 5: Physical activity and disease prevention",
+  "course": "SPX100",
+  "description": "Original formative practice based on the SPX100 canonical chatbot knowledge base. Physical activity and disease prevention.",
+  "approvedBy": "CourtIQ source check (original formative practice)",
+  "approvedAtIso": "2026-12-01T00:00:00.000Z",
+  "questions": [
+    {
+      "id": "spx100-w05-practice-001",
+      "version": 1,
+      "course": "SPX100",
+      "week": 5,
+      "topic": "Aetiology",
+      "learningOutcome": "Apply aetiology to the course content.",
+      "stem": "A group tracks low activity, insulin resistance and later disease incidence. What would a proposed pathway between them describe?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A diagnosis of every inactive participant"
+        },
+        {
+          "id": "b",
+          "text": "One possible contribution to disease aetiology"
+        },
+        {
+          "id": "c",
+          "text": "A direct measure of muscular strength"
+        },
+        {
+          "id": "d",
+          "text": "A guarantee that activity fully prevents disease"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Aetiology concerns how causes and contributing processes lead to disease. Multiple factors can operate together.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 5 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "The information in the case supports a limited decision. Aetiology concerns how causes and contributing processes lead to disease. Multiple factors can operate together.",
+        "c": "Check which response addresses the situation described. Aetiology concerns how causes and contributing processes lead to disease. Multiple factors can operate together.",
+        "d": "That conclusion is too broad for the evidence given. Aetiology concerns how causes and contributing processes lead to disease. Multiple factors can operate together."
+      }
+    },
+    {
+      "id": "spx100-w05-practice-002",
+      "version": 1,
+      "course": "SPX100",
+      "week": 5,
+      "topic": "Prevention",
+      "learningOutcome": "Apply prevention to the course content.",
+      "stem": "A city offers an accessible walking group for people who are currently inactive. What prevention logic supports it?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Address a modifiable risk factor before disease develops"
+        },
+        {
+          "id": "b",
+          "text": "Treat every group member as having the same diagnosed disease"
+        },
+        {
+          "id": "c",
+          "text": "Replace all primary healthcare services with exercise classes"
+        },
+        {
+          "id": "d",
+          "text": "Assume risk is determined only by inherited traits"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Promoting accessible activity can influence modifiable risk while many other determinants remain relevant.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 5 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "The information in the case supports a limited decision. Promoting accessible activity can influence modifiable risk while many other determinants remain relevant.",
+        "c": "Check which response addresses the situation described. Promoting accessible activity can influence modifiable risk while many other determinants remain relevant.",
+        "d": "That approach loses information needed for the decision. Promoting accessible activity can influence modifiable risk while many other determinants remain relevant."
+      }
+    },
+    {
+      "id": "spx100-w05-practice-003",
+      "version": 1,
+      "course": "SPX100",
+      "week": 5,
+      "topic": "Preventive pathways",
+      "learningOutcome": "Apply preventive pathways to the course content.",
+      "stem": "Why is a single exercise intervention unlikely to affect only one physiological system?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Daily movement acts only on the muscles directly used"
+        },
+        {
+          "id": "b",
+          "text": "Aerobic training affects circulation without any metabolic consequences"
+        },
+        {
+          "id": "c",
+          "text": "Risk depends on a single tissue across all diseases"
+        },
+        {
+          "id": "d",
+          "text": "Movement can influence metabolic, vascular and musculoskeletal pathways together"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Exercise creates interacting demands, so changes in one behaviour can affect several components of health.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 5 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That would leave part of the question unanswered. Exercise creates interacting demands, so changes in one behaviour can affect several components of health.",
+        "b": "Check which response addresses the situation described. Exercise creates interacting demands, so changes in one behaviour can affect several components of health.",
+        "c": "Check which response addresses the situation described. Exercise creates interacting demands, so changes in one behaviour can affect several components of health."
+      }
+    },
+    {
+      "id": "spx100-w05-practice-004",
+      "version": 1,
+      "course": "SPX100",
+      "week": 5,
+      "topic": "Cardiorespiratory capacity",
+      "learningOutcome": "Apply cardiorespiratory capacity to the course content.",
+      "stem": "Which measure represents the highest rate of oxygen uptake achievable during sufficiently demanding exercise?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Resting heart rate"
+        },
+        {
+          "id": "b",
+          "text": "Self-reported weekly sitting"
+        },
+        {
+          "id": "c",
+          "text": "VO₂max"
+        },
+        {
+          "id": "d",
+          "text": "Peak grip force"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "VO₂max reflects peak oxygen transport and utilisation during exercise under an appropriate testing protocol.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 5 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. VO₂max reflects peak oxygen transport and utilisation during exercise under an appropriate testing protocol.",
+        "b": "Check which response addresses the situation described. VO₂max reflects peak oxygen transport and utilisation during exercise under an appropriate testing protocol.",
+        "d": "Check which response addresses the situation described. VO₂max reflects peak oxygen transport and utilisation during exercise under an appropriate testing protocol."
+      }
+    },
+    {
+      "id": "spx100-w05-practice-005",
+      "version": 1,
+      "course": "SPX100",
+      "week": 5,
+      "topic": "Interpretation",
+      "learningOutcome": "Apply interpretation to the course content.",
+      "stem": "A person raises measured aerobic capacity while body mass remains stable. Which conclusion is supported?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The change in oxygen uptake must be from weight loss"
+        },
+        {
+          "id": "b",
+          "text": "Body mass is a substitute for all fitness outcomes"
+        },
+        {
+          "id": "c",
+          "text": "An adaptation can occur without a change on the scale"
+        },
+        {
+          "id": "d",
+          "text": "Meaningful health adaptations require visible weight loss"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Aerobic fitness and body mass are different outcomes. Changes in one need not track the other.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 5 learning materials",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Aerobic fitness and body mass are different outcomes. Changes in one need not track the other.",
+        "b": "Check which response addresses the situation described. Aerobic fitness and body mass are different outcomes. Changes in one need not track the other.",
+        "d": "Check which response addresses the situation described. Aerobic fitness and body mass are different outcomes. Changes in one need not track the other."
+      }
+    },
+    {
+      "id": "spx100-w05-practice-006",
+      "version": 1,
+      "course": "SPX100",
+      "week": 5,
+      "topic": "Adiposity",
+      "learningOutcome": "Apply adiposity to the course content.",
+      "stem": "Two people have comparable body mass. Which additional information can distinguish different compositions?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Only the colour of the scales they used"
+        },
+        {
+          "id": "b",
+          "text": "Estimates of fat and lean tissue distribution"
+        },
+        {
+          "id": "c",
+          "text": "Number of times they weighed themselves"
+        },
+        {
+          "id": "d",
+          "text": "Only the time they wake up each day"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Body mass combines multiple tissues. Adiposity refers to body fat and is not identified by total mass alone.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 5 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That would leave part of the question unanswered. Body mass combines multiple tissues. Adiposity refers to body fat and is not identified by total mass alone.",
+        "c": "Check which response addresses the situation described. Body mass combines multiple tissues. Adiposity refers to body fat and is not identified by total mass alone.",
+        "d": "That would leave part of the question unanswered. Body mass combines multiple tissues. Adiposity refers to body fat and is not identified by total mass alone."
+      }
+    },
+    {
+      "id": "spx100-w05-practice-007",
+      "version": 1,
+      "course": "SPX100",
+      "week": 5,
+      "topic": "Physical function",
+      "learningOutcome": "Apply physical function to the course content.",
+      "stem": "Which three capacities form the course's healthy-ageing physical function triad?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Muscle strength, bone health and balance"
+        },
+        {
+          "id": "b",
+          "text": "Flexibility, reaction time and standing height"
+        },
+        {
+          "id": "c",
+          "text": "Heart rate, agility and body fat percentage"
+        },
+        {
+          "id": "d",
+          "text": "Aerobic capacity, sprint speed and pain tolerance"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "The triad recognises the complementary contributions of force production, skeletal capacity and postural control.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 5 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "Check which response addresses the situation described. The triad recognises the complementary contributions of force production, skeletal capacity and postural control.",
+        "c": "Check which response addresses the situation described. The triad recognises the complementary contributions of force production, skeletal capacity and postural control.",
+        "d": "Check which response addresses the situation described. The triad recognises the complementary contributions of force production, skeletal capacity and postural control."
+      }
+    },
+    {
+      "id": "spx100-w05-practice-008",
+      "version": 1,
+      "course": "SPX100",
+      "week": 5,
+      "topic": "Physical function",
+      "learningOutcome": "Apply physical function to the course content.",
+      "stem": "Why can a walking-only programme leave part of the physical function triad undertrained?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Walking is always a sedentary behaviour"
+        },
+        {
+          "id": "b",
+          "text": "Walking necessarily reduces bone strength"
+        },
+        {
+          "id": "c",
+          "text": "The triad excludes anything related to function"
+        },
+        {
+          "id": "d",
+          "text": "Walking alone may provide limited progressive strength or balance challenge"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Adaptations are specific to the demands placed on each capacity.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 5 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That conclusion is too broad for the evidence given. Adaptations are specific to the demands placed on each capacity.",
+        "b": "Check which response addresses the situation described. Adaptations are specific to the demands placed on each capacity.",
+        "c": "Check which response addresses the situation described. Adaptations are specific to the demands placed on each capacity."
+      }
+    },
+    {
+      "id": "spx100-w05-practice-009",
+      "version": 1,
+      "course": "SPX100",
+      "week": 5,
+      "topic": "Healthy ageing",
+      "learningOutcome": "Apply healthy ageing to the course content.",
+      "stem": "A client is worried about chair rise and navigating uneven footpaths. Which functional pairing addresses the tasks most directly?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Upper-arm flexibility and seated reaction time"
+        },
+        {
+          "id": "b",
+          "text": "Only their resting metabolic rate"
+        },
+        {
+          "id": "c",
+          "text": "Sprint acceleration and breath-hold duration"
+        },
+        {
+          "id": "d",
+          "text": "Leg strength and balance"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Chair rise requires lower-limb force. Uneven surfaces add postural-control demands.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 5 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Chair rise requires lower-limb force. Uneven surfaces add postural-control demands.",
+        "b": "That would leave part of the question unanswered. Chair rise requires lower-limb force. Uneven surfaces add postural-control demands.",
+        "c": "Check which response addresses the situation described. Chair rise requires lower-limb force. Uneven surfaces add postural-control demands."
+      }
+    },
+    {
+      "id": "spx100-w05-practice-010",
+      "version": 1,
+      "course": "SPX100",
+      "week": 5,
+      "topic": "Sarcopenia",
+      "learningOutcome": "Apply sarcopenia to the course content.",
+      "stem": "Why should a learner avoid treating sarcopenia as another name for weight loss?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sarcopenia is defined by a short-term change in thirst"
+        },
+        {
+          "id": "b",
+          "text": "Any increase in weight excludes muscle loss"
+        },
+        {
+          "id": "c",
+          "text": "Loss of muscle strength and muscle mass or quality can occur with stable body weight"
+        },
+        {
+          "id": "d",
+          "text": "Scale weight identifies muscle strength directly"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Body weight alone does not distinguish muscle quantity, function or other tissues.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 5 learning materials",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Body weight alone does not distinguish muscle quantity, function or other tissues.",
+        "b": "Check which response addresses the situation described. Body weight alone does not distinguish muscle quantity, function or other tissues.",
+        "d": "Check which response addresses the situation described. Body weight alone does not distinguish muscle quantity, function or other tissues."
+      }
+    },
+    {
+      "id": "spx100-w05-practice-011",
+      "version": 1,
+      "course": "SPX100",
+      "week": 5,
+      "topic": "Bone health",
+      "learningOutcome": "Apply bone health to the course content.",
+      "stem": "Why is regular loading during development relevant to prevention later in life?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bone responds only when people become older"
+        },
+        {
+          "id": "b",
+          "text": "It can contribute to building skeletal capacity early"
+        },
+        {
+          "id": "c",
+          "text": "A single bout fixes peak bone mass permanently"
+        },
+        {
+          "id": "d",
+          "text": "Loading history is unrelated to skeletal adaptation"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "The life-course model considers building capacity early and preserving it later through suitable loading.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 5 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That would leave part of the question unanswered. The life-course model considers building capacity early and preserving it later through suitable loading.",
+        "c": "Check which response addresses the situation described. The life-course model considers building capacity early and preserving it later through suitable loading.",
+        "d": "Check which response addresses the situation described. The life-course model considers building capacity early and preserving it later through suitable loading."
+      }
+    },
+    {
+      "id": "spx100-w05-practice-012",
+      "version": 1,
+      "course": "SPX100",
+      "week": 5,
+      "topic": "Specific adaptation",
+      "learningOutcome": "Apply specific adaptation to the course content.",
+      "stem": "A programme wants to improve ability to carry shopping bags. Which outcome tracks adaptation closest to that goal?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A relevant strength or carrying task outcome"
+        },
+        {
+          "id": "b",
+          "text": "Minutes spent seated during one holiday"
+        },
+        {
+          "id": "c",
+          "text": "The diameter of a bike wheel"
+        },
+        {
+          "id": "d",
+          "text": "Number of workout posters in the centre"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Assessing a capacity used in the target task gives a more relevant indicator of change.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 5 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "Check which response addresses the situation described. Assessing a capacity used in the target task gives a more relevant indicator of change.",
+        "c": "Check which response addresses the situation described. Assessing a capacity used in the target task gives a more relevant indicator of change.",
+        "d": "Check which response addresses the situation described. Assessing a capacity used in the target task gives a more relevant indicator of change."
+      }
+    },
+    {
+      "id": "spx100-w05-practice-013",
+      "version": 1,
+      "course": "SPX100",
+      "week": 5,
+      "topic": "Cognitive health",
+      "learningOutcome": "Apply cognitive health to the course content.",
+      "stem": "Which definition correctly describes neuroplasticity?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The nervous system's capacity to change its organisation and function with experience"
+        },
+        {
+          "id": "b",
+          "text": "An increase in body fat caused only by sleep"
+        },
+        {
+          "id": "c",
+          "text": "The elasticity of tendons during a jump"
+        },
+        {
+          "id": "d",
+          "text": "The variability of device sampling frequency"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Neuroplasticity concerns adaptation within the nervous system in response to input and learning.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 5 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "That would leave part of the question unanswered. Neuroplasticity concerns adaptation within the nervous system in response to input and learning.",
+        "c": "Check which response addresses the situation described. Neuroplasticity concerns adaptation within the nervous system in response to input and learning.",
+        "d": "Check which response addresses the situation described. Neuroplasticity concerns adaptation within the nervous system in response to input and learning."
+      }
+    },
+    {
+      "id": "spx100-w05-practice-014",
+      "version": 1,
+      "course": "SPX100",
+      "week": 5,
+      "topic": "Risk and correlation",
+      "learningOutcome": "Apply risk and correlation to the course content.",
+      "stem": "Why avoid claiming that every chronic disease associated with inactivity was directly caused by it?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Observational evidence can never inform prevention"
+        },
+        {
+          "id": "b",
+          "text": "Physical activity and disease are always independent"
+        },
+        {
+          "id": "c",
+          "text": "A diagnosis eliminates relevant environmental factors"
+        },
+        {
+          "id": "d",
+          "text": "Associations can involve multiple causes and contextual influences"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Physical inactivity is a modifiable contributor. An association is not an individual causal verdict.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 5 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That conclusion is too broad for the evidence given. Physical inactivity is a modifiable contributor. An association is not an individual causal verdict.",
+        "b": "That conclusion is too broad for the evidence given. Physical inactivity is a modifiable contributor. An association is not an individual causal verdict.",
+        "c": "The information in the case supports a limited decision. Physical inactivity is a modifiable contributor. An association is not an individual causal verdict."
+      }
+    },
+    {
+      "id": "spx100-w05-practice-015",
+      "version": 1,
+      "course": "SPX100",
+      "week": 5,
+      "topic": "Assessment before planning",
+      "learningOutcome": "Apply assessment before planning to the course content.",
+      "stem": "A generic prevention plan uses the same jump task for everyone. What initial check makes planning more defensible?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Assume everyone has the same impact tolerance"
+        },
+        {
+          "id": "b",
+          "text": "Choose difficulty solely from date of birth"
+        },
+        {
+          "id": "c",
+          "text": "Assess goals, existing function and relevant risk before selecting the activity"
+        },
+        {
+          "id": "d",
+          "text": "Use programme attendance to infer every physiological capacity"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "A safe and relevant plan follows the person's situation, capabilities and priorities.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 5 learning materials",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That approach loses information needed for the decision. A safe and relevant plan follows the person's situation, capabilities and priorities.",
+        "b": "That would leave part of the question unanswered. A safe and relevant plan follows the person's situation, capabilities and priorities.",
+        "d": "That conclusion is too broad for the evidence given. A safe and relevant plan follows the person's situation, capabilities and priorities."
+      }
+    },
+    {
+      "id": "spx100-w05-practice-016",
+      "version": 1,
+      "course": "SPX100",
+      "week": 5,
+      "topic": "Programme balance",
+      "learningOutcome": "Apply programme balance to the course content.",
+      "stem": "A new programme improves endurance but leaves deliberate strength training out. What question should the team ask?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Can endurance minutes be relabelled as strength repetitions?"
+        },
+        {
+          "id": "b",
+          "text": "Which additional mode addresses the strength demands of the target population?"
+        },
+        {
+          "id": "c",
+          "text": "Should aerobic activity be ignored entirely?"
+        },
+        {
+          "id": "d",
+          "text": "Can one fitness outcome stand in for all other capacities?"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "A balanced programme can include more than one activity mode to support distinct adaptations.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 5 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. A balanced programme can include more than one activity mode to support distinct adaptations.",
+        "c": "That would leave part of the question unanswered. A balanced programme can include more than one activity mode to support distinct adaptations.",
+        "d": "Check which response addresses the situation described. A balanced programme can include more than one activity mode to support distinct adaptations."
+      }
+    },
+    {
+      "id": "spx100-w05-practice-017",
+      "version": 1,
+      "course": "SPX100",
+      "week": 5,
+      "topic": "Lifespan",
+      "learningOutcome": "Apply lifespan to the course content.",
+      "stem": "Which principle applies when comparing a school activity plan with a retirement-community plan?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Only the younger group can benefit from adaptation"
+        },
+        {
+          "id": "b",
+          "text": "The goals and movement demands should reflect life stage and function"
+        },
+        {
+          "id": "c",
+          "text": "Both groups must follow identical movements and loads"
+        },
+        {
+          "id": "d",
+          "text": "Later-life activity is irrelevant if childhood activity was low"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Physical activity can build and preserve capacity across life, with changes to dose and task needed for context.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 5 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That would leave part of the question unanswered. Physical activity can build and preserve capacity across life, with changes to dose and task needed for context.",
+        "c": "That conclusion is too broad for the evidence given. Physical activity can build and preserve capacity across life, with changes to dose and task needed for context.",
+        "d": "Check which response addresses the situation described. Physical activity can build and preserve capacity across life, with changes to dose and task needed for context."
+      }
+    },
+    {
+      "id": "spx100-w05-practice-018",
+      "version": 1,
+      "course": "SPX100",
+      "week": 5,
+      "topic": "Social value",
+      "learningOutcome": "Apply social value to the course content.",
+      "stem": "Which outcome fits a community-level evaluation of activity promotion?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Participation and access across multiple groups"
+        },
+        {
+          "id": "b",
+          "text": "Only one athlete's personal record"
+        },
+        {
+          "id": "c",
+          "text": "Average shoe size of the community"
+        },
+        {
+          "id": "d",
+          "text": "The coach's preferred technique"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Population interventions can affect social participation and access in addition to individual fitness markers.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 5 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "That would leave part of the question unanswered. Population interventions can affect social participation and access in addition to individual fitness markers.",
+        "c": "Check which response addresses the situation described. Population interventions can affect social participation and access in addition to individual fitness markers.",
+        "d": "Check which response addresses the situation described. Population interventions can affect social participation and access in addition to individual fitness markers."
+      }
+    },
+    {
+      "id": "spx100-w05-practice-019",
+      "version": 1,
+      "course": "SPX100",
+      "week": 5,
+      "topic": "Feasibility",
+      "learningOutcome": "Apply feasibility to the course content.",
+      "stem": "A preventive plan requires travel that participants cannot arrange. Which change is likely most useful?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Increase the session intensity so the travel seems worthwhile"
+        },
+        {
+          "id": "b",
+          "text": "Assume low attendance reflects a lack of interest"
+        },
+        {
+          "id": "c",
+          "text": "Retain the access barrier and track only completion among those attending"
+        },
+        {
+          "id": "d",
+          "text": "Work with participants to find a feasible local or home-based option"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Practical access affects delivered exposure. Fit the mode and setting to participants' circumstances.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 5 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Practical access affects delivered exposure. Fit the mode and setting to participants' circumstances.",
+        "b": "That approach loses information needed for the decision. Practical access affects delivered exposure. Fit the mode and setting to participants' circumstances.",
+        "c": "That would leave part of the question unanswered. Practical access affects delivered exposure. Fit the mode and setting to participants' circumstances."
+      }
+    },
+    {
+      "id": "spx100-w05-practice-020",
+      "version": 1,
+      "course": "SPX100",
+      "week": 5,
+      "topic": "Monitoring change",
+      "learningOutcome": "Apply monitoring change to the course content.",
+      "stem": "A case client improves balance confidence but aerobic performance has not changed. What should the practitioner conclude?",
+      "options": [
+        {
+          "id": "a",
+          "text": "All beneficial outcomes must be measurement error if one value stays stable"
+        },
+        {
+          "id": "b",
+          "text": "The programme produced identical change across capacities"
+        },
+        {
+          "id": "c",
+          "text": "Different components can change at different rates and should be tracked distinctly"
+        },
+        {
+          "id": "d",
+          "text": "Balance confidence is the same thing as VO₂max"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Functional and physiological outcomes answer different questions and can respond on different timelines.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 5 learning materials",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Functional and physiological outcomes answer different questions and can respond on different timelines.",
+        "b": "That conclusion is too broad for the evidence given. Functional and physiological outcomes answer different questions and can respond on different timelines.",
+        "d": "Check which response addresses the situation described. Functional and physiological outcomes answer different questions and can respond on different timelines."
+      }
+    }
+  ]
+}

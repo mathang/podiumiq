@@ -336,13 +336,19 @@ export class TrackAthlete3D {
     const dip = params.dipProgress ?? 0;
 
     if (params.mode === 'blocks-ready' || params.mode === 'blocks-set') {
+      this.resetAdditiveBones();
       if (this.idleAction && this.sprintAction) {
         this.sprintAction.weight = 0;
         this.idleAction.weight = 1;
         this.idleAction.time = 0;
+        this.idleAction.paused = false;
+        this.sprintAction.paused = false;
       }
       this.mixer.update(0);
-      this.resetAdditiveBones();
+      if (this.idleAction && this.sprintAction) {
+        this.idleAction.paused = true;
+        this.sprintAction.paused = true;
+      }
       if (params.mode === 'blocks-ready') {
         this.rotateBone('spine_01', 0.48, 0, 0);
         this.rotateBone('spine_02', 0.25, 0, 0);
@@ -366,7 +372,10 @@ export class TrackAthlete3D {
     const cadenceRate = clamp(params.speedMs / 6.2, 0.35, 1.85);
     this.sprintTime += params.dtSec * cadenceRate;
 
+    this.resetAdditiveBones();
     if (this.sprintAction && this.idleAction) {
+      this.idleAction.paused = false;
+      this.sprintAction.paused = false;
       if (params.mode === 'finished') {
         this.sprintAction.weight = 0.1;
         this.idleAction.weight = 0.9;
@@ -377,7 +386,10 @@ export class TrackAthlete3D {
       }
     }
     this.mixer.update(0);
-    this.resetAdditiveBones();
+    if (this.sprintAction && this.idleAction) {
+      this.idleAction.paused = true;
+      this.sprintAction.paused = true;
+    }
 
     if (params.mode === 'sprint') {
       // Lean forward slightly + crisp dip at finish tape
@@ -417,7 +429,9 @@ export class TrackAthlete3D {
   }
 
   private resetAdditiveBones(): void {
-    // Mixer already restored authored clip state onto bones during mixer.update(0).
+    for (const entry of this.bones.values()) {
+      entry.bone.quaternion.copy(entry.baseQuat);
+    }
   }
 
   private rotateBone(name: string, rx: number, ry: number, rz: number): void {

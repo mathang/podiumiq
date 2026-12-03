@@ -1,0 +1,791 @@
+{
+  "packId": "spx100-w10-behaviour-change-models",
+  "packVersion": 1,
+  "title": "SPX100 Week 10: Behaviour change models in practice",
+  "course": "SPX100",
+  "description": "Original formative practice based on the SPX100 canonical chatbot knowledge base. Behaviour change models in practice.",
+  "approvedBy": "CourtIQ source check (original formative practice)",
+  "approvedAtIso": "2026-12-01T00:00:00.000Z",
+  "questions": [
+    {
+      "id": "spx100-w10-practice-001",
+      "version": 1,
+      "course": "SPX100",
+      "week": 10,
+      "topic": "Health Belief Model",
+      "learningOutcome": "Apply health belief model to the course content.",
+      "stem": "A participant says high blood pressure could affect them personally. Which belief does this illustrate?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Perceived severity alone"
+        },
+        {
+          "id": "b",
+          "text": "A cue to action"
+        },
+        {
+          "id": "c",
+          "text": "Perceived susceptibility"
+        },
+        {
+          "id": "d",
+          "text": "Vicarious experience"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Susceptibility concerns perceived likelihood of a condition applying to oneself.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 10 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That would leave part of the question unanswered. Susceptibility concerns perceived likelihood of a condition applying to oneself.",
+        "b": "Check which response addresses the situation described. Susceptibility concerns perceived likelihood of a condition applying to oneself.",
+        "d": "Check which response addresses the situation described. Susceptibility concerns perceived likelihood of a condition applying to oneself."
+      }
+    },
+    {
+      "id": "spx100-w10-practice-002",
+      "version": 1,
+      "course": "SPX100",
+      "week": 10,
+      "topic": "Health Belief Model",
+      "learningOutcome": "Apply health belief model to the course content.",
+      "stem": "A person believes a condition could seriously affect their independence. Which construct does this describe?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Perceived ability to walk"
+        },
+        {
+          "id": "b",
+          "text": "Perceived severity"
+        },
+        {
+          "id": "c",
+          "text": "Number of cue exposures"
+        },
+        {
+          "id": "d",
+          "text": "A physiological measure of intensity"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Severity is the perceived seriousness of consequences.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 10 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Severity is the perceived seriousness of consequences.",
+        "c": "Check which response addresses the situation described. Severity is the perceived seriousness of consequences.",
+        "d": "Check which response addresses the situation described. Severity is the perceived seriousness of consequences."
+      }
+    },
+    {
+      "id": "spx100-w10-practice-003",
+      "version": 1,
+      "course": "SPX100",
+      "week": 10,
+      "topic": "Health Belief Model",
+      "learningOutcome": "Apply health belief model to the course content.",
+      "stem": "A pedestrian sees a routine lunch-time walking invitation and decides to join. What role can the invitation play?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cue to action"
+        },
+        {
+          "id": "b",
+          "text": "An exercise diagnosis"
+        },
+        {
+          "id": "c",
+          "text": "Perceived susceptibility by definition"
+        },
+        {
+          "id": "d",
+          "text": "Evidence of long-term adherence"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "A reminder, invitation or event can prompt an action without establishing maintenance.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 10 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "The information in the case supports a limited decision. A reminder, invitation or event can prompt an action without establishing maintenance.",
+        "c": "Check which response addresses the situation described. A reminder, invitation or event can prompt an action without establishing maintenance.",
+        "d": "Check which response addresses the situation described. A reminder, invitation or event can prompt an action without establishing maintenance."
+      }
+    },
+    {
+      "id": "spx100-w10-practice-004",
+      "version": 1,
+      "course": "SPX100",
+      "week": 10,
+      "topic": "Health Belief Model",
+      "learningOutcome": "Apply health belief model to the course content.",
+      "stem": "A client sees benefits of walking but worries about getting there safely. Which construct is directly raised?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Perceived severity of disease alone"
+        },
+        {
+          "id": "b",
+          "text": "A guaranteed improvement in relative risk"
+        },
+        {
+          "id": "c",
+          "text": "An orientation to competitive sport"
+        },
+        {
+          "id": "d",
+          "text": "Perceived barriers"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Barriers concern expected costs or obstacles to taking the recommended action.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 10 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That would leave part of the question unanswered. Barriers concern expected costs or obstacles to taking the recommended action.",
+        "b": "Check which response addresses the situation described. Barriers concern expected costs or obstacles to taking the recommended action.",
+        "c": "Check which response addresses the situation described. Barriers concern expected costs or obstacles to taking the recommended action."
+      }
+    },
+    {
+      "id": "spx100-w10-practice-005",
+      "version": 1,
+      "course": "SPX100",
+      "week": 10,
+      "topic": "Self-efficacy",
+      "learningOutcome": "Apply self-efficacy to the course content.",
+      "stem": "Which experience most directly strengthens confidence through mastery?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The participant only reads about someone else's success"
+        },
+        {
+          "id": "b",
+          "text": "The practitioner tells them they ought to be confident"
+        },
+        {
+          "id": "c",
+          "text": "The participant learns the rest of the group's names"
+        },
+        {
+          "id": "d",
+          "text": "The participant completes an agreed manageable walk several times"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Mastery experiences are the person's own experiences of successfully performing the behaviour.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 10 learning materials",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That would leave part of the question unanswered. Mastery experiences are the person's own experiences of successfully performing the behaviour.",
+        "b": "Check which response addresses the situation described. Mastery experiences are the person's own experiences of successfully performing the behaviour.",
+        "c": "Check which response addresses the situation described. Mastery experiences are the person's own experiences of successfully performing the behaviour."
+      }
+    },
+    {
+      "id": "spx100-w10-practice-006",
+      "version": 1,
+      "course": "SPX100",
+      "week": 10,
+      "topic": "Self-efficacy",
+      "learningOutcome": "Apply self-efficacy to the course content.",
+      "stem": "A client gains confidence after watching someone with a similar mobility level use adapted equipment. What source is this?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Direct mastery of the task"
+        },
+        {
+          "id": "b",
+          "text": "A biological dose-response curve"
+        },
+        {
+          "id": "c",
+          "text": "Vicarious experience"
+        },
+        {
+          "id": "d",
+          "text": "A recording of self-reported intensity"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Observing a similar person succeed can influence confidence before one's own attempt.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 10 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Observing a similar person succeed can influence confidence before one's own attempt.",
+        "b": "Check which response addresses the situation described. Observing a similar person succeed can influence confidence before one's own attempt.",
+        "d": "Check which response addresses the situation described. Observing a similar person succeed can influence confidence before one's own attempt."
+      }
+    },
+    {
+      "id": "spx100-w10-practice-007",
+      "version": 1,
+      "course": "SPX100",
+      "week": 10,
+      "topic": "Self-efficacy",
+      "learningOutcome": "Apply self-efficacy to the course content.",
+      "stem": "A facilitator gives credible encouragement after seeing the participant complete part of a movement. What source can it provide?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vicarious experience without any communication"
+        },
+        {
+          "id": "b",
+          "text": "Verbal persuasion"
+        },
+        {
+          "id": "c",
+          "text": "Measured bone density"
+        },
+        {
+          "id": "d",
+          "text": "Formal completion of every stage"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Task-specific encouragement can contribute to efficacy alongside actual practice and other sources.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 10 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Task-specific encouragement can contribute to efficacy alongside actual practice and other sources.",
+        "c": "Check which response addresses the situation described. Task-specific encouragement can contribute to efficacy alongside actual practice and other sources.",
+        "d": "That conclusion is too broad for the evidence given. Task-specific encouragement can contribute to efficacy alongside actual practice and other sources."
+      }
+    },
+    {
+      "id": "spx100-w10-practice-008",
+      "version": 1,
+      "course": "SPX100",
+      "week": 10,
+      "topic": "Self-efficacy",
+      "learningOutcome": "Apply self-efficacy to the course content.",
+      "stem": "A beginner interprets any normal exertion as a sign they are incapable of walking. Which source of efficacy is involved?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Interpretation of physiological or emotional states"
+        },
+        {
+          "id": "b",
+          "text": "A change in how many parks their area has"
+        },
+        {
+          "id": "c",
+          "text": "A difference between accreditation roles"
+        },
+        {
+          "id": "d",
+          "text": "A change in the location of the exercise test"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "People may use bodily feelings and emotions to judge whether they can continue a behaviour.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 10 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "Check which response addresses the situation described. People may use bodily feelings and emotions to judge whether they can continue a behaviour.",
+        "c": "Check which response addresses the situation described. People may use bodily feelings and emotions to judge whether they can continue a behaviour.",
+        "d": "Check which response addresses the situation described. People may use bodily feelings and emotions to judge whether they can continue a behaviour."
+      }
+    },
+    {
+      "id": "spx100-w10-practice-009",
+      "version": 1,
+      "course": "SPX100",
+      "week": 10,
+      "topic": "Stages of change",
+      "learningOutcome": "Apply stages of change to the course content.",
+      "stem": "A client is weighing up starting but has not chosen a session. Which response suits that stage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Explore their ambivalence and reasons before agreeing a plan"
+        },
+        {
+          "id": "b",
+          "text": "Assume they already maintain the programme"
+        },
+        {
+          "id": "c",
+          "text": "Set a rigid maintenance relapse plan as the first action"
+        },
+        {
+          "id": "d",
+          "text": "Count their intention as completed physical activity"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "In contemplation, discussing trade-offs can help someone decide their next step.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 10 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "That approach loses information needed for the decision. In contemplation, discussing trade-offs can help someone decide their next step.",
+        "c": "Check which response addresses the situation described. In contemplation, discussing trade-offs can help someone decide their next step.",
+        "d": "Check which response addresses the situation described. In contemplation, discussing trade-offs can help someone decide their next step."
+      }
+    },
+    {
+      "id": "spx100-w10-practice-010",
+      "version": 1,
+      "course": "SPX100",
+      "week": 10,
+      "topic": "Stages of change",
+      "learningOutcome": "Apply stages of change to the course content.",
+      "stem": "What interpretation best reflects a lapse after a busy fortnight?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A lapse proves that prior improvements were impossible"
+        },
+        {
+          "id": "b",
+          "text": "A lapse means the person can no longer practise the activity"
+        },
+        {
+          "id": "c",
+          "text": "Every lapse requires the same new exercise frequency"
+        },
+        {
+          "id": "d",
+          "text": "Behaviour can cycle and the plan can be adjusted to support restarting"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Change is often non-linear. Reviewing circumstances supports re-engagement.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 10 learning materials",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That conclusion is too broad for the evidence given. Change is often non-linear. Reviewing circumstances supports re-engagement.",
+        "b": "Check which response addresses the situation described. Change is often non-linear. Reviewing circumstances supports re-engagement.",
+        "c": "That conclusion is too broad for the evidence given. Change is often non-linear. Reviewing circumstances supports re-engagement."
+      }
+    },
+    {
+      "id": "spx100-w10-practice-011",
+      "version": 1,
+      "course": "SPX100",
+      "week": 10,
+      "topic": "Practical behaviour strategy",
+      "learningOutcome": "Apply practical behaviour strategy to the course content.",
+      "stem": "Which intervention is primarily behavioural rather than increasing awareness?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Read a leaflet about the prevalence of inactivity"
+        },
+        {
+          "id": "b",
+          "text": "List possible health effects without acting"
+        },
+        {
+          "id": "c",
+          "text": "Arrange a concrete cue and track whether the action is completed"
+        },
+        {
+          "id": "d",
+          "text": "Reflect privately on the importance of change only"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "A behavioural process changes the environment or what the person does.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 10 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. A behavioural process changes the environment or what the person does.",
+        "b": "Check which response addresses the situation described. A behavioural process changes the environment or what the person does.",
+        "d": "That would leave part of the question unanswered. A behavioural process changes the environment or what the person does."
+      }
+    },
+    {
+      "id": "spx100-w10-practice-012",
+      "version": 1,
+      "course": "SPX100",
+      "week": 10,
+      "topic": "Clinical reasoning",
+      "learningOutcome": "Apply clinical reasoning to the course content.",
+      "stem": "A client thinks activity is highly important but gives very low confidence. What should the practitioner explore next?",
+      "options": [
+        {
+          "id": "a",
+          "text": "How to convince them that the benefits are important again"
+        },
+        {
+          "id": "b",
+          "text": "What smaller step or support would make action more achievable"
+        },
+        {
+          "id": "c",
+          "text": "How to test maximum fitness before discussing the barrier"
+        },
+        {
+          "id": "d",
+          "text": "Whether their low confidence can be ignored because importance is high"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Importance and confidence are different. The stated barrier suggests a need to build efficacy.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 10 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Importance and confidence are different. The stated barrier suggests a need to build efficacy.",
+        "c": "Check which response addresses the situation described. Importance and confidence are different. The stated barrier suggests a need to build efficacy.",
+        "d": "Check which response addresses the situation described. Importance and confidence are different. The stated barrier suggests a need to build efficacy."
+      }
+    },
+    {
+      "id": "spx100-w10-practice-013",
+      "version": 1,
+      "course": "SPX100",
+      "week": 10,
+      "topic": "Learning readiness",
+      "learningOutcome": "Apply learning readiness to the course content.",
+      "stem": "A person says, “I haven't decided to change and want to understand my options.” Which exchange best respects that?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Announce a fixed plan they must start today"
+        },
+        {
+          "id": "b",
+          "text": "Offer information with permission and invite their perspective"
+        },
+        {
+          "id": "c",
+          "text": "Record agreement without discussing the options"
+        },
+        {
+          "id": "d",
+          "text": "Use fear to force an immediate commitment"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Collaboration and permission preserve autonomy while supporting an informed decision.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 10 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Collaboration and permission preserve autonomy while supporting an informed decision.",
+        "c": "Check which response addresses the situation described. Collaboration and permission preserve autonomy while supporting an informed decision.",
+        "d": "Check which response addresses the situation described. Collaboration and permission preserve autonomy while supporting an informed decision."
+      }
+    },
+    {
+      "id": "spx100-w10-practice-014",
+      "version": 1,
+      "course": "SPX100",
+      "week": 10,
+      "topic": "PACE spirit",
+      "learningOutcome": "Apply pace spirit to the course content.",
+      "stem": "Which interaction illustrates partnership in motivational interviewing?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The practitioner and client jointly agree the purpose of the conversation"
+        },
+        {
+          "id": "b",
+          "text": "The practitioner makes every decision before the interview"
+        },
+        {
+          "id": "c",
+          "text": "The client must choose from one option only"
+        },
+        {
+          "id": "d",
+          "text": "The practitioner treats the conversation as a compliance test"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Partnership means working together, recognising both professional and lived expertise.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 10 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "That conclusion is too broad for the evidence given. Partnership means working together, recognising both professional and lived expertise.",
+        "c": "That would leave part of the question unanswered. Partnership means working together, recognising both professional and lived expertise.",
+        "d": "Check which response addresses the situation described. Partnership means working together, recognising both professional and lived expertise."
+      }
+    },
+    {
+      "id": "spx100-w10-practice-015",
+      "version": 1,
+      "course": "SPX100",
+      "week": 10,
+      "topic": "PACE spirit",
+      "learningOutcome": "Apply pace spirit to the course content.",
+      "stem": "Which question most directly evokes the client's own reasons to change?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Will you accept my reason to be more active?"
+        },
+        {
+          "id": "b",
+          "text": "Can I tell you your goal before you speak?"
+        },
+        {
+          "id": "c",
+          "text": "Why did you fail the fixed plan?"
+        },
+        {
+          "id": "d",
+          "text": "What would be different in your day if you started moving a little more?"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Evocation draws out the person's motivations and perspective.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 10 learning materials",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Evocation draws out the person's motivations and perspective.",
+        "b": "Check which response addresses the situation described. Evocation draws out the person's motivations and perspective.",
+        "c": "Check which response addresses the situation described. Evocation draws out the person's motivations and perspective."
+      }
+    },
+    {
+      "id": "spx100-w10-practice-016",
+      "version": 1,
+      "course": "SPX100",
+      "week": 10,
+      "topic": "PACE spirit",
+      "learningOutcome": "Apply pace spirit to the course content.",
+      "stem": "What does support for autonomy look like if a client declines the first option?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Treat refusal as a reason to disregard their preference"
+        },
+        {
+          "id": "b",
+          "text": "Make the same option mandatory by changing the wording"
+        },
+        {
+          "id": "c",
+          "text": "Explore alternatives and acknowledge their right to choose"
+        },
+        {
+          "id": "d",
+          "text": "Record a completed plan despite their dismissal"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Acceptance and respect help the client make choices about their own behaviour.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 10 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Acceptance and respect help the client make choices about their own behaviour.",
+        "b": "Check which response addresses the situation described. Acceptance and respect help the client make choices about their own behaviour.",
+        "d": "Check which response addresses the situation described. Acceptance and respect help the client make choices about their own behaviour."
+      }
+    },
+    {
+      "id": "spx100-w10-practice-017",
+      "version": 1,
+      "course": "SPX100",
+      "week": 10,
+      "topic": "SMART and safety",
+      "learningOutcome": "Apply smart and safety to the course content.",
+      "stem": "Which proposed goal is both measurable and clinically filtered in a classroom planning case?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Start maximal exercise every day before screening"
+        },
+        {
+          "id": "b",
+          "text": "Guarantee full recovery within four sessions"
+        },
+        {
+          "id": "c",
+          "text": "After relevant guidance, record two agreed short walks and review response next week"
+        },
+        {
+          "id": "d",
+          "text": "Aim to exercise more with no discussion or review"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "A plan can be specific and time-bound while still requiring a safe context and a monitoring step.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 10 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That conclusion is too broad for the evidence given. A plan can be specific and time-bound while still requiring a safe context and a monitoring step.",
+        "b": "That conclusion is too broad for the evidence given. A plan can be specific and time-bound while still requiring a safe context and a monitoring step.",
+        "d": "Check which response addresses the situation described. A plan can be specific and time-bound while still requiring a safe context and a monitoring step."
+      }
+    },
+    {
+      "id": "spx100-w10-practice-018",
+      "version": 1,
+      "course": "SPX100",
+      "week": 10,
+      "topic": "Permission to advise",
+      "learningOutcome": "Apply permission to advise to the course content.",
+      "stem": "A client asks for information about different movement options. Which sequence aligns with collaborative counselling?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Deliver a long lecture and assume the decision is complete"
+        },
+        {
+          "id": "b",
+          "text": "Ask what they know, offer relevant information with permission and check their reaction"
+        },
+        {
+          "id": "c",
+          "text": "Reject the request because sharing information is never allowed"
+        },
+        {
+          "id": "d",
+          "text": "Provide instructions without listening to goals or concerns"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Elicit, provide and elicit keeps advice responsive and checks understanding.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 10 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That approach loses information needed for the decision. Elicit, provide and elicit keeps advice responsive and checks understanding.",
+        "c": "That conclusion is too broad for the evidence given. Elicit, provide and elicit keeps advice responsive and checks understanding.",
+        "d": "Check which response addresses the situation described. Elicit, provide and elicit keeps advice responsive and checks understanding."
+      }
+    },
+    {
+      "id": "spx100-w10-practice-019",
+      "version": 1,
+      "course": "SPX100",
+      "week": 10,
+      "topic": "Context",
+      "learningOutcome": "Apply context to the course content.",
+      "stem": "A new schedule allows a client to attend, but they still anticipate being judged in class. What matters next?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Explore confidence and emotional context alongside the improved opportunity"
+        },
+        {
+          "id": "b",
+          "text": "Conclude all barriers vanished when scheduling changed"
+        },
+        {
+          "id": "c",
+          "text": "Measure only the time spent travelling"
+        },
+        {
+          "id": "d",
+          "text": "Treat attendance as a diagnosis of motivation"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Different barriers can remain after an access change. Understanding the reason informs support.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 10 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "Check which response addresses the situation described. Different barriers can remain after an access change. Understanding the reason informs support.",
+        "c": "That would leave part of the question unanswered. Different barriers can remain after an access change. Understanding the reason informs support.",
+        "d": "The information in the case supports a limited decision. Different barriers can remain after an access change. Understanding the reason informs support."
+      }
+    },
+    {
+      "id": "spx100-w10-practice-020",
+      "version": 1,
+      "course": "SPX100",
+      "week": 10,
+      "topic": "Reviewing a plan",
+      "learningOutcome": "Apply reviewing a plan to the course content.",
+      "stem": "After a missed session, which question is most likely to produce a workable change?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Can we assume the programme was followed anyway?"
+        },
+        {
+          "id": "b",
+          "text": "Why did you ignore the health advice?"
+        },
+        {
+          "id": "c",
+          "text": "Should we double the required sessions immediately?"
+        },
+        {
+          "id": "d",
+          "text": "What got in the way, and what would make the next attempt easier?"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Review can identify context and adjust the next step without attributing all difficulties to motivation.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 10 learning materials",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That approach loses information needed for the decision. Review can identify context and adjust the next step without attributing all difficulties to motivation.",
+        "b": "That approach loses information needed for the decision. Review can identify context and adjust the next step without attributing all difficulties to motivation.",
+        "c": "Check which response addresses the situation described. Review can identify context and adjust the next step without attributing all difficulties to motivation."
+      }
+    }
+  ]
+}

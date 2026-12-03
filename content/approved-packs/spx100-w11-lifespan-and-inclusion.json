@@ -1,0 +1,791 @@
+{
+  "packId": "spx100-w11-lifespan-and-inclusion",
+  "packVersion": 1,
+  "title": "SPX100 Week 11: Physical activity across the lifespan",
+  "course": "SPX100",
+  "description": "Original formative practice based on the SPX100 canonical chatbot knowledge base. Physical activity across the lifespan.",
+  "approvedBy": "CourtIQ source check (original formative practice)",
+  "approvedAtIso": "2026-12-01T00:00:00.000Z",
+  "questions": [
+    {
+      "id": "spx100-w11-practice-001",
+      "version": 1,
+      "course": "SPX100",
+      "week": 11,
+      "topic": "Screening and inclusion",
+      "learningOutcome": "Apply screening and inclusion to the course content.",
+      "stem": "Why ask about relevant health changes before a diverse community class?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Everyone should perform the same maximal test first"
+        },
+        {
+          "id": "b",
+          "text": "The latest group attendance list substitutes for screening"
+        },
+        {
+          "id": "c",
+          "text": "A participant's age alone establishes their current status"
+        },
+        {
+          "id": "d",
+          "text": "New information can alter activity, supervision or referral needs"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Screening is individual and relevant health information may change between sessions.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 11 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Screening is individual and relevant health information may change between sessions.",
+        "b": "Check which response addresses the situation described. Screening is individual and relevant health information may change between sessions.",
+        "c": "That would leave part of the question unanswered. Screening is individual and relevant health information may change between sessions."
+      }
+    },
+    {
+      "id": "spx100-w11-practice-002",
+      "version": 1,
+      "course": "SPX100",
+      "week": 11,
+      "topic": "Lifespan",
+      "learningOutcome": "Apply lifespan to the course content.",
+      "stem": "Why adapt activity opportunities for children and adolescents?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Adult sport practice can always be copied exactly"
+        },
+        {
+          "id": "b",
+          "text": "Long-term skill depends entirely on early rankings"
+        },
+        {
+          "id": "c",
+          "text": "Development, enjoyment and skill-building influence suitable participation"
+        },
+        {
+          "id": "d",
+          "text": "Every youth activity session should use the same structure"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "The developmental and social contexts influence fit and future participation.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 11 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That conclusion is too broad for the evidence given. The developmental and social contexts influence fit and future participation.",
+        "b": "That would leave part of the question unanswered. The developmental and social contexts influence fit and future participation.",
+        "d": "That conclusion is too broad for the evidence given. The developmental and social contexts influence fit and future participation."
+      }
+    },
+    {
+      "id": "spx100-w11-practice-003",
+      "version": 1,
+      "course": "SPX100",
+      "week": 11,
+      "topic": "Adult planning",
+      "learningOutcome": "Apply adult planning to the course content.",
+      "stem": "Which question supports translation of group-level guidance into a particular adult's plan?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Can I prescribe the benchmark without asking about your circumstances?"
+        },
+        {
+          "id": "b",
+          "text": "What movement types and weekly routines are realistic for you?"
+        },
+        {
+          "id": "c",
+          "text": "Which competitor's routine is hardest?"
+        },
+        {
+          "id": "d",
+          "text": "Can I infer the whole history from one activity result?"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Guidelines are population-level anchors. Applying them requires individual context.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 11 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Guidelines are population-level anchors. Applying them requires individual context.",
+        "c": "Check which response addresses the situation described. Guidelines are population-level anchors. Applying them requires individual context.",
+        "d": "That approach loses information needed for the decision. Guidelines are population-level anchors. Applying them requires individual context."
+      }
+    },
+    {
+      "id": "spx100-w11-practice-004",
+      "version": 1,
+      "course": "SPX100",
+      "week": 11,
+      "topic": "Older adults",
+      "learningOutcome": "Apply older adults to the course content.",
+      "stem": "Why include a functional task when discussing goals with an older adult?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It links the plan to something they need or value in daily life"
+        },
+        {
+          "id": "b",
+          "text": "Functional tasks are proof of a specific diagnosis"
+        },
+        {
+          "id": "c",
+          "text": "Daily tasks must be replaced by competitive tests"
+        },
+        {
+          "id": "d",
+          "text": "Age determines everyone's mobility goals"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Functional goals can guide relevant movements while respecting preferences and clinical context.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 11 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "The information in the case supports a limited decision. Functional goals can guide relevant movements while respecting preferences and clinical context.",
+        "c": "Check which response addresses the situation described. Functional goals can guide relevant movements while respecting preferences and clinical context.",
+        "d": "Check which response addresses the situation described. Functional goals can guide relevant movements while respecting preferences and clinical context."
+      }
+    },
+    {
+      "id": "spx100-w11-practice-005",
+      "version": 1,
+      "course": "SPX100",
+      "week": 11,
+      "topic": "Older adults",
+      "learningOutcome": "Apply older adults to the course content.",
+      "stem": "A service sees two people of the same age with very different movement ability. What should guide modification?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Individual function, preferences and relevant health information"
+        },
+        {
+          "id": "b",
+          "text": "Chronological age as the only measure"
+        },
+        {
+          "id": "c",
+          "text": "A universal starting load chosen by age"
+        },
+        {
+          "id": "d",
+          "text": "Which person's appointment is earlier"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Age can inform context, but function and support needs vary substantially.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 11 learning materials",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "That would leave part of the question unanswered. Age can inform context, but function and support needs vary substantially.",
+        "c": "Check which response addresses the situation described. Age can inform context, but function and support needs vary substantially.",
+        "d": "Check which response addresses the situation described. Age can inform context, but function and support needs vary substantially."
+      }
+    },
+    {
+      "id": "spx100-w11-practice-006",
+      "version": 1,
+      "course": "SPX100",
+      "week": 11,
+      "topic": "Pregnancy",
+      "learningOutcome": "Apply pregnancy to the course content.",
+      "stem": "A fictional client discloses a new concerning health symptom before pregnancy-related exercise. What is within the student's role?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Issue independent medical clearance"
+        },
+        {
+          "id": "b",
+          "text": "Continue the planned session to see if the symptom goes away"
+        },
+        {
+          "id": "c",
+          "text": "Assume every pregnancy programme is the same"
+        },
+        {
+          "id": "d",
+          "text": "Pause and seek appropriate clinical guidance before adjusting the exercise plan"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Possible concerns require action within professional scope and individual guidance.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 11 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "The information in the case supports a limited decision. Possible concerns require action within professional scope and individual guidance.",
+        "b": "Check which response addresses the situation described. Possible concerns require action within professional scope and individual guidance.",
+        "c": "That conclusion is too broad for the evidence given. Possible concerns require action within professional scope and individual guidance."
+      }
+    },
+    {
+      "id": "spx100-w11-practice-007",
+      "version": 1,
+      "course": "SPX100",
+      "week": 11,
+      "topic": "Pregnancy",
+      "learningOutcome": "Apply pregnancy to the course content.",
+      "stem": "What makes a study example of physical activity planning during pregnancy defensible?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It treats pregnancy status as proof that one intensity fits all"
+        },
+        {
+          "id": "b",
+          "text": "It independently diagnoses or excludes all complications"
+        },
+        {
+          "id": "c",
+          "text": "It considers prior activity, individual needs, clinical guidance and relevant modifications"
+        },
+        {
+          "id": "d",
+          "text": "It selects an exercise solely from a social media video"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "The course emphasises screening, appropriate clinical input and individualisation.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 11 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. The course emphasises screening, appropriate clinical input and individualisation.",
+        "b": "The information in the case supports a limited decision. The course emphasises screening, appropriate clinical input and individualisation.",
+        "d": "That would leave part of the question unanswered. The course emphasises screening, appropriate clinical input and individualisation."
+      }
+    },
+    {
+      "id": "spx100-w11-practice-008",
+      "version": 1,
+      "course": "SPX100",
+      "week": 11,
+      "topic": "Disability-informed planning",
+      "learningOutcome": "Apply disability-informed planning to the course content.",
+      "stem": "A participant says the standard test setup does not suit the way they move. What should the practitioner do?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Assume their diagnosis indicates all access preferences"
+        },
+        {
+          "id": "b",
+          "text": "Ask about preferences and adapt instructions or equipment while documenting the change"
+        },
+        {
+          "id": "c",
+          "text": "Change the result after the test to match the original scale"
+        },
+        {
+          "id": "d",
+          "text": "Use the recorded label as a substitute for observation"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Adaptation should be chosen with the participant. Documenting it helps interpret the resulting measure.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 11 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "The information in the case supports a limited decision. Adaptation should be chosen with the participant. Documenting it helps interpret the resulting measure.",
+        "c": "Check which response addresses the situation described. Adaptation should be chosen with the participant. Documenting it helps interpret the resulting measure.",
+        "d": "Check which response addresses the situation described. Adaptation should be chosen with the participant. Documenting it helps interpret the resulting measure."
+      }
+    },
+    {
+      "id": "spx100-w11-practice-009",
+      "version": 1,
+      "course": "SPX100",
+      "week": 11,
+      "topic": "Disability access",
+      "learningOutcome": "Apply disability access to the course content.",
+      "stem": "A programme moves to an accessible building but people still report difficulty following spoken cues. What should be adapted?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Only the location of the front entrance"
+        },
+        {
+          "id": "b",
+          "text": "The communication format, guided by participant preference"
+        },
+        {
+          "id": "c",
+          "text": "The participants' classification labels"
+        },
+        {
+          "id": "d",
+          "text": "The font on an unrelated website alone"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Physical and communication access are both needed for inclusion.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 11 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That would leave part of the question unanswered. Physical and communication access are both needed for inclusion.",
+        "c": "Check which response addresses the situation described. Physical and communication access are both needed for inclusion.",
+        "d": "That would leave part of the question unanswered. Physical and communication access are both needed for inclusion."
+      }
+    },
+    {
+      "id": "spx100-w11-practice-010",
+      "version": 1,
+      "course": "SPX100",
+      "week": 11,
+      "topic": "Disability-informed language",
+      "learningOutcome": "Apply disability-informed language to the course content.",
+      "stem": "A practitioner is unsure how a participant wants their disability described. Which response is most respectful?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ask their preference and use the terminology they choose"
+        },
+        {
+          "id": "b",
+          "text": "Assume one phrasing is preferred by everyone"
+        },
+        {
+          "id": "c",
+          "text": "Discuss the label publicly before asking"
+        },
+        {
+          "id": "d",
+          "text": "Avoid including the participant in decisions about language"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Respectful communication recognises individual preference and privacy.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 11 learning materials",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "That approach loses information needed for the decision. Respectful communication recognises individual preference and privacy.",
+        "c": "Check which response addresses the situation described. Respectful communication recognises individual preference and privacy.",
+        "d": "Check which response addresses the situation described. Respectful communication recognises individual preference and privacy."
+      }
+    },
+    {
+      "id": "spx100-w11-practice-011",
+      "version": 1,
+      "course": "SPX100",
+      "week": 11,
+      "topic": "Proportionate universalism",
+      "learningOutcome": "Apply proportionate universalism to the course content.",
+      "stem": "Which policy example best illustrates this principle?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Offer a single identical service even when it excludes some groups"
+        },
+        {
+          "id": "b",
+          "text": "Limit all support to people already able to attend"
+        },
+        {
+          "id": "c",
+          "text": "Give additional resources only where barriers are lowest"
+        },
+        {
+          "id": "d",
+          "text": "Make services available to all and add support in proportion to access barriers"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "The principle combines universal availability with a level of support suited to need.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 11 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That conclusion is too broad for the evidence given. The principle combines universal availability with a level of support suited to need.",
+        "b": "Check which response addresses the situation described. The principle combines universal availability with a level of support suited to need.",
+        "c": "That would leave part of the question unanswered. The principle combines universal availability with a level of support suited to need."
+      }
+    },
+    {
+      "id": "spx100-w11-practice-012",
+      "version": 1,
+      "course": "SPX100",
+      "week": 11,
+      "topic": "Co-design",
+      "learningOutcome": "Apply co-design to the course content.",
+      "stem": "Which decision best demonstrates co-design?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Users see the final flyer after every decision is fixed"
+        },
+        {
+          "id": "b",
+          "text": "Researchers replace consultation with demographic assumptions"
+        },
+        {
+          "id": "c",
+          "text": "Potential users help choose how and where the programme is delivered"
+        },
+        {
+          "id": "d",
+          "text": "Each team selects activities in isolation before contact"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Co-design shares decision-making with affected people during design, not just after.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 11 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That conclusion is too broad for the evidence given. Co-design shares decision-making with affected people during design, not just after.",
+        "b": "Check which response addresses the situation described. Co-design shares decision-making with affected people during design, not just after.",
+        "d": "Check which response addresses the situation described. Co-design shares decision-making with affected people during design, not just after."
+      }
+    },
+    {
+      "id": "spx100-w11-practice-013",
+      "version": 1,
+      "course": "SPX100",
+      "week": 11,
+      "topic": "Social audit",
+      "learningOutcome": "Apply social audit to the course content.",
+      "stem": "What question aligns with a social audit of a new activity service?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Which exercise has the greatest theoretical energy cost only?"
+        },
+        {
+          "id": "b",
+          "text": "Can the brochure replace feedback from participants?"
+        },
+        {
+          "id": "c",
+          "text": "Who can use the service, who faces barriers and what evidence shows the differences?"
+        },
+        {
+          "id": "d",
+          "text": "Did all participants choose the same nickname?"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "A social audit considers how a service works for different groups and what improvements are needed.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 11 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That would leave part of the question unanswered. A social audit considers how a service works for different groups and what improvements are needed.",
+        "b": "Check which response addresses the situation described. A social audit considers how a service works for different groups and what improvements are needed.",
+        "d": "Check which response addresses the situation described. A social audit considers how a service works for different groups and what improvements are needed."
+      }
+    },
+    {
+      "id": "spx100-w11-practice-014",
+      "version": 1,
+      "course": "SPX100",
+      "week": 11,
+      "topic": "Priority communities",
+      "learningOutcome": "Apply priority communities to the course content.",
+      "stem": "Why avoid treating one priority community as internally uniform?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Group membership establishes the most useful activity for every person"
+        },
+        {
+          "id": "b",
+          "text": "People may have different resources, preferences and intersecting barriers"
+        },
+        {
+          "id": "c",
+          "text": "The diversity within groups prevents any community partnership"
+        },
+        {
+          "id": "d",
+          "text": "All priorities are determined by age alone"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Inclusive work recognises individual experiences as well as group-level inequities.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 11 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That conclusion is too broad for the evidence given. Inclusive work recognises individual experiences as well as group-level inequities.",
+        "c": "Check which response addresses the situation described. Inclusive work recognises individual experiences as well as group-level inequities.",
+        "d": "That would leave part of the question unanswered. Inclusive work recognises individual experiences as well as group-level inequities."
+      }
+    },
+    {
+      "id": "spx100-w11-practice-015",
+      "version": 1,
+      "course": "SPX100",
+      "week": 11,
+      "topic": "Monitoring",
+      "learningOutcome": "Apply monitoring to the course content.",
+      "stem": "A learner modifies a protocol to fit a person's movement needs. What helps interpret comparisons over time?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Record the adaptation and repeat or explain the same conditions"
+        },
+        {
+          "id": "b",
+          "text": "Omit adaptations from the record to simplify reporting"
+        },
+        {
+          "id": "c",
+          "text": "Treat a changed setup as identical automatically"
+        },
+        {
+          "id": "d",
+          "text": "Only compare the person with an unrelated competitive group"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Standardising or recording task conditions helps distinguish change in performance from change in method.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 11 learning materials",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "That approach loses information needed for the decision. Standardising or recording task conditions helps distinguish change in performance from change in method.",
+        "c": "That conclusion is too broad for the evidence given. Standardising or recording task conditions helps distinguish change in performance from change in method.",
+        "d": "That would leave part of the question unanswered. Standardising or recording task conditions helps distinguish change in performance from change in method."
+      }
+    },
+    {
+      "id": "spx100-w11-practice-016",
+      "version": 1,
+      "course": "SPX100",
+      "week": 11,
+      "topic": "Referral and scope",
+      "learningOutcome": "Apply referral and scope to the course content.",
+      "stem": "A request exceeds what an exercise practitioner is competent to assess. What is the appropriate professional action?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Assume a more complex request always fits the practitioner's scope"
+        },
+        {
+          "id": "b",
+          "text": "Select a diagnosis based on a programme intake form"
+        },
+        {
+          "id": "c",
+          "text": "Stop discussing how the person can access care"
+        },
+        {
+          "id": "d",
+          "text": "Explain the scope boundary and connect the person with suitable qualified support"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Contract and training boundaries matter. An onward referral can preserve access to appropriate support.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 11 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That conclusion is too broad for the evidence given. Contract and training boundaries matter. An onward referral can preserve access to appropriate support.",
+        "b": "The information in the case supports a limited decision. Contract and training boundaries matter. An onward referral can preserve access to appropriate support.",
+        "c": "Check which response addresses the situation described. Contract and training boundaries matter. An onward referral can preserve access to appropriate support."
+      }
+    },
+    {
+      "id": "spx100-w11-practice-017",
+      "version": 1,
+      "course": "SPX100",
+      "week": 11,
+      "topic": "Adapting opportunity",
+      "learningOutcome": "Apply adapting opportunity to the course content.",
+      "stem": "A rural group cannot travel to a specialised centre every week. Which option addresses opportunity?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Increase the target number of journeys to improve commitment"
+        },
+        {
+          "id": "b",
+          "text": "Use low attendance as the sole indicator of confidence"
+        },
+        {
+          "id": "c",
+          "text": "Remove all follow-up until the group can travel"
+        },
+        {
+          "id": "d",
+          "text": "Work with the group to develop suitable local or supported remote options"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Distance and service availability can affect access. Adapted formats should meet actual needs.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 11 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Distance and service availability can affect access. Adapted formats should meet actual needs.",
+        "b": "Check which response addresses the situation described. Distance and service availability can affect access. Adapted formats should meet actual needs.",
+        "c": "Check which response addresses the situation described. Distance and service availability can affect access. Adapted formats should meet actual needs."
+      }
+    },
+    {
+      "id": "spx100-w11-practice-018",
+      "version": 1,
+      "course": "SPX100",
+      "week": 11,
+      "topic": "Safety and autonomy",
+      "learningOutcome": "Apply safety and autonomy to the course content.",
+      "stem": "A client prefers an option different from the practitioner’s usual routine. What should guide the discussion?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Whether it matches the practitioner's favourite mode exactly"
+        },
+        {
+          "id": "b",
+          "text": "Whether it produces the same trial score for every person"
+        },
+        {
+          "id": "c",
+          "text": "Whether it meets the person's goal, is appropriate and can be monitored"
+        },
+        {
+          "id": "d",
+          "text": "Whether any discussion of uncertainty can be avoided"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Shared decisions integrate the person's priorities with professional judgement and safety.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 11 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Shared decisions integrate the person's priorities with professional judgement and safety.",
+        "b": "That conclusion is too broad for the evidence given. Shared decisions integrate the person's priorities with professional judgement and safety.",
+        "d": "Check which response addresses the situation described. Shared decisions integrate the person's priorities with professional judgement and safety."
+      }
+    },
+    {
+      "id": "spx100-w11-practice-019",
+      "version": 1,
+      "course": "SPX100",
+      "week": 11,
+      "topic": "Assessment interpretation",
+      "learningOutcome": "Apply assessment interpretation to the course content.",
+      "stem": "A community collects before-and-after scores only from people who retained full attendance. What is an equity concern?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A full set of returning participants eliminates selection bias"
+        },
+        {
+          "id": "b",
+          "text": "People facing the strongest barriers may be missing from the outcome data"
+        },
+        {
+          "id": "c",
+          "text": "Attendance alone proves outcomes improved for all invitees"
+        },
+        {
+          "id": "d",
+          "text": "The programme's accessibility can be inferred from average score alone"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Analysing only completers may miss the experiences of people the programme failed to reach.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 11 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Analysing only completers may miss the experiences of people the programme failed to reach.",
+        "c": "That conclusion is too broad for the evidence given. Analysing only completers may miss the experiences of people the programme failed to reach.",
+        "d": "That would leave part of the question unanswered. Analysing only completers may miss the experiences of people the programme failed to reach."
+      }
+    },
+    {
+      "id": "spx100-w11-practice-020",
+      "version": 1,
+      "course": "SPX100",
+      "week": 11,
+      "topic": "Adapted testing",
+      "learningOutcome": "Apply adapted testing to the course content.",
+      "stem": "Why retain the purpose of a test when adapting its instructions or equipment?",
+      "options": [
+        {
+          "id": "a",
+          "text": "To keep the measured construct meaningful and interpret changes correctly"
+        },
+        {
+          "id": "b",
+          "text": "To guarantee that all scores can be pooled with every reference norm"
+        },
+        {
+          "id": "c",
+          "text": "To show equipment choices never affect a measurement"
+        },
+        {
+          "id": "d",
+          "text": "To remove the need to consult the participant about access"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "A protocol modification can improve access while changing comparability, so intended outcomes should remain clear.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 11 learning materials",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "That conclusion is too broad for the evidence given. A protocol modification can improve access while changing comparability, so intended outcomes should remain clear.",
+        "c": "That conclusion is too broad for the evidence given. A protocol modification can improve access while changing comparability, so intended outcomes should remain clear.",
+        "d": "Check which response addresses the situation described. A protocol modification can improve access while changing comparability, so intended outcomes should remain clear."
+      }
+    }
+  ]
+}

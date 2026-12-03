@@ -1,0 +1,791 @@
+{
+  "packId": "spx100-w04-initial-consultation",
+  "packVersion": 1,
+  "title": "SPX100 Week 4: Initial consultation, consent and screening",
+  "course": "SPX100",
+  "description": "Original formative practice based on the SPX100 canonical chatbot knowledge base. Initial consultation, consent and screening.",
+  "approvedBy": "CourtIQ source check (original formative practice)",
+  "approvedAtIso": "2026-12-01T00:00:00.000Z",
+  "questions": [
+    {
+      "id": "spx100-w04-practice-001",
+      "version": 1,
+      "course": "SPX100",
+      "week": 4,
+      "topic": "Consent",
+      "learningOutcome": "Apply consent to the course content.",
+      "stem": "A fictional client agreed to be interviewed but is asked to perform an unfamiliar test. What should happen before testing?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Explain the test and gain an informed, voluntary decision about it"
+        },
+        {
+          "id": "b",
+          "text": "Assume consent to one procedure covers all later procedures"
+        },
+        {
+          "id": "c",
+          "text": "Treat silence as approval regardless of understanding"
+        },
+        {
+          "id": "d",
+          "text": "Ask them to sign after testing if they experienced difficulty"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Informed consent requires relevant information and a choice about what the person is agreeing to.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 4 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "That approach loses information needed for the decision. Informed consent requires relevant information and a choice about what the person is agreeing to.",
+        "c": "Check which response addresses the situation described. Informed consent requires relevant information and a choice about what the person is agreeing to.",
+        "d": "Check which response addresses the situation described. Informed consent requires relevant information and a choice about what the person is agreeing to."
+      }
+    },
+    {
+      "id": "spx100-w04-practice-002",
+      "version": 1,
+      "course": "SPX100",
+      "week": 4,
+      "topic": "Consent and capacity",
+      "learningOutcome": "Apply consent and capacity to the course content.",
+      "stem": "A person signs a form but cannot explain what the activity involves after a rushed briefing. What step improves the process?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Proceed because the signature alone proves understanding"
+        },
+        {
+          "id": "b",
+          "text": "Repeat the same technical terms more quickly"
+        },
+        {
+          "id": "c",
+          "text": "Ask a partner to answer on their behalf without clarifying capacity"
+        },
+        {
+          "id": "d",
+          "text": "Explain in plain language and check understanding before seeking a decision"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Consent is a process of communication. Understanding and voluntary decision-making matter.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 4 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That conclusion is too broad for the evidence given. Consent is a process of communication. Understanding and voluntary decision-making matter.",
+        "b": "Check which response addresses the situation described. Consent is a process of communication. Understanding and voluntary decision-making matter.",
+        "c": "Check which response addresses the situation described. Consent is a process of communication. Understanding and voluntary decision-making matter."
+      }
+    },
+    {
+      "id": "spx100-w04-practice-003",
+      "version": 1,
+      "course": "SPX100",
+      "week": 4,
+      "topic": "Voluntary participation",
+      "learningOutcome": "Apply voluntary participation to the course content.",
+      "stem": "A workshop peer feels pressured to reveal their health history. How can the practical proceed ethically?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Make it compulsory to disclose details to the whole class"
+        },
+        {
+          "id": "b",
+          "text": "Infer that any blank answer means no risk factor"
+        },
+        {
+          "id": "c",
+          "text": "Use a fictional case and keep any personal disclosure voluntary"
+        },
+        {
+          "id": "d",
+          "text": "Collect the form and circulate it to all partners"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "A fictional case can fulfil the learning exercise while protecting privacy and autonomy.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 4 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. A fictional case can fulfil the learning exercise while protecting privacy and autonomy.",
+        "b": "That approach loses information needed for the decision. A fictional case can fulfil the learning exercise while protecting privacy and autonomy.",
+        "d": "Check which response addresses the situation described. A fictional case can fulfil the learning exercise while protecting privacy and autonomy."
+      }
+    },
+    {
+      "id": "spx100-w04-practice-004",
+      "version": 1,
+      "course": "SPX100",
+      "week": 4,
+      "topic": "Initial consultation",
+      "learningOutcome": "Apply initial consultation to the course content.",
+      "stem": "After explaining confidentiality and getting consent to the interview, what information helps decide whether to test?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The colour of the person's exercise clothing"
+        },
+        {
+          "id": "b",
+          "text": "Relevant screening, activity history and the person's reason for attending"
+        },
+        {
+          "id": "c",
+          "text": "The planned test score recorded in advance"
+        },
+        {
+          "id": "d",
+          "text": "How many social media posts the clinic makes"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "A consult gathers the information needed to decide safety, purpose and possible next actions.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 4 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. A consult gathers the information needed to decide safety, purpose and possible next actions.",
+        "c": "Check which response addresses the situation described. A consult gathers the information needed to decide safety, purpose and possible next actions.",
+        "d": "Check which response addresses the situation described. A consult gathers the information needed to decide safety, purpose and possible next actions."
+      }
+    },
+    {
+      "id": "spx100-w04-practice-005",
+      "version": 1,
+      "course": "SPX100",
+      "week": 4,
+      "topic": "APSS Stage 1",
+      "learningOutcome": "Apply apss stage 1 to the course content.",
+      "stem": "In a fictional assessment, a participant reports an applicable Stage 1 yes response. What is the appropriate next action?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Continue exercising while the assessor calculates Q7"
+        },
+        {
+          "id": "b",
+          "text": "Pause the exercise assessment and seek appropriate professional guidance before exercise"
+        },
+        {
+          "id": "c",
+          "text": "Attempt a maximum effort to check the answer"
+        },
+        {
+          "id": "d",
+          "text": "Ignore the yes response if the participant has exercised previously"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "A positive answer to one of the first six Stage 1 questions changes the pathway. Activity totals do not override it.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 4 learning materials",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. A positive answer to one of the first six Stage 1 questions changes the pathway. Activity totals do not override it.",
+        "c": "Check which response addresses the situation described. A positive answer to one of the first six Stage 1 questions changes the pathway. Activity totals do not override it.",
+        "d": "That approach loses information needed for the decision. A positive answer to one of the first six Stage 1 questions changes the pathway. Activity totals do not override it."
+      }
+    },
+    {
+      "id": "spx100-w04-practice-006",
+      "version": 1,
+      "course": "SPX100",
+      "week": 4,
+      "topic": "APSS Stage 1",
+      "learningOutcome": "Apply apss stage 1 to the course content.",
+      "stem": "A screening form has two unanswered Stage 1 medical items. Why should the form be clarified before applying Q7?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Missing information cannot establish all six are no"
+        },
+        {
+          "id": "b",
+          "text": "Two blank items demonstrate low risk"
+        },
+        {
+          "id": "c",
+          "text": "Q7 provides a diagnosis that replaces missing responses"
+        },
+        {
+          "id": "d",
+          "text": "The participant's preferred exercise time resolves the blanks"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "The activity-minute branch depends on a completed relevant screen.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 4 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "Check which response addresses the situation described. The activity-minute branch depends on a completed relevant screen.",
+        "c": "The information in the case supports a limited decision. The activity-minute branch depends on a completed relevant screen.",
+        "d": "Check which response addresses the situation described. The activity-minute branch depends on a completed relevant screen."
+      }
+    },
+    {
+      "id": "spx100-w04-practice-007",
+      "version": 1,
+      "course": "SPX100",
+      "week": 4,
+      "topic": "Activity history",
+      "learningOutcome": "Apply activity history to the course content.",
+      "stem": "Which question best quantifies baseline weekly volume for a plan?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Do you consider yourself an athletic person?"
+        },
+        {
+          "id": "b",
+          "text": "Which exercise machine looks most appealing?"
+        },
+        {
+          "id": "c",
+          "text": "Do you agree that exercise is good for people?"
+        },
+        {
+          "id": "d",
+          "text": "On which days, for how long and at what intensity have you usually moved recently?"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Frequency, duration and intensity ground a starting dose and help distinguish routine from aspiration.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 4 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Frequency, duration and intensity ground a starting dose and help distinguish routine from aspiration.",
+        "b": "Check which response addresses the situation described. Frequency, duration and intensity ground a starting dose and help distinguish routine from aspiration.",
+        "c": "Check which response addresses the situation described. Frequency, duration and intensity ground a starting dose and help distinguish routine from aspiration."
+      }
+    },
+    {
+      "id": "spx100-w04-practice-008",
+      "version": 1,
+      "course": "SPX100",
+      "week": 4,
+      "topic": "Weighted activity",
+      "learningOutcome": "Apply weighted activity to the course content.",
+      "stem": "A fictional Stage 1 record shows six medical no responses, 60 moderate minutes and 35 vigorous minutes per week. What is the weighted total?",
+      "options": [
+        {
+          "id": "a",
+          "text": "95 minutes"
+        },
+        {
+          "id": "b",
+          "text": "190 minutes"
+        },
+        {
+          "id": "c",
+          "text": "130 minutes"
+        },
+        {
+          "id": "d",
+          "text": "70 minutes"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Light and moderate minutes count once and vigorous minutes twice. Here 60 plus 70 gives 130.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 4 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Light and moderate minutes count once and vigorous minutes twice. Here 60 plus 70 gives 130.",
+        "b": "Check which response addresses the situation described. Light and moderate minutes count once and vigorous minutes twice. Here 60 plus 70 gives 130.",
+        "d": "Check which response addresses the situation described. Light and moderate minutes count once and vigorous minutes twice. Here 60 plus 70 gives 130."
+      }
+    },
+    {
+      "id": "spx100-w04-practice-009",
+      "version": 1,
+      "course": "SPX100",
+      "week": 4,
+      "topic": "Risk stratification",
+      "learningOutcome": "Apply risk stratification to the course content.",
+      "stem": "Which output best shows that screening has informed the next decision?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A claim of zero future risk"
+        },
+        {
+          "id": "b",
+          "text": "A diagnosis based on a screening checkbox"
+        },
+        {
+          "id": "c",
+          "text": "A reasoned starting intensity, monitoring plan and any need for referral"
+        },
+        {
+          "id": "d",
+          "text": "A completed form filed without any connection to the session"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Screening informs decisions on how and whether to proceed and who is needed for additional guidance.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 4 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Screening informs decisions on how and whether to proceed and who is needed for additional guidance.",
+        "b": "The information in the case supports a limited decision. Screening informs decisions on how and whether to proceed and who is needed for additional guidance.",
+        "d": "Check which response addresses the situation described. Screening informs decisions on how and whether to proceed and who is needed for additional guidance."
+      }
+    },
+    {
+      "id": "spx100-w04-practice-010",
+      "version": 1,
+      "course": "SPX100",
+      "week": 4,
+      "topic": "Risk reassessment",
+      "learningOutcome": "Apply risk reassessment to the course content.",
+      "stem": "A previously screened person reports a relevant change in health before a new session. What should the practitioner do?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rely solely on the previous screen indefinitely"
+        },
+        {
+          "id": "b",
+          "text": "Revisit screening and adjust the next step in light of the change"
+        },
+        {
+          "id": "c",
+          "text": "Assume all new concerns are unrelated to exercise"
+        },
+        {
+          "id": "d",
+          "text": "Apply the planned progression unconditionally"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Screening information can change over time. New relevant information may alter exercise or referral decisions.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 4 learning materials",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That would leave part of the question unanswered. Screening information can change over time. New relevant information may alter exercise or referral decisions.",
+        "c": "That approach loses information needed for the decision. Screening information can change over time. New relevant information may alter exercise or referral decisions.",
+        "d": "Check which response addresses the situation described. Screening information can change over time. New relevant information may alter exercise or referral decisions."
+      }
+    },
+    {
+      "id": "spx100-w04-practice-011",
+      "version": 1,
+      "course": "SPX100",
+      "week": 4,
+      "topic": "Referral",
+      "learningOutcome": "Apply referral to the course content.",
+      "stem": "When making an onward referral, what information is most relevant to share with permission?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The concern that triggered referral and the guidance being requested"
+        },
+        {
+          "id": "b",
+          "text": "The whole class's completed forms"
+        },
+        {
+          "id": "c",
+          "text": "An unverified diagnosis appended to the person's record"
+        },
+        {
+          "id": "d",
+          "text": "Only the practitioner's preferred programme name"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "A referral communicates facts needed by the receiving professional while respecting consent and confidentiality.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 4 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "Check which response addresses the situation described. A referral communicates facts needed by the receiving professional while respecting consent and confidentiality.",
+        "c": "The information in the case supports a limited decision. A referral communicates facts needed by the receiving professional while respecting consent and confidentiality.",
+        "d": "That would leave part of the question unanswered. A referral communicates facts needed by the receiving professional while respecting consent and confidentiality."
+      }
+    },
+    {
+      "id": "spx100-w04-practice-012",
+      "version": 1,
+      "course": "SPX100",
+      "week": 4,
+      "topic": "Goal type",
+      "learningOutcome": "Apply goal type to the course content.",
+      "stem": "A client wants to lower their average blood pressure over the semester. In goal-setting language, what is that?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A specific process goal already carried out"
+        },
+        {
+          "id": "b",
+          "text": "A diagnosis"
+        },
+        {
+          "id": "c",
+          "text": "A warm-up instruction"
+        },
+        {
+          "id": "d",
+          "text": "An outcome goal"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "The goal specifies an intended result. A process goal specifies actions the client can take and track.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 4 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. The goal specifies an intended result. A process goal specifies actions the client can take and track.",
+        "b": "The information in the case supports a limited decision. The goal specifies an intended result. A process goal specifies actions the client can take and track.",
+        "c": "Check which response addresses the situation described. The goal specifies an intended result. A process goal specifies actions the client can take and track."
+      }
+    },
+    {
+      "id": "spx100-w04-practice-013",
+      "version": 1,
+      "course": "SPX100",
+      "week": 4,
+      "topic": "Goal type",
+      "learningOutcome": "Apply goal type to the course content.",
+      "stem": "Which goal is a process target a client can act on next week?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Improve health eventually"
+        },
+        {
+          "id": "b",
+          "text": "Be the fastest person in every session"
+        },
+        {
+          "id": "c",
+          "text": "Guarantee an improvement in a physiological marker"
+        },
+        {
+          "id": "d",
+          "text": "Walk with a friend for 15 minutes after lunch on three chosen days"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "The entry identifies steps under the client's control and a time to review them.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 4 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. The entry identifies steps under the client's control and a time to review them.",
+        "b": "That conclusion is too broad for the evidence given. The entry identifies steps under the client's control and a time to review them.",
+        "c": "That conclusion is too broad for the evidence given. The entry identifies steps under the client's control and a time to review them."
+      }
+    },
+    {
+      "id": "spx100-w04-practice-014",
+      "version": 1,
+      "course": "SPX100",
+      "week": 4,
+      "topic": "SMART goals",
+      "learningOutcome": "Apply smart goals to the course content.",
+      "stem": "A client proposes getting more active soon. What edit makes the goal measurable and time bound?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Replace movement with a promise to feel fitter"
+        },
+        {
+          "id": "b",
+          "text": "Wait to decide what counts as activity until the final review"
+        },
+        {
+          "id": "c",
+          "text": "Record two agreed walks per week for the next fortnight"
+        },
+        {
+          "id": "d",
+          "text": "Set a target of some exercise whenever possible"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "A specific frequency, activity and review period make a goal testable.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 4 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. A specific frequency, activity and review period make a goal testable.",
+        "b": "Check which response addresses the situation described. A specific frequency, activity and review period make a goal testable.",
+        "d": "Check which response addresses the situation described. A specific frequency, activity and review period make a goal testable."
+      }
+    },
+    {
+      "id": "spx100-w04-practice-015",
+      "version": 1,
+      "course": "SPX100",
+      "week": 4,
+      "topic": "Open goals",
+      "learningOutcome": "Apply open goals to the course content.",
+      "stem": "Which option is a suitable open goal for someone anxious about measuring performance?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Meet a fixed pace or count the session as a failure"
+        },
+        {
+          "id": "b",
+          "text": "See how far a comfortable, enjoyable walk takes them and reflect afterwards"
+        },
+        {
+          "id": "c",
+          "text": "Compare their time to an elite athlete immediately"
+        },
+        {
+          "id": "d",
+          "text": "Stop every bout that misses an instructor-imposed number"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "An open goal encourages exploration and autonomy without a rigid performance threshold.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 4 learning materials",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. An open goal encourages exploration and autonomy without a rigid performance threshold.",
+        "c": "Check which response addresses the situation described. An open goal encourages exploration and autonomy without a rigid performance threshold.",
+        "d": "That conclusion is too broad for the evidence given. An open goal encourages exploration and autonomy without a rigid performance threshold."
+      }
+    },
+    {
+      "id": "spx100-w04-practice-016",
+      "version": 1,
+      "course": "SPX100",
+      "week": 4,
+      "topic": "Needs assessment",
+      "learningOutcome": "Apply needs assessment to the course content.",
+      "stem": "Which plan best balances practitioner judgement with the client's priorities?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Agree on a safe, achievable action that matters to the client and set a review point"
+        },
+        {
+          "id": "b",
+          "text": "Assign the same recreational activity regardless of goals"
+        },
+        {
+          "id": "c",
+          "text": "Only follow the client's highest-risk request without discussion"
+        },
+        {
+          "id": "d",
+          "text": "Base the entire plan on the first test result"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Person-centred planning integrates safety, practical constraints and values before choosing a next step.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 4 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "Check which response addresses the situation described. Person-centred planning integrates safety, practical constraints and values before choosing a next step.",
+        "c": "That would leave part of the question unanswered. Person-centred planning integrates safety, practical constraints and values before choosing a next step.",
+        "d": "Check which response addresses the situation described. Person-centred planning integrates safety, practical constraints and values before choosing a next step."
+      }
+    },
+    {
+      "id": "spx100-w04-practice-017",
+      "version": 1,
+      "course": "SPX100",
+      "week": 4,
+      "topic": "Monitoring",
+      "learningOutcome": "Apply monitoring to the course content.",
+      "stem": "A participant is unsure what feedback the practitioner needs during a session. What is the best communication approach?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Explain what to report and invite them to say if anything feels unexpected"
+        },
+        {
+          "id": "b",
+          "text": "Ask for feedback only once the programme ends"
+        },
+        {
+          "id": "c",
+          "text": "Assume no comment means no difficulty"
+        },
+        {
+          "id": "d",
+          "text": "Give a standard script but discourage follow-up questions"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Clear monitoring and the ability to speak up support shared safety decisions.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 4 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "That would leave part of the question unanswered. Clear monitoring and the ability to speak up support shared safety decisions.",
+        "c": "That approach loses information needed for the decision. Clear monitoring and the ability to speak up support shared safety decisions.",
+        "d": "Check which response addresses the situation described. Clear monitoring and the ability to speak up support shared safety decisions."
+      }
+    },
+    {
+      "id": "spx100-w04-practice-018",
+      "version": 1,
+      "course": "SPX100",
+      "week": 4,
+      "topic": "Scope",
+      "learningOutcome": "Apply scope to the course content.",
+      "stem": "A student wants to infer a clinical condition from a screening result. Which action fits their role?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Label the condition in the medical record based on the form alone"
+        },
+        {
+          "id": "b",
+          "text": "Skip follow-up because the form has a title"
+        },
+        {
+          "id": "c",
+          "text": "Tell the person the screen constitutes a clinical examination"
+        },
+        {
+          "id": "d",
+          "text": "Record what the person reported and refer appropriately when needed"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Screening identifies needs for consideration or guidance. It does not establish a diagnosis.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 4 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That would leave part of the question unanswered. Screening identifies needs for consideration or guidance. It does not establish a diagnosis.",
+        "b": "Check which response addresses the situation described. Screening identifies needs for consideration or guidance. It does not establish a diagnosis.",
+        "c": "Check which response addresses the situation described. Screening identifies needs for consideration or guidance. It does not establish a diagnosis."
+      }
+    },
+    {
+      "id": "spx100-w04-practice-019",
+      "version": 1,
+      "course": "SPX100",
+      "week": 4,
+      "topic": "Consultation documentation",
+      "learningOutcome": "Apply consultation documentation to the course content.",
+      "stem": "What makes a case note defensible after the consultation?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Replace missing information with typical values"
+        },
+        {
+          "id": "b",
+          "text": "Record only the exercise prescription and no screening details"
+        },
+        {
+          "id": "c",
+          "text": "Document relevant findings, rationale and agreed next actions"
+        },
+        {
+          "id": "d",
+          "text": "Copy a different client's questionnaire as an example"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Concise factual notes allow decisions to be understood without inventing information.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 4 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Concise factual notes allow decisions to be understood without inventing information.",
+        "b": "That would leave part of the question unanswered. Concise factual notes allow decisions to be understood without inventing information.",
+        "d": "Check which response addresses the situation described. Concise factual notes allow decisions to be understood without inventing information."
+      }
+    },
+    {
+      "id": "spx100-w04-practice-020",
+      "version": 1,
+      "course": "SPX100",
+      "week": 4,
+      "topic": "Communication",
+      "learningOutcome": "Apply communication to the course content.",
+      "stem": "A client thinks referral means they have failed the screening task. Which response is useful?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Confirm that a positive screen proves an illness"
+        },
+        {
+          "id": "b",
+          "text": "Explain that the referral seeks appropriate advice for making the next decision"
+        },
+        {
+          "id": "c",
+          "text": "Tell them that referral removes the need to discuss their goals"
+        },
+        {
+          "id": "d",
+          "text": "Use the same reassurance regardless of their concern"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Neutral framing makes referral a practical next action instead of a judgement about the person.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 4 learning materials",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That conclusion is too broad for the evidence given. Neutral framing makes referral a practical next action instead of a judgement about the person.",
+        "c": "Check which response addresses the situation described. Neutral framing makes referral a practical next action instead of a judgement about the person.",
+        "d": "Check which response addresses the situation described. Neutral framing makes referral a practical next action instead of a judgement about the person."
+      }
+    }
+  ]
+}

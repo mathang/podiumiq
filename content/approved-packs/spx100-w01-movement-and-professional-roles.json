@@ -1,0 +1,791 @@
+{
+  "packId": "spx100-w01-movement-and-professional-roles",
+  "packVersion": 1,
+  "title": "SPX100 Week 1: Movement, health and professional roles",
+  "course": "SPX100",
+  "description": "Original formative practice based on the SPX100 canonical chatbot knowledge base. Movement, health and professional roles.",
+  "approvedBy": "CourtIQ source check (original formative practice)",
+  "approvedAtIso": "2026-12-01T00:00:00.000Z",
+  "questions": [
+    {
+      "id": "spx100-w01-practice-001",
+      "version": 1,
+      "course": "SPX100",
+      "week": 1,
+      "topic": "Movement categories",
+      "learningOutcome": "Apply movement categories to the course content.",
+      "stem": "Sam takes a brisk walk to the bus whenever the car is unavailable. How should a class activity log classify that walk?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sedentary behaviour for transport"
+        },
+        {
+          "id": "b",
+          "text": "Physical activity for transport"
+        },
+        {
+          "id": "c",
+          "text": "A formal exercise session by default"
+        },
+        {
+          "id": "d",
+          "text": "Physical inactivity despite walking"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "The walk requires movement and energy expenditure. Transport is one domain of physical activity, and it does not need to be structured exercise.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 1 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. The walk requires movement and energy expenditure. Transport is one domain of physical activity, and it does not need to be structured exercise.",
+        "c": "Check which response addresses the situation described. The walk requires movement and energy expenditure. Transport is one domain of physical activity, and it does not need to be structured exercise.",
+        "d": "Check which response addresses the situation described. The walk requires movement and energy expenditure. Transport is one domain of physical activity, and it does not need to be structured exercise."
+      }
+    },
+    {
+      "id": "spx100-w01-practice-002",
+      "version": 1,
+      "course": "SPX100",
+      "week": 1,
+      "topic": "Exercise",
+      "learningOutcome": "Apply exercise to the course content.",
+      "stem": "Which entry most clearly shows planned, structured exercise aimed at improving fitness?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Following a progressive twice-weekly resistance programme"
+        },
+        {
+          "id": "b",
+          "text": "Standing in a queue for ten minutes"
+        },
+        {
+          "id": "c",
+          "text": "Carrying groceries from a shop when needed"
+        },
+        {
+          "id": "d",
+          "text": "Pacing while waiting for a delayed call"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "The programme has a planned schedule, repeated structure and a fitness objective.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 1 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "Check which response addresses the situation described. The programme has a planned schedule, repeated structure and a fitness objective.",
+        "c": "Check which response addresses the situation described. The programme has a planned schedule, repeated structure and a fitness objective.",
+        "d": "Check which response addresses the situation described. The programme has a planned schedule, repeated structure and a fitness objective."
+      }
+    },
+    {
+      "id": "spx100-w01-practice-003",
+      "version": 1,
+      "course": "SPX100",
+      "week": 1,
+      "topic": "Sedentary behaviour",
+      "learningOutcome": "Apply sedentary behaviour to the course content.",
+      "stem": "An attendee sits through a two-hour webinar while awake and expending very little energy. What is the relevant movement category?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sleep behaviour"
+        },
+        {
+          "id": "b",
+          "text": "Light activity that requires standing"
+        },
+        {
+          "id": "c",
+          "text": "Insufficient weekly activity inferred from the webinar"
+        },
+        {
+          "id": "d",
+          "text": "Sedentary behaviour"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Sedentary behaviour depends on waking time, low energy expenditure and sitting, reclining or lying posture.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 1 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Sedentary behaviour depends on waking time, low energy expenditure and sitting, reclining or lying posture.",
+        "b": "Check which response addresses the situation described. Sedentary behaviour depends on waking time, low energy expenditure and sitting, reclining or lying posture.",
+        "c": "Check which response addresses the situation described. Sedentary behaviour depends on waking time, low energy expenditure and sitting, reclining or lying posture."
+      }
+    },
+    {
+      "id": "spx100-w01-practice-004",
+      "version": 1,
+      "course": "SPX100",
+      "week": 1,
+      "topic": "Sedentary behaviour",
+      "learningOutcome": "Apply sedentary behaviour to the course content.",
+      "stem": "A participant stands still at an adjustable desk. A tracker calls that minute stationary. What is the correct interpretation?",
+      "options": [
+        {
+          "id": "a",
+          "text": "All stationary time meets the sedentary definition"
+        },
+        {
+          "id": "b",
+          "text": "Standing still counts as moderate exercise"
+        },
+        {
+          "id": "c",
+          "text": "Stationary time can include time spent standing"
+        },
+        {
+          "id": "d",
+          "text": "A desk setting establishes their weekly activity level"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "A low movement count does not reveal sitting posture, which is important for identifying sedentary time.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 1 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. A low movement count does not reveal sitting posture, which is important for identifying sedentary time.",
+        "b": "Check which response addresses the situation described. A low movement count does not reveal sitting posture, which is important for identifying sedentary time.",
+        "d": "Check which response addresses the situation described. A low movement count does not reveal sitting posture, which is important for identifying sedentary time."
+      }
+    },
+    {
+      "id": "spx100-w01-practice-005",
+      "version": 1,
+      "course": "SPX100",
+      "week": 1,
+      "topic": "Movement intensity",
+      "learningOutcome": "Apply movement intensity to the course content.",
+      "stem": "The same walk is easy for an experienced runner and quite demanding for a new walker. Which concept explains this?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Absolute work must have been different"
+        },
+        {
+          "id": "b",
+          "text": "Absolute MET values directly measure each person's fitness"
+        },
+        {
+          "id": "c",
+          "text": "Relative intensity depends on the individual"
+        },
+        {
+          "id": "d",
+          "text": "The two walkers necessarily spent different time walking"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "The relative demand is how much of an individual's capacity they use for the task.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 1 learning materials",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. The relative demand is how much of an individual's capacity they use for the task.",
+        "b": "Check which response addresses the situation described. The relative demand is how much of an individual's capacity they use for the task.",
+        "d": "Check which response addresses the situation described. The relative demand is how much of an individual's capacity they use for the task."
+      }
+    },
+    {
+      "id": "spx100-w01-practice-006",
+      "version": 1,
+      "course": "SPX100",
+      "week": 1,
+      "topic": "METs",
+      "learningOutcome": "Apply mets to the course content.",
+      "stem": "What does a conventional intensity of 4 METs mean within a tabulated activity estimate?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Exactly four times the person's measured daily energy needs"
+        },
+        {
+          "id": "b",
+          "text": "About four times the reference resting metabolic rate"
+        },
+        {
+          "id": "c",
+          "text": "Four minutes of moderate exercise"
+        },
+        {
+          "id": "d",
+          "text": "Four heartbeats per second above rest"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "METs express intensity relative to a conventional resting reference. Tables do not directly measure a specific person's response.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 1 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. METs express intensity relative to a conventional resting reference. Tables do not directly measure a specific person's response.",
+        "c": "Check which response addresses the situation described. METs express intensity relative to a conventional resting reference. Tables do not directly measure a specific person's response.",
+        "d": "Check which response addresses the situation described. METs express intensity relative to a conventional resting reference. Tables do not directly measure a specific person's response."
+      }
+    },
+    {
+      "id": "spx100-w01-practice-007",
+      "version": 1,
+      "course": "SPX100",
+      "week": 1,
+      "topic": "Dose-response",
+      "learningOutcome": "Apply dose-response to the course content.",
+      "stem": "A formerly inactive group begins regular short activity bouts. How should a student interpret benefits below the guideline target?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Smaller amounts can still contribute health benefit"
+        },
+        {
+          "id": "b",
+          "text": "Health effects begin only once the full target is reached"
+        },
+        {
+          "id": "c",
+          "text": "An identical dose guarantees identical outcomes"
+        },
+        {
+          "id": "d",
+          "text": "Benefit depends solely on whether exercise is vigorous"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Dose-response is gradual, and an increase from very low activity can matter even before the guideline benchmark is met.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 1 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "That would leave part of the question unanswered. Dose-response is gradual, and an increase from very low activity can matter even before the guideline benchmark is met.",
+        "c": "That conclusion is too broad for the evidence given. Dose-response is gradual, and an increase from very low activity can matter even before the guideline benchmark is met.",
+        "d": "That would leave part of the question unanswered. Dose-response is gradual, and an increase from very low activity can matter even before the guideline benchmark is met."
+      }
+    },
+    {
+      "id": "spx100-w01-practice-008",
+      "version": 1,
+      "course": "SPX100",
+      "week": 1,
+      "topic": "Movement domains",
+      "learningOutcome": "Apply movement domains to the course content.",
+      "stem": "Which example is occupational physical activity?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A student walks to a bus stop after class"
+        },
+        {
+          "id": "b",
+          "text": "A friend attends a weekend tennis lesson"
+        },
+        {
+          "id": "c",
+          "text": "A person vacuums their own living room"
+        },
+        {
+          "id": "d",
+          "text": "A gardener carries equipment during a paid shift"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Occupational activity happens in the course of work. The other examples represent transport, leisure or household activity.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 1 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Occupational activity happens in the course of work. The other examples represent transport, leisure or household activity.",
+        "b": "Check which response addresses the situation described. Occupational activity happens in the course of work. The other examples represent transport, leisure or household activity.",
+        "c": "Check which response addresses the situation described. Occupational activity happens in the course of work. The other examples represent transport, leisure or household activity."
+      }
+    },
+    {
+      "id": "spx100-w01-practice-009",
+      "version": 1,
+      "course": "SPX100",
+      "week": 1,
+      "topic": "Health",
+      "learningOutcome": "Apply health to the course content.",
+      "stem": "A programme's evaluation adds confidence, connection and functional ability to physical outcomes. Why?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Only the absence of illness defines health"
+        },
+        {
+          "id": "b",
+          "text": "Social changes always mean fitness improved"
+        },
+        {
+          "id": "c",
+          "text": "Fitness results establish the reason for every health change"
+        },
+        {
+          "id": "d",
+          "text": "Health includes physical, mental and social wellbeing"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "The broad concept of health includes experience and function across several domains.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 1 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That would leave part of the question unanswered. The broad concept of health includes experience and function across several domains.",
+        "b": "That conclusion is too broad for the evidence given. The broad concept of health includes experience and function across several domains.",
+        "c": "That conclusion is too broad for the evidence given. The broad concept of health includes experience and function across several domains."
+      }
+    },
+    {
+      "id": "spx100-w01-practice-010",
+      "version": 1,
+      "course": "SPX100",
+      "week": 1,
+      "topic": "Professional scope",
+      "learningOutcome": "Apply professional scope to the course content.",
+      "stem": "A generally healthy community group wants a coached programme to increase regular movement. Which role aligns with that brief?",
+      "options": [
+        {
+          "id": "a",
+          "text": "An emergency medicine practitioner for all sessions"
+        },
+        {
+          "id": "b",
+          "text": "A sports scientist solely to improve elite competition results"
+        },
+        {
+          "id": "c",
+          "text": "An Accredited Exercise Scientist working within their competence"
+        },
+        {
+          "id": "d",
+          "text": "An exercise practitioner who promises to diagnose injuries"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "General exercise delivery and health promotion with suitable screening sit within the AES role in this context.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 1 learning materials",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. General exercise delivery and health promotion with suitable screening sit within the AES role in this context.",
+        "b": "That would leave part of the question unanswered. General exercise delivery and health promotion with suitable screening sit within the AES role in this context.",
+        "d": "The information in the case supports a limited decision. General exercise delivery and health promotion with suitable screening sit within the AES role in this context."
+      }
+    },
+    {
+      "id": "spx100-w01-practice-011",
+      "version": 1,
+      "course": "SPX100",
+      "week": 1,
+      "topic": "Professional scope",
+      "learningOutcome": "Apply professional scope to the course content.",
+      "stem": "A referral specifies individualised clinical exercise for established chronic conditions. Which exercise accreditation best aligns with that context?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Accredited Sports Scientist"
+        },
+        {
+          "id": "b",
+          "text": "Accredited Exercise Physiologist"
+        },
+        {
+          "id": "c",
+          "text": "Strength coach without clinical training"
+        },
+        {
+          "id": "d",
+          "text": "Recreation volunteer trained to book courts"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "AEP training covers clinical exercise assessment and prescription within professional scope.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 1 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. AEP training covers clinical exercise assessment and prescription within professional scope.",
+        "c": "Check which response addresses the situation described. AEP training covers clinical exercise assessment and prescription within professional scope.",
+        "d": "Check which response addresses the situation described. AEP training covers clinical exercise assessment and prescription within professional scope."
+      }
+    },
+    {
+      "id": "spx100-w01-practice-012",
+      "version": 1,
+      "course": "SPX100",
+      "week": 1,
+      "topic": "Professional standards",
+      "learningOutcome": "Apply professional standards to the course content.",
+      "stem": "A student confuses ESSA accreditation with funding for each appointment. How should they distinguish the roles?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ESSA sets professional accreditation standards and funding depends on the scheme and eligibility"
+        },
+        {
+          "id": "b",
+          "text": "ESSA automatically funds every accredited practitioner's service"
+        },
+        {
+          "id": "c",
+          "text": "Funding rules establish a practitioner's competence without accreditation"
+        },
+        {
+          "id": "d",
+          "text": "A gym membership qualifies clients for all clinical services"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Accreditation establishes recognised professional standing. Funding and eligibility come from the applicable pathway.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 1 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "That conclusion is too broad for the evidence given. Accreditation establishes recognised professional standing. Funding and eligibility come from the applicable pathway.",
+        "c": "Check which response addresses the situation described. Accreditation establishes recognised professional standing. Funding and eligibility come from the applicable pathway.",
+        "d": "Check which response addresses the situation described. Accreditation establishes recognised professional standing. Funding and eligibility come from the applicable pathway."
+      }
+    },
+    {
+      "id": "spx100-w01-practice-013",
+      "version": 1,
+      "course": "SPX100",
+      "week": 1,
+      "topic": "Healthcare pathways",
+      "learningOutcome": "Apply healthcare pathways to the course content.",
+      "stem": "A person first discusses activity support with their local GP. Which part of the system does this most clearly illustrate?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Primary care"
+        },
+        {
+          "id": "b",
+          "text": "Specialist inpatient tertiary care"
+        },
+        {
+          "id": "c",
+          "text": "Elite performance support"
+        },
+        {
+          "id": "d",
+          "text": "Population research surveillance"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "A local GP is commonly an initial point of contact in primary care.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 1 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "Check which response addresses the situation described. A local GP is commonly an initial point of contact in primary care.",
+        "c": "Check which response addresses the situation described. A local GP is commonly an initial point of contact in primary care.",
+        "d": "Check which response addresses the situation described. A local GP is commonly an initial point of contact in primary care."
+      }
+    },
+    {
+      "id": "spx100-w01-practice-014",
+      "version": 1,
+      "course": "SPX100",
+      "week": 1,
+      "topic": "Healthcare pathways",
+      "learningOutcome": "Apply healthcare pathways to the course content.",
+      "stem": "A community practitioner needs expertise beyond their scope. What is the value of an onward referral?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It releases the practitioner from documenting their decisions"
+        },
+        {
+          "id": "b",
+          "text": "It establishes the referred person has a specific diagnosis"
+        },
+        {
+          "id": "c",
+          "text": "It transfers all exercise-related choices permanently"
+        },
+        {
+          "id": "d",
+          "text": "It connects the person with an appropriately qualified professional"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Referral recognises where another professional has the competence and authority to help, while allowing continuity of care.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 1 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Referral recognises where another professional has the competence and authority to help, while allowing continuity of care.",
+        "b": "The information in the case supports a limited decision. Referral recognises where another professional has the competence and authority to help, while allowing continuity of care.",
+        "c": "Check which response addresses the situation described. Referral recognises where another professional has the competence and authority to help, while allowing continuity of care."
+      }
+    },
+    {
+      "id": "spx100-w01-practice-015",
+      "version": 1,
+      "course": "SPX100",
+      "week": 1,
+      "topic": "Ethics",
+      "learningOutcome": "Apply ethics to the course content.",
+      "stem": "A participant understands the proposed fitness assessment and decides to skip one optional component. Which ethical principle is directly respected?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Veracity about an uncertain measurement error"
+        },
+        {
+          "id": "b",
+          "text": "Resource allocation across neighbourhoods"
+        },
+        {
+          "id": "c",
+          "text": "Autonomy"
+        },
+        {
+          "id": "d",
+          "text": "Test-retest reliability"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Autonomy supports a person's informed choice about taking part.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 1 learning materials",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Autonomy supports a person's informed choice about taking part.",
+        "b": "Check which response addresses the situation described. Autonomy supports a person's informed choice about taking part.",
+        "d": "Check which response addresses the situation described. Autonomy supports a person's informed choice about taking part."
+      }
+    },
+    {
+      "id": "spx100-w01-practice-016",
+      "version": 1,
+      "course": "SPX100",
+      "week": 1,
+      "topic": "Ethics",
+      "learningOutcome": "Apply ethics to the course content.",
+      "stem": "Two students find a completed health screening form at a shared workstation. What response protects professional trust?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Photograph it for peer discussion"
+        },
+        {
+          "id": "b",
+          "text": "Secure it and share it only through the authorised channel"
+        },
+        {
+          "id": "c",
+          "text": "Leave it visible until the next class"
+        },
+        {
+          "id": "d",
+          "text": "Repeat its details to others so the form can be identified"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Screening data are confidential and should travel only through approved channels with the right access.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 1 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Screening data are confidential and should travel only through approved channels with the right access.",
+        "c": "Check which response addresses the situation described. Screening data are confidential and should travel only through approved channels with the right access.",
+        "d": "Check which response addresses the situation described. Screening data are confidential and should travel only through approved channels with the right access."
+      }
+    },
+    {
+      "id": "spx100-w01-practice-017",
+      "version": 1,
+      "course": "SPX100",
+      "week": 1,
+      "topic": "Justice",
+      "learningOutcome": "Apply justice to the course content.",
+      "stem": "A community programme wants to reach people who cannot afford standard fees. Which action best exemplifies justice?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Schedule all sessions where existing members already go"
+        },
+        {
+          "id": "b",
+          "text": "Make access supports available according to need"
+        },
+        {
+          "id": "c",
+          "text": "Accept only people with a history of attending classes"
+        },
+        {
+          "id": "d",
+          "text": "Set one expensive fee and assume access is equal"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Justice is concerned with fair access. Financial supports can address an uneven barrier to participation.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 1 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Justice is concerned with fair access. Financial supports can address an uneven barrier to participation.",
+        "c": "That would leave part of the question unanswered. Justice is concerned with fair access. Financial supports can address an uneven barrier to participation.",
+        "d": "That approach loses information needed for the decision. Justice is concerned with fair access. Financial supports can address an uneven barrier to participation."
+      }
+    },
+    {
+      "id": "spx100-w01-practice-018",
+      "version": 1,
+      "course": "SPX100",
+      "week": 1,
+      "topic": "Evidence-informed practice",
+      "learningOutcome": "Apply evidence-informed practice to the course content.",
+      "stem": "A popular influencer promotes a new routine as suitable for everyone. What should an exercise professional examine first?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Quality of evidence and fit with the person's goals, context and scope"
+        },
+        {
+          "id": "b",
+          "text": "Number of followers and type of workout clothing"
+        },
+        {
+          "id": "c",
+          "text": "Whether the routine produces a dramatic appearance on video"
+        },
+        {
+          "id": "d",
+          "text": "How quickly the routine can be advertised in the clinic"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Evidence-informed care brings research together with professional judgement and the person's circumstances.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 1 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "Check which response addresses the situation described. Evidence-informed care brings research together with professional judgement and the person's circumstances.",
+        "c": "Check which response addresses the situation described. Evidence-informed care brings research together with professional judgement and the person's circumstances.",
+        "d": "Check which response addresses the situation described. Evidence-informed care brings research together with professional judgement and the person's circumstances."
+      }
+    },
+    {
+      "id": "spx100-w01-practice-019",
+      "version": 1,
+      "course": "SPX100",
+      "week": 1,
+      "topic": "Public health messaging",
+      "learningOutcome": "Apply public health messaging to the course content.",
+      "stem": "Which message fits Exercise Right Week's purpose for a new audience?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Promise results for every viewer within a week"
+        },
+        {
+          "id": "b",
+          "text": "Label people as unmotivated without asking about barriers"
+        },
+        {
+          "id": "c",
+          "text": "Prescribe an identical high-load session to everyone"
+        },
+        {
+          "id": "d",
+          "text": "Explain how people can find appropriate exercise support and start with an achievable action"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Public health messages can encourage participation and connect people to suitable support without personalised prescriptions.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 1 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That conclusion is too broad for the evidence given. Public health messages can encourage participation and connect people to suitable support without personalised prescriptions.",
+        "b": "Check which response addresses the situation described. Public health messages can encourage participation and connect people to suitable support without personalised prescriptions.",
+        "c": "That conclusion is too broad for the evidence given. Public health messages can encourage participation and connect people to suitable support without personalised prescriptions."
+      }
+    },
+    {
+      "id": "spx100-w01-practice-020",
+      "version": 1,
+      "course": "SPX100",
+      "week": 1,
+      "topic": "Activity and sitting",
+      "learningOutcome": "Apply activity and sitting to the course content.",
+      "stem": "Which profile can describe someone who both exercises and has high sedentary exposure?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Someone who regularly moves through a standing shift with little sitting"
+        },
+        {
+          "id": "b",
+          "text": "A person asleep for eight hours each night"
+        },
+        {
+          "id": "c",
+          "text": "A runner who trains regularly and spends most waking work hours seated"
+        },
+        {
+          "id": "d",
+          "text": "A worker whose transport, work and breaks all include frequent light movement"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Meeting exercise targets can coexist with large amounts of waking sitting time.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 1 learning materials",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Meeting exercise targets can coexist with large amounts of waking sitting time.",
+        "b": "Check which response addresses the situation described. Meeting exercise targets can coexist with large amounts of waking sitting time.",
+        "d": "Check which response addresses the situation described. Meeting exercise targets can coexist with large amounts of waking sitting time."
+      }
+    }
+  ]
+}

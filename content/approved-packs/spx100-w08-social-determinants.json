@@ -1,0 +1,791 @@
+{
+  "packId": "spx100-w08-social-determinants",
+  "packVersion": 1,
+  "title": "SPX100 Week 8: Social determinants of health and participation",
+  "course": "SPX100",
+  "description": "Original formative practice based on the SPX100 canonical chatbot knowledge base. Social determinants of health and participation.",
+  "approvedBy": "CourtIQ source check (original formative practice)",
+  "approvedAtIso": "2026-12-01T00:00:00.000Z",
+  "questions": [
+    {
+      "id": "spx100-w08-practice-001",
+      "version": 1,
+      "course": "SPX100",
+      "week": 8,
+      "topic": "Social determinants",
+      "learningOutcome": "Apply social determinants to the course content.",
+      "stem": "A family cannot reach an activity programme because public transport stops before evening classes. What type of determinant is directly relevant?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Neighbourhood and built environment access"
+        },
+        {
+          "id": "b",
+          "text": "A physiological inability inferred from attendance"
+        },
+        {
+          "id": "c",
+          "text": "A lack of genetic aptitude for exercise"
+        },
+        {
+          "id": "d",
+          "text": "A change in the exercise intensity recommendation"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Transport infrastructure shapes whether an otherwise appropriate programme can be reached.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 8 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "Check which response addresses the situation described. Transport infrastructure shapes whether an otherwise appropriate programme can be reached.",
+        "c": "Check which response addresses the situation described. Transport infrastructure shapes whether an otherwise appropriate programme can be reached.",
+        "d": "Check which response addresses the situation described. Transport infrastructure shapes whether an otherwise appropriate programme can be reached."
+      }
+    },
+    {
+      "id": "spx100-w08-practice-002",
+      "version": 1,
+      "course": "SPX100",
+      "week": 8,
+      "topic": "Economic stability",
+      "learningOutcome": "Apply economic stability to the course content.",
+      "stem": "A worker has unpredictable shifts and cannot afford to miss paid time for appointments. What would an equity-minded assessment investigate?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Only the worker's motivation score"
+        },
+        {
+          "id": "b",
+          "text": "Only the colour of the equipment used"
+        },
+        {
+          "id": "c",
+          "text": "Whether the person has met an elite athlete's targets"
+        },
+        {
+          "id": "d",
+          "text": "Scheduling and income-related barriers to attendance"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Employment and financial conditions shape flexibility and opportunities for physical activity.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 8 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That would leave part of the question unanswered. Employment and financial conditions shape flexibility and opportunities for physical activity.",
+        "b": "That would leave part of the question unanswered. Employment and financial conditions shape flexibility and opportunities for physical activity.",
+        "c": "Check which response addresses the situation described. Employment and financial conditions shape flexibility and opportunities for physical activity."
+      }
+    },
+    {
+      "id": "spx100-w08-practice-003",
+      "version": 1,
+      "course": "SPX100",
+      "week": 8,
+      "topic": "Health care access",
+      "learningOutcome": "Apply health care access to the course content.",
+      "stem": "A clinic's bookings require a complex web form and fast internet. What barrier may this create?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A change in the population's bone capacity"
+        },
+        {
+          "id": "b",
+          "text": "A valid direct measure of health literacy for every client"
+        },
+        {
+          "id": "c",
+          "text": "Access to healthcare for people who lack accessible technology"
+        },
+        {
+          "id": "d",
+          "text": "Unavoidable improvement in attendance across the whole population"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Digital-only access can exclude some clients. Offering suitable routes can improve participation.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 8 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Digital-only access can exclude some clients. Offering suitable routes can improve participation.",
+        "b": "That conclusion is too broad for the evidence given. Digital-only access can exclude some clients. Offering suitable routes can improve participation.",
+        "d": "Check which response addresses the situation described. Digital-only access can exclude some clients. Offering suitable routes can improve participation."
+      }
+    },
+    {
+      "id": "spx100-w08-practice-004",
+      "version": 1,
+      "course": "SPX100",
+      "week": 8,
+      "topic": "Social support",
+      "learningOutcome": "Apply social support to the course content.",
+      "stem": "A friend offers to walk with a participant and helps arrange transport. Which kinds of support are present?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Only information about exercise physiology"
+        },
+        {
+          "id": "b",
+          "text": "Companionship and practical assistance"
+        },
+        {
+          "id": "c",
+          "text": "Direct assessment of VO₂max"
+        },
+        {
+          "id": "d",
+          "text": "Only a change in the physical exercise dose"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Social support can be emotional, informational or practical, as well as providing companionship.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 8 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That would leave part of the question unanswered. Social support can be emotional, informational or practical, as well as providing companionship.",
+        "c": "Check which response addresses the situation described. Social support can be emotional, informational or practical, as well as providing companionship.",
+        "d": "That would leave part of the question unanswered. Social support can be emotional, informational or practical, as well as providing companionship."
+      }
+    },
+    {
+      "id": "spx100-w08-practice-005",
+      "version": 1,
+      "course": "SPX100",
+      "week": 8,
+      "topic": "Social support",
+      "learningOutcome": "Apply social support to the course content.",
+      "stem": "A beginner asks for written instructions but a partner takes over every decision. How can support be improved?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Increase practical help without discussing their preferences"
+        },
+        {
+          "id": "b",
+          "text": "Ask what support the person wants and preserve their choices"
+        },
+        {
+          "id": "c",
+          "text": "Assume any support is equally helpful"
+        },
+        {
+          "id": "d",
+          "text": "Require the partner to choose the programme outcomes"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Support is most useful when it fits the person's needs and supports autonomy.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 8 learning materials",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Support is most useful when it fits the person's needs and supports autonomy.",
+        "c": "That approach loses information needed for the decision. Support is most useful when it fits the person's needs and supports autonomy.",
+        "d": "Check which response addresses the situation described. Support is most useful when it fits the person's needs and supports autonomy."
+      }
+    },
+    {
+      "id": "spx100-w08-practice-006",
+      "version": 1,
+      "course": "SPX100",
+      "week": 8,
+      "topic": "Equity",
+      "learningOutcome": "Apply equity to the course content.",
+      "stem": "What distinguishes an equity-focused response to a programme cost barrier?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Provide supports that respond to unequal ability to pay"
+        },
+        {
+          "id": "b",
+          "text": "Send an identical price list to everyone"
+        },
+        {
+          "id": "c",
+          "text": "Set the highest price for all groups equally"
+        },
+        {
+          "id": "d",
+          "text": "Invite people with existing memberships first"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Equity recognises differing barriers. Giving everyone identical resources may preserve unequal access.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 8 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "That conclusion is too broad for the evidence given. Equity recognises differing barriers. Giving everyone identical resources may preserve unequal access.",
+        "c": "Check which response addresses the situation described. Equity recognises differing barriers. Giving everyone identical resources may preserve unequal access.",
+        "d": "Check which response addresses the situation described. Equity recognises differing barriers. Giving everyone identical resources may preserve unequal access."
+      }
+    },
+    {
+      "id": "spx100-w08-practice-007",
+      "version": 1,
+      "course": "SPX100",
+      "week": 8,
+      "topic": "Exercise deserts",
+      "learningOutcome": "Apply exercise deserts to the course content.",
+      "stem": "Which scenario best illustrates an exercise desert?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A warm climate that prevents all forms of movement"
+        },
+        {
+          "id": "b",
+          "text": "A person with no interest in competitive sport"
+        },
+        {
+          "id": "c",
+          "text": "A gym with more cardio machines than strength equipment"
+        },
+        {
+          "id": "d",
+          "text": "A neighbourhood with few accessible and affordable places to be active"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "The concept focuses on limited opportunities for activity within a local environment.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 8 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. The concept focuses on limited opportunities for activity within a local environment.",
+        "b": "Check which response addresses the situation described. The concept focuses on limited opportunities for activity within a local environment.",
+        "c": "Check which response addresses the situation described. The concept focuses on limited opportunities for activity within a local environment."
+      }
+    },
+    {
+      "id": "spx100-w08-practice-008",
+      "version": 1,
+      "course": "SPX100",
+      "week": 8,
+      "topic": "Walkability",
+      "learningOutcome": "Apply walkability to the course content.",
+      "stem": "Which change is most likely to improve walkability to a nearby community centre?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Add a poster about activity inside the centre"
+        },
+        {
+          "id": "b",
+          "text": "Increase the price of parking without fixing paths"
+        },
+        {
+          "id": "c",
+          "text": "Connect footpaths to safe, convenient crossings"
+        },
+        {
+          "id": "d",
+          "text": "Measure every resident's body mass"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Connected paths and safe crossings reduce the physical barriers to walking there.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 8 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Connected paths and safe crossings reduce the physical barriers to walking there.",
+        "b": "Check which response addresses the situation described. Connected paths and safe crossings reduce the physical barriers to walking there.",
+        "d": "That conclusion is too broad for the evidence given. Connected paths and safe crossings reduce the physical barriers to walking there."
+      }
+    },
+    {
+      "id": "spx100-w08-practice-009",
+      "version": 1,
+      "course": "SPX100",
+      "week": 8,
+      "topic": "Physical literacy",
+      "learningOutcome": "Apply physical literacy to the course content.",
+      "stem": "Which combination best reflects physical literacy?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ability to read an exercise prescription without moving"
+        },
+        {
+          "id": "b",
+          "text": "Maximal effort on one endurance test"
+        },
+        {
+          "id": "c",
+          "text": "Movement competence, confidence, motivation and understanding"
+        },
+        {
+          "id": "d",
+          "text": "Awareness of a particular sports brand"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Physical literacy integrates skills, confidence, motivation and understanding that can support activity throughout life.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 8 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Physical literacy integrates skills, confidence, motivation and understanding that can support activity throughout life.",
+        "b": "Check which response addresses the situation described. Physical literacy integrates skills, confidence, motivation and understanding that can support activity throughout life.",
+        "d": "Check which response addresses the situation described. Physical literacy integrates skills, confidence, motivation and understanding that can support activity throughout life."
+      }
+    },
+    {
+      "id": "spx100-w08-practice-010",
+      "version": 1,
+      "course": "SPX100",
+      "week": 8,
+      "topic": "Social-ecological levels",
+      "learningOutcome": "Apply social-ecological levels to the course content.",
+      "stem": "A workplace changes break policy so staff have permission to move briefly. Which level changes most directly?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Individual motor skill only"
+        },
+        {
+          "id": "b",
+          "text": "Organisational"
+        },
+        {
+          "id": "c",
+          "text": "Genetic"
+        },
+        {
+          "id": "d",
+          "text": "Household relationships only"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Formal workplace routines and permissions operate at the organisational level.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 8 learning materials",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That would leave part of the question unanswered. Formal workplace routines and permissions operate at the organisational level.",
+        "c": "Check which response addresses the situation described. Formal workplace routines and permissions operate at the organisational level.",
+        "d": "That would leave part of the question unanswered. Formal workplace routines and permissions operate at the organisational level."
+      }
+    },
+    {
+      "id": "spx100-w08-practice-011",
+      "version": 1,
+      "course": "SPX100",
+      "week": 8,
+      "topic": "Social-ecological levels",
+      "learningOutcome": "Apply social-ecological levels to the course content.",
+      "stem": "A person and their housemate agree to walk together on Sundays. Which level of support is most directly illustrated?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Interpersonal"
+        },
+        {
+          "id": "b",
+          "text": "National transport policy"
+        },
+        {
+          "id": "c",
+          "text": "Healthcare funding model"
+        },
+        {
+          "id": "d",
+          "text": "The physical terrain alone"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "The plan changes a relationship-level influence through a social partner.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 8 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "Check which response addresses the situation described. The plan changes a relationship-level influence through a social partner.",
+        "c": "Check which response addresses the situation described. The plan changes a relationship-level influence through a social partner.",
+        "d": "That would leave part of the question unanswered. The plan changes a relationship-level influence through a social partner."
+      }
+    },
+    {
+      "id": "spx100-w08-practice-012",
+      "version": 1,
+      "course": "SPX100",
+      "week": 8,
+      "topic": "Built environment",
+      "learningOutcome": "Apply built environment to the course content.",
+      "stem": "Which statement supports conditional rather than blanket conclusions about parks?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Park area alone proves everyone in the suburb is active"
+        },
+        {
+          "id": "b",
+          "text": "Quality and access are irrelevant once a green area exists"
+        },
+        {
+          "id": "c",
+          "text": "Outdoor opportunities affect only organised competition"
+        },
+        {
+          "id": "d",
+          "text": "A nearby park helps only if people can reach and use it safely and acceptably"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Built features matter through practical access, safety and use, not mere presence.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 8 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That conclusion is too broad for the evidence given. Built features matter through practical access, safety and use, not mere presence.",
+        "b": "Check which response addresses the situation described. Built features matter through practical access, safety and use, not mere presence.",
+        "c": "That would leave part of the question unanswered. Built features matter through practical access, safety and use, not mere presence."
+      }
+    },
+    {
+      "id": "spx100-w08-practice-013",
+      "version": 1,
+      "course": "SPX100",
+      "week": 8,
+      "topic": "Early-life conditions",
+      "learningOutcome": "Apply early-life conditions to the course content.",
+      "stem": "Why ask about prior movement opportunities when helping an adult learn a new activity?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Early experience fixes all movement capacity permanently"
+        },
+        {
+          "id": "b",
+          "text": "Present barriers are irrelevant once childhood is discussed"
+        },
+        {
+          "id": "c",
+          "text": "People with fewer opportunities cannot gain skill later"
+        },
+        {
+          "id": "d",
+          "text": "Opportunities to learn and practise can affect present confidence and competence"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "The life-course approach considers accumulated experience and modifiable support in the present.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 8 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. The life-course approach considers accumulated experience and modifiable support in the present.",
+        "b": "Check which response addresses the situation described. The life-course approach considers accumulated experience and modifiable support in the present.",
+        "c": "Check which response addresses the situation described. The life-course approach considers accumulated experience and modifiable support in the present."
+      }
+    },
+    {
+      "id": "spx100-w08-practice-014",
+      "version": 1,
+      "course": "SPX100",
+      "week": 8,
+      "topic": "Reciprocal determinism",
+      "learningOutcome": "Apply reciprocal determinism to the course content.",
+      "stem": "A supportive walking group increases a person's confidence, and that person starts inviting others. Which concept connects both effects?",
+      "options": [
+        {
+          "id": "a",
+          "text": "One-way genetic determination"
+        },
+        {
+          "id": "b",
+          "text": "Precision of a posture device"
+        },
+        {
+          "id": "c",
+          "text": "Reciprocal influences between person, behaviour and environment"
+        },
+        {
+          "id": "d",
+          "text": "The same effect of all environments on every person"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Social cognitive theory recognises that people both shape and are shaped by behaviour and environment.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 8 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Social cognitive theory recognises that people both shape and are shaped by behaviour and environment.",
+        "b": "Check which response addresses the situation described. Social cognitive theory recognises that people both shape and are shaped by behaviour and environment.",
+        "d": "That conclusion is too broad for the evidence given. Social cognitive theory recognises that people both shape and are shaped by behaviour and environment."
+      }
+    },
+    {
+      "id": "spx100-w08-practice-015",
+      "version": 1,
+      "course": "SPX100",
+      "week": 8,
+      "topic": "Identifying barriers",
+      "learningOutcome": "Apply identifying barriers to the course content.",
+      "stem": "Which interview question is more likely to expose a relevant social determinant?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Why don't you care enough to exercise?"
+        },
+        {
+          "id": "b",
+          "text": "What makes it easier or harder to reach a place where you can move?"
+        },
+        {
+          "id": "c",
+          "text": "What exact maximal speed will you reach next month?"
+        },
+        {
+          "id": "d",
+          "text": "Can I assume access is the same as it is for me?"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Open questions about conditions can identify practical obstacles without attributing them to personal failings.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 8 learning materials",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Open questions about conditions can identify practical obstacles without attributing them to personal failings.",
+        "c": "Check which response addresses the situation described. Open questions about conditions can identify practical obstacles without attributing them to personal failings.",
+        "d": "That approach loses information needed for the decision. Open questions about conditions can identify practical obstacles without attributing them to personal failings."
+      }
+    },
+    {
+      "id": "spx100-w08-practice-016",
+      "version": 1,
+      "course": "SPX100",
+      "week": 8,
+      "topic": "Intervention levels",
+      "learningOutcome": "Apply intervention levels to the course content.",
+      "stem": "A service gives low-cost entry and also partners with council on safer paths. How should the strategy be described?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It acts on both programme access and the local environment"
+        },
+        {
+          "id": "b",
+          "text": "It changes only individual fitness capacity"
+        },
+        {
+          "id": "c",
+          "text": "It is a single diagnostic test with two measurements"
+        },
+        {
+          "id": "d",
+          "text": "It requires the same barrier for everyone"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Multiple levels can operate together. Fees and infrastructure are distinct but related levers.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 8 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "That would leave part of the question unanswered. Multiple levels can operate together. Fees and infrastructure are distinct but related levers.",
+        "c": "The information in the case supports a limited decision. Multiple levels can operate together. Fees and infrastructure are distinct but related levers.",
+        "d": "Check which response addresses the situation described. Multiple levels can operate together. Fees and infrastructure are distinct but related levers."
+      }
+    },
+    {
+      "id": "spx100-w08-practice-017",
+      "version": 1,
+      "course": "SPX100",
+      "week": 8,
+      "topic": "Data interpretation",
+      "learningOutcome": "Apply data interpretation to the course content.",
+      "stem": "A voluntary survey has few responses from people without internet access. What risk matters?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The findings may underrepresent barriers experienced by that group"
+        },
+        {
+          "id": "b",
+          "text": "Internet access is directly determined by grip force"
+        },
+        {
+          "id": "c",
+          "text": "A high total response count always removes selection bias"
+        },
+        {
+          "id": "d",
+          "text": "Responses can be assumed representative if the form was short"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "If the data collection creates barriers, those affected can be systematically missing from the evidence.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 8 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "Check which response addresses the situation described. If the data collection creates barriers, those affected can be systematically missing from the evidence.",
+        "c": "That conclusion is too broad for the evidence given. If the data collection creates barriers, those affected can be systematically missing from the evidence.",
+        "d": "Check which response addresses the situation described. If the data collection creates barriers, those affected can be systematically missing from the evidence."
+      }
+    },
+    {
+      "id": "spx100-w08-practice-018",
+      "version": 1,
+      "course": "SPX100",
+      "week": 8,
+      "topic": "Accessible programme design",
+      "learningOutcome": "Apply accessible programme design to the course content.",
+      "stem": "A class venue is affordable but its entry can only be reached by stairs. Which improvement addresses exclusion?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Raise the price to fund more posters"
+        },
+        {
+          "id": "b",
+          "text": "Advertise the existing room more widely"
+        },
+        {
+          "id": "c",
+          "text": "Assume everyone can bring an assistant to navigate stairs"
+        },
+        {
+          "id": "d",
+          "text": "Use an accessible venue and check the route with intended participants"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Physical access is a prerequisite for participation. Users can help verify the accessibility of the full route.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 8 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Physical access is a prerequisite for participation. Users can help verify the accessibility of the full route.",
+        "b": "Check which response addresses the situation described. Physical access is a prerequisite for participation. Users can help verify the accessibility of the full route.",
+        "c": "That approach loses information needed for the decision. Physical access is a prerequisite for participation. Users can help verify the accessibility of the full route."
+      }
+    },
+    {
+      "id": "spx100-w08-practice-019",
+      "version": 1,
+      "course": "SPX100",
+      "week": 8,
+      "topic": "Health equity evaluation",
+      "learningOutcome": "Apply health equity evaluation to the course content.",
+      "stem": "What outcome best tests whether a new low-cost class has improved participation equity?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Count only the total number of promotional posts"
+        },
+        {
+          "id": "b",
+          "text": "Record participation only among existing gym members"
+        },
+        {
+          "id": "c",
+          "text": "Compare reach and continued participation by relevant access groups"
+        },
+        {
+          "id": "d",
+          "text": "Finish the evaluation before the programme starts"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Totals can hide distributional differences. Looking at participation across groups directly serves the equity question.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 8 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That would leave part of the question unanswered. Totals can hide distributional differences. Looking at participation across groups directly serves the equity question.",
+        "b": "That would leave part of the question unanswered. Totals can hide distributional differences. Looking at participation across groups directly serves the equity question.",
+        "d": "Check which response addresses the situation described. Totals can hide distributional differences. Looking at participation across groups directly serves the equity question."
+      }
+    },
+    {
+      "id": "spx100-w08-practice-020",
+      "version": 1,
+      "course": "SPX100",
+      "week": 8,
+      "topic": "Person-centred planning",
+      "learningOutcome": "Apply person-centred planning to the course content.",
+      "stem": "Two people have the same activity goal but different childcare and transport demands. What does the professional need to tailor?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The definition of physical activity"
+        },
+        {
+          "id": "b",
+          "text": "The timing, setting and supports that make the plan feasible"
+        },
+        {
+          "id": "c",
+          "text": "The universal resting-scale convention"
+        },
+        {
+          "id": "d",
+          "text": "Only their official diagnosis labels"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "The physiological goal can be shared while practical routes differ according to context.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 8 learning materials",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. The physiological goal can be shared while practical routes differ according to context.",
+        "c": "Check which response addresses the situation described. The physiological goal can be shared while practical routes differ according to context.",
+        "d": "The information in the case supports a limited decision. The physiological goal can be shared while practical routes differ according to context."
+      }
+    }
+  ]
+}

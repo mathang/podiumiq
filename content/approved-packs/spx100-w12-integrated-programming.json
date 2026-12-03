@@ -1,0 +1,791 @@
+{
+  "packId": "spx100-w12-integrated-programming",
+  "packVersion": 1,
+  "title": "SPX100 Week 12: Integrated physical activity programming",
+  "course": "SPX100",
+  "description": "Original formative practice based on the SPX100 canonical chatbot knowledge base. Integrated physical activity programming.",
+  "approvedBy": "CourtIQ source check (original formative practice)",
+  "approvedAtIso": "2026-12-01T00:00:00.000Z",
+  "questions": [
+    {
+      "id": "spx100-w12-practice-001",
+      "version": 1,
+      "course": "SPX100",
+      "week": 12,
+      "topic": "Person-centred care",
+      "learningOutcome": "Apply person-centred care to the course content.",
+      "stem": "When planning for an older fictional client, which goal is most person-centred?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Help them manage a daily task they say matters, using a plan they agree to"
+        },
+        {
+          "id": "b",
+          "text": "Choose the outcome that looks best in the practitioner's report"
+        },
+        {
+          "id": "c",
+          "text": "Use identical targets for all clients assigned the same age"
+        },
+        {
+          "id": "d",
+          "text": "Replace the client's priorities with a preferred exercise mode"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Person-centred care connects assessment and planning to the individual's goals, values and circumstances.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 12 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "Check which response addresses the situation described. Person-centred care connects assessment and planning to the individual's goals, values and circumstances.",
+        "c": "That conclusion is too broad for the evidence given. Person-centred care connects assessment and planning to the individual's goals, values and circumstances.",
+        "d": "Check which response addresses the situation described. Person-centred care connects assessment and planning to the individual's goals, values and circumstances."
+      }
+    },
+    {
+      "id": "spx100-w12-practice-002",
+      "version": 1,
+      "course": "SPX100",
+      "week": 12,
+      "topic": "Clinical bottleneck",
+      "learningOutcome": "Apply clinical bottleneck to the course content.",
+      "stem": "A fictional client can walk comfortably indoors but rarely leaves because the route feels unsafe. What is an immediate bottleneck?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Their maximal laboratory oxygen uptake by definition"
+        },
+        {
+          "id": "b",
+          "text": "An absence of any capacity for walking"
+        },
+        {
+          "id": "c",
+          "text": "Their ability to calculate a target from social media"
+        },
+        {
+          "id": "d",
+          "text": "Safe, workable access to activity beyond the home"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "A bottleneck is the factor limiting progress now. Here the report points to opportunity and confidence.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 12 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. A bottleneck is the factor limiting progress now. Here the report points to opportunity and confidence.",
+        "b": "Check which response addresses the situation described. A bottleneck is the factor limiting progress now. Here the report points to opportunity and confidence.",
+        "c": "Check which response addresses the situation described. A bottleneck is the factor limiting progress now. Here the report points to opportunity and confidence."
+      }
+    },
+    {
+      "id": "spx100-w12-practice-003",
+      "version": 1,
+      "course": "SPX100",
+      "week": 12,
+      "topic": "Shared decisions",
+      "learningOutcome": "Apply shared decisions to the course content.",
+      "stem": "Which exchange is closest to shared decision-making?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pick an option privately and ask for compliance"
+        },
+        {
+          "id": "b",
+          "text": "Ask the client to choose without discussing the trade-offs"
+        },
+        {
+          "id": "c",
+          "text": "Describe suitable options, listen to preferences and agree on a way to review the choice"
+        },
+        {
+          "id": "d",
+          "text": "Use a relative's preference in place of the client's view by default"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Shared choice combines evidence, professional judgement and what matters to the person.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 12 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Shared choice combines evidence, professional judgement and what matters to the person.",
+        "b": "Check which response addresses the situation described. Shared choice combines evidence, professional judgement and what matters to the person.",
+        "d": "Check which response addresses the situation described. Shared choice combines evidence, professional judgement and what matters to the person."
+      }
+    },
+    {
+      "id": "spx100-w12-practice-004",
+      "version": 1,
+      "course": "SPX100",
+      "week": 12,
+      "topic": "Social prescription",
+      "learningOutcome": "Apply social prescription to the course content.",
+      "stem": "A client wants a familiar social setting for regular movement. What does social prescribing offer?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A diagnosis based on sitting time alone"
+        },
+        {
+          "id": "b",
+          "text": "A connection to a relevant community activity or support service"
+        },
+        {
+          "id": "c",
+          "text": "An automatic guarantee of regular attendance"
+        },
+        {
+          "id": "d",
+          "text": "A medication adjustment independently made by an exercise student"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Social prescribing links people to non-clinical community opportunities and support.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 12 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "The information in the case supports a limited decision. Social prescribing links people to non-clinical community opportunities and support.",
+        "c": "That conclusion is too broad for the evidence given. Social prescribing links people to non-clinical community opportunities and support.",
+        "d": "Check which response addresses the situation described. Social prescribing links people to non-clinical community opportunities and support."
+      }
+    },
+    {
+      "id": "spx100-w12-practice-005",
+      "version": 1,
+      "course": "SPX100",
+      "week": 12,
+      "topic": "Functional autonomy",
+      "learningOutcome": "Apply functional autonomy to the course content.",
+      "stem": "What goal best reflects functional autonomy?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Complete the same fixed high-intensity task as every participant"
+        },
+        {
+          "id": "b",
+          "text": "Maintain confidence and ability to perform meaningful daily activities independently where possible"
+        },
+        {
+          "id": "c",
+          "text": "Reach a body weight selected solely by the instructor"
+        },
+        {
+          "id": "d",
+          "text": "Receive a good rating with all daily choices made by others"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Functional autonomy concerns practical independence and participation in meaningful life activities.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 12 learning materials",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That conclusion is too broad for the evidence given. Functional autonomy concerns practical independence and participation in meaningful life activities.",
+        "c": "That would leave part of the question unanswered. Functional autonomy concerns practical independence and participation in meaningful life activities.",
+        "d": "Check which response addresses the situation described. Functional autonomy concerns practical independence and participation in meaningful life activities."
+      }
+    },
+    {
+      "id": "spx100-w12-practice-006",
+      "version": 1,
+      "course": "SPX100",
+      "week": 12,
+      "topic": "Planning order",
+      "learningOutcome": "Apply planning order to the course content.",
+      "stem": "Which sequence best fits the course's integrated planning case?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Screen, clarify needs and barriers, agree a starting plan and set a review"
+        },
+        {
+          "id": "b",
+          "text": "Prescribe high intensity, then decide whether screening would alter it"
+        },
+        {
+          "id": "c",
+          "text": "Measure one outcome, then infer the person's circumstances"
+        },
+        {
+          "id": "d",
+          "text": "Use the national guideline as the exact plan before discussing goals"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Screening and context guide a decision before the practitioner selects and reviews a feasible activity plan.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 12 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "Check which response addresses the situation described. Screening and context guide a decision before the practitioner selects and reviews a feasible activity plan.",
+        "c": "That approach loses information needed for the decision. Screening and context guide a decision before the practitioner selects and reviews a feasible activity plan.",
+        "d": "Check which response addresses the situation described. Screening and context guide a decision before the practitioner selects and reviews a feasible activity plan."
+      }
+    },
+    {
+      "id": "spx100-w12-practice-007",
+      "version": 1,
+      "course": "SPX100",
+      "week": 12,
+      "topic": "Check readiness",
+      "learningOutcome": "Apply check readiness to the course content.",
+      "stem": "A case client wants to resume exercise but reports new information that could alter their risk. What belongs first?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Increase the load before discussing the change"
+        },
+        {
+          "id": "b",
+          "text": "Assume prior successful sessions supersede new information"
+        },
+        {
+          "id": "c",
+          "text": "Record the change after a maximum effort test"
+        },
+        {
+          "id": "d",
+          "text": "Review the change and obtain appropriate advice when indicated"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Risk assessment is ongoing, and new material information can alter the next action.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 12 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Risk assessment is ongoing, and new material information can alter the next action.",
+        "b": "That approach loses information needed for the decision. Risk assessment is ongoing, and new material information can alter the next action.",
+        "c": "Check which response addresses the situation described. Risk assessment is ongoing, and new material information can alter the next action."
+      }
+    },
+    {
+      "id": "spx100-w12-practice-008",
+      "version": 1,
+      "course": "SPX100",
+      "week": 12,
+      "topic": "Prioritise context",
+      "learningOutcome": "Apply prioritise context to the course content.",
+      "stem": "A person is capable of walking, but responsibilities leave little predictable time. What plan addresses the main barrier?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Make sessions longer and require a fixed midday start"
+        },
+        {
+          "id": "b",
+          "text": "Repeat a fitness test each time they report a time barrier"
+        },
+        {
+          "id": "c",
+          "text": "Co-design short bouts tied to a reliable part of their day"
+        },
+        {
+          "id": "d",
+          "text": "Apply an identical continuous session duration from another case"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "A practical plan targets the relevant barrier while retaining a purposeful activity dose.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 12 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. A practical plan targets the relevant barrier while retaining a purposeful activity dose.",
+        "b": "Check which response addresses the situation described. A practical plan targets the relevant barrier while retaining a purposeful activity dose.",
+        "d": "That conclusion is too broad for the evidence given. A practical plan targets the relevant barrier while retaining a purposeful activity dose."
+      }
+    },
+    {
+      "id": "spx100-w12-practice-009",
+      "version": 1,
+      "course": "SPX100",
+      "week": 12,
+      "topic": "Progression",
+      "learningOutcome": "Apply progression to the course content.",
+      "stem": "What indicates that a progression decision is based on more than completing a timetable?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The calendar changed regardless of response"
+        },
+        {
+          "id": "b",
+          "text": "The programme must progress at a fixed rate for all people"
+        },
+        {
+          "id": "c",
+          "text": "The client has tolerated the current dose and agrees on the next increment"
+        },
+        {
+          "id": "d",
+          "text": "One strong session warrants increasing every variable"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Progression is informed by response, preference and the ability to continue safely.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 12 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Progression is informed by response, preference and the ability to continue safely.",
+        "b": "Check which response addresses the situation described. Progression is informed by response, preference and the ability to continue safely.",
+        "d": "That conclusion is too broad for the evidence given. Progression is informed by response, preference and the ability to continue safely."
+      }
+    },
+    {
+      "id": "spx100-w12-practice-010",
+      "version": 1,
+      "course": "SPX100",
+      "week": 12,
+      "topic": "Regression",
+      "learningOutcome": "Apply regression to the course content.",
+      "stem": "What is an example of a purposeful regression in an activity plan?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Abandon all goals whenever the first task is difficult"
+        },
+        {
+          "id": "b",
+          "text": "Reduce task demand to a tolerable level while preserving the functional objective"
+        },
+        {
+          "id": "c",
+          "text": "Add several tougher conditions to compensate for uncertainty"
+        },
+        {
+          "id": "d",
+          "text": "Change only the name of the activity"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Regression adjusts the task to current ability while retaining a clear intention.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 12 learning materials",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Regression adjusts the task to current ability while retaining a clear intention.",
+        "c": "Check which response addresses the situation described. Regression adjusts the task to current ability while retaining a clear intention.",
+        "d": "That would leave part of the question unanswered. Regression adjusts the task to current ability while retaining a clear intention."
+      }
+    },
+    {
+      "id": "spx100-w12-practice-011",
+      "version": 1,
+      "course": "SPX100",
+      "week": 12,
+      "topic": "Perceived effort",
+      "learningOutcome": "Apply perceived effort to the course content.",
+      "stem": "What does rating of perceived exertion contribute in a fictional programme review?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The individual's reported effort during a session"
+        },
+        {
+          "id": "b",
+          "text": "A direct measure of blood pressure"
+        },
+        {
+          "id": "c",
+          "text": "An objective diagnosis of low aerobic capacity"
+        },
+        {
+          "id": "d",
+          "text": "A universal MET estimate independent of context"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "RPE reflects how demanding an activity feels. It can complement other measures.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 12 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "Check which response addresses the situation described. RPE reflects how demanding an activity feels. It can complement other measures.",
+        "c": "The information in the case supports a limited decision. RPE reflects how demanding an activity feels. It can complement other measures.",
+        "d": "Check which response addresses the situation described. RPE reflects how demanding an activity feels. It can complement other measures."
+      }
+    },
+    {
+      "id": "spx100-w12-practice-012",
+      "version": 1,
+      "course": "SPX100",
+      "week": 12,
+      "topic": "Exercise selection",
+      "learningOutcome": "Apply exercise selection to the course content.",
+      "stem": "A case client values standing from a favourite chair with less help. Which task is most relevant to include in discussion?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A high-speed upper-body reaction task alone"
+        },
+        {
+          "id": "b",
+          "text": "Only a measurement of their device battery life"
+        },
+        {
+          "id": "c",
+          "text": "A running drill selected only because others enjoy it"
+        },
+        {
+          "id": "d",
+          "text": "A suitably adapted sit-to-stand or leg-strength task within their plan"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Task selection can connect strength and function to the client's daily objective.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 12 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That would leave part of the question unanswered. Task selection can connect strength and function to the client's daily objective.",
+        "b": "That would leave part of the question unanswered. Task selection can connect strength and function to the client's daily objective.",
+        "c": "That would leave part of the question unanswered. Task selection can connect strength and function to the client's daily objective."
+      }
+    },
+    {
+      "id": "spx100-w12-practice-013",
+      "version": 1,
+      "course": "SPX100",
+      "week": 12,
+      "topic": "Context and support",
+      "learningOutcome": "Apply context and support to the course content.",
+      "stem": "Someone prefers to attend with a neighbour rather than alone. Why is this relevant to the plan?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It means the person's activity dose is automatically adequate"
+        },
+        {
+          "id": "b",
+          "text": "Social support always changes test validity"
+        },
+        {
+          "id": "c",
+          "text": "It removes the need to consider practical access"
+        },
+        {
+          "id": "d",
+          "text": "Companionship can improve feasibility, confidence and continued participation"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Support can help a person carry out a comfortable, meaningful plan.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 12 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That conclusion is too broad for the evidence given. Support can help a person carry out a comfortable, meaningful plan.",
+        "b": "That conclusion is too broad for the evidence given. Support can help a person carry out a comfortable, meaningful plan.",
+        "c": "Check which response addresses the situation described. Support can help a person carry out a comfortable, meaningful plan."
+      }
+    },
+    {
+      "id": "spx100-w12-practice-014",
+      "version": 1,
+      "course": "SPX100",
+      "week": 12,
+      "topic": "Cultural humility",
+      "learningOutcome": "Apply cultural humility to the course content.",
+      "stem": "What action is appropriate when a practitioner has little experience with the client's cultural context?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Use a stereotype to save time on the conversation"
+        },
+        {
+          "id": "b",
+          "text": "Work only from the preferences of past clients"
+        },
+        {
+          "id": "c",
+          "text": "Ask about preferences, listen and reflect on their own assumptions"
+        },
+        {
+          "id": "d",
+          "text": "Assume professional expertise determines every preference"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Cultural humility recognises the limits of the practitioner's understanding and values the client's perspective.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 12 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Cultural humility recognises the limits of the practitioner's understanding and values the client's perspective.",
+        "b": "That would leave part of the question unanswered. Cultural humility recognises the limits of the practitioner's understanding and values the client's perspective.",
+        "d": "That conclusion is too broad for the evidence given. Cultural humility recognises the limits of the practitioner's understanding and values the client's perspective."
+      }
+    },
+    {
+      "id": "spx100-w12-practice-015",
+      "version": 1,
+      "course": "SPX100",
+      "week": 12,
+      "topic": "Monitoring",
+      "learningOutcome": "Apply monitoring to the course content.",
+      "stem": "A plan aims to improve weekly walking and confidence. Which pair of measures aligns with the aim?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Only maximal grip strength once per year"
+        },
+        {
+          "id": "b",
+          "text": "A usable record of bouts and a consistent confidence rating"
+        },
+        {
+          "id": "c",
+          "text": "Only the number of emails sent to all participants"
+        },
+        {
+          "id": "d",
+          "text": "Body weight alone measured the next morning"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Tracking behaviour and the relevant confidence outcome provides information about both parts of the goal.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 12 learning materials",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That would leave part of the question unanswered. Tracking behaviour and the relevant confidence outcome provides information about both parts of the goal.",
+        "c": "That would leave part of the question unanswered. Tracking behaviour and the relevant confidence outcome provides information about both parts of the goal.",
+        "d": "That would leave part of the question unanswered. Tracking behaviour and the relevant confidence outcome provides information about both parts of the goal."
+      }
+    },
+    {
+      "id": "spx100-w12-practice-016",
+      "version": 1,
+      "course": "SPX100",
+      "week": 12,
+      "topic": "Plan review",
+      "learningOutcome": "Apply plan review to the course content.",
+      "stem": "A participant meets duration goals at an effort much higher than anticipated. What decision shows appropriate reasoning?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Explore why effort is high and adjust the next dose if needed"
+        },
+        {
+          "id": "b",
+          "text": "Increase every training variable because the minutes were completed"
+        },
+        {
+          "id": "c",
+          "text": "Treat exertion as an irrelevant outcome in every situation"
+        },
+        {
+          "id": "d",
+          "text": "Assume duration proves the programme tolerable"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Duration and relative effort are separate aspects of dose. Response informs progression.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 12 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "That conclusion is too broad for the evidence given. Duration and relative effort are separate aspects of dose. Response informs progression.",
+        "c": "That conclusion is too broad for the evidence given. Duration and relative effort are separate aspects of dose. Response informs progression.",
+        "d": "That conclusion is too broad for the evidence given. Duration and relative effort are separate aspects of dose. Response informs progression."
+      }
+    },
+    {
+      "id": "spx100-w12-practice-017",
+      "version": 1,
+      "course": "SPX100",
+      "week": 12,
+      "topic": "FITT-VP translation",
+      "learningOutcome": "Apply fitt-vp translation to the course content.",
+      "stem": "A client keeps a walking mode and effort constant but adds one short session a week. What changed directly?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Weekly frequency and therefore total volume"
+        },
+        {
+          "id": "b",
+          "text": "The meaning of moderate intensity"
+        },
+        {
+          "id": "c",
+          "text": "The planned mode from walking to resistance"
+        },
+        {
+          "id": "d",
+          "text": "Their healthcare accreditation"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Adding a session changes how often they walk and can raise weekly minutes.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 12 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "Check which response addresses the situation described. Adding a session changes how often they walk and can raise weekly minutes.",
+        "c": "Check which response addresses the situation described. Adding a session changes how often they walk and can raise weekly minutes.",
+        "d": "Check which response addresses the situation described. Adding a session changes how often they walk and can raise weekly minutes."
+      }
+    },
+    {
+      "id": "spx100-w12-practice-018",
+      "version": 1,
+      "course": "SPX100",
+      "week": 12,
+      "topic": "Review of barriers",
+      "learningOutcome": "Apply review of barriers to the course content.",
+      "stem": "A fictional client frequently misses sessions when caring responsibilities change. Which review step addresses this?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Prescribe the same times and count missed sessions as evidence of disinterest"
+        },
+        {
+          "id": "b",
+          "text": "Give a generic brochure on activity benefits with no practical planning"
+        },
+        {
+          "id": "c",
+          "text": "Use maximal testing to decide how childcare affects attendance"
+        },
+        {
+          "id": "d",
+          "text": "Agree on a backup option they can use when the schedule changes"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "A backup plan responds to the trigger that is interrupting participation.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 12 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. A backup plan responds to the trigger that is interrupting participation.",
+        "b": "Check which response addresses the situation described. A backup plan responds to the trigger that is interrupting participation.",
+        "c": "Check which response addresses the situation described. A backup plan responds to the trigger that is interrupting participation."
+      }
+    },
+    {
+      "id": "spx100-w12-practice-019",
+      "version": 1,
+      "course": "SPX100",
+      "week": 12,
+      "topic": "Outcome reasoning",
+      "learningOutcome": "Apply outcome reasoning to the course content.",
+      "stem": "A participant reports better daily confidence after a plan even though one fitness test is stable. Which interpretation fits?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Every measure must improve equally for the plan to matter"
+        },
+        {
+          "id": "b",
+          "text": "A stable score proves the confidence report is fabricated"
+        },
+        {
+          "id": "c",
+          "text": "The plan may still be meeting a meaningful participation or function goal"
+        },
+        {
+          "id": "d",
+          "text": "Confidence alone diagnoses a specific physiological change"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Programmes can influence different outcomes on different timelines. Both are relevant to review.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 12 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That conclusion is too broad for the evidence given. Programmes can influence different outcomes on different timelines. Both are relevant to review.",
+        "b": "That conclusion is too broad for the evidence given. Programmes can influence different outcomes on different timelines. Both are relevant to review.",
+        "d": "The information in the case supports a limited decision. Programmes can influence different outcomes on different timelines. Both are relevant to review."
+      }
+    },
+    {
+      "id": "spx100-w12-practice-020",
+      "version": 1,
+      "course": "SPX100",
+      "week": 12,
+      "topic": "Course integration",
+      "learningOutcome": "Apply course integration to the course content.",
+      "stem": "Which final case report best demonstrates integrated decision-making?",
+      "options": [
+        {
+          "id": "a",
+          "text": "List exercises with no rationale or review plan"
+        },
+        {
+          "id": "b",
+          "text": "Show why the plan fits the person's screening, goals, context and monitoring schedule"
+        },
+        {
+          "id": "c",
+          "text": "Include as many measures as possible regardless of the person"
+        },
+        {
+          "id": "d",
+          "text": "Treat an initial checklist as consent for every future decision"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "The course integrates safe decisions, feasible behaviour support and evidence of progress into a continuing plan.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 12 learning materials",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. The course integrates safe decisions, feasible behaviour support and evidence of progress into a continuing plan.",
+        "c": "Check which response addresses the situation described. The course integrates safe decisions, feasible behaviour support and evidence of progress into a continuing plan.",
+        "d": "That conclusion is too broad for the evidence given. The course integrates safe decisions, feasible behaviour support and evidence of progress into a continuing plan."
+      }
+    }
+  ]
+}

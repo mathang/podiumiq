@@ -1,0 +1,791 @@
+{
+  "packId": "spx100-w06-sedentary-behaviour",
+  "packVersion": 1,
+  "title": "SPX100 Week 6: Sedentary behaviour and whole-day movement",
+  "course": "SPX100",
+  "description": "Original formative practice based on the SPX100 canonical chatbot knowledge base. Sedentary behaviour and whole-day movement.",
+  "approvedBy": "CourtIQ source check (original formative practice)",
+  "approvedAtIso": "2026-12-01T00:00:00.000Z",
+  "questions": [
+    {
+      "id": "spx100-w06-practice-001",
+      "version": 1,
+      "course": "SPX100",
+      "week": 6,
+      "topic": "Sedentary behaviour",
+      "learningOutcome": "Apply sedentary behaviour to the course content.",
+      "stem": "Which finding best supports a separate assessment of sitting exposure for a person who meets exercise targets?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They exercise only when their watch is charged"
+        },
+        {
+          "id": "b",
+          "text": "Their exercise sessions vary in frequency"
+        },
+        {
+          "id": "c",
+          "text": "They exercise regularly but sit for long uninterrupted work periods"
+        },
+        {
+          "id": "d",
+          "text": "Their leisure activity is sometimes social"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Meeting an activity target does not describe the distribution and duration of waking sedentary time.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 6 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That would leave part of the question unanswered. Meeting an activity target does not describe the distribution and duration of waking sedentary time.",
+        "b": "Check which response addresses the situation described. Meeting an activity target does not describe the distribution and duration of waking sedentary time.",
+        "d": "Check which response addresses the situation described. Meeting an activity target does not describe the distribution and duration of waking sedentary time."
+      }
+    },
+    {
+      "id": "spx100-w06-practice-002",
+      "version": 1,
+      "course": "SPX100",
+      "week": 6,
+      "topic": "Physical inactivity",
+      "learningOutcome": "Apply physical inactivity to the course content.",
+      "stem": "Which measure most directly addresses whether someone is insufficiently active?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Whether they sat for their last meeting"
+        },
+        {
+          "id": "b",
+          "text": "Their activity dose compared with relevant guidelines"
+        },
+        {
+          "id": "c",
+          "text": "Their posture during sleep"
+        },
+        {
+          "id": "d",
+          "text": "The device's resting battery level"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Insufficient activity relates to total activity relative to guidance. Sedentary time is a separate construct.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 6 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Insufficient activity relates to total activity relative to guidance. Sedentary time is a separate construct.",
+        "c": "Check which response addresses the situation described. Insufficient activity relates to total activity relative to guidance. Sedentary time is a separate construct.",
+        "d": "Check which response addresses the situation described. Insufficient activity relates to total activity relative to guidance. Sedentary time is a separate construct."
+      }
+    },
+    {
+      "id": "spx100-w06-practice-003",
+      "version": 1,
+      "course": "SPX100",
+      "week": 6,
+      "topic": "Light activity",
+      "learningOutcome": "Apply light activity to the course content.",
+      "stem": "Which is a plausible light-movement substitution for a seated break?",
+      "options": [
+        {
+          "id": "a",
+          "text": "An easy walk around the workspace"
+        },
+        {
+          "id": "b",
+          "text": "A maximal sprint test"
+        },
+        {
+          "id": "c",
+          "text": "A longer seated meeting"
+        },
+        {
+          "id": "d",
+          "text": "A silent sleep period"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Light movement can replace sitting without requiring the intensity or preparation of a maximal bout.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 6 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "Check which response addresses the situation described. Light movement can replace sitting without requiring the intensity or preparation of a maximal bout.",
+        "c": "Check which response addresses the situation described. Light movement can replace sitting without requiring the intensity or preparation of a maximal bout.",
+        "d": "Check which response addresses the situation described. Light movement can replace sitting without requiring the intensity or preparation of a maximal bout."
+      }
+    },
+    {
+      "id": "spx100-w06-practice-004",
+      "version": 1,
+      "course": "SPX100",
+      "week": 6,
+      "topic": "Incidental activity",
+      "learningOutcome": "Apply incidental activity to the course content.",
+      "stem": "Which change adds everyday incidental physical activity?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Logging a minute of standing as vigorous exercise"
+        },
+        {
+          "id": "b",
+          "text": "Counting travel in a car as active transport"
+        },
+        {
+          "id": "c",
+          "text": "Adding a scheduled study session at a desk"
+        },
+        {
+          "id": "d",
+          "text": "Walking over to speak with a colleague when practical"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Incidental activity happens during daily tasks and can build without a dedicated exercise session.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 6 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Incidental activity happens during daily tasks and can build without a dedicated exercise session.",
+        "b": "Check which response addresses the situation described. Incidental activity happens during daily tasks and can build without a dedicated exercise session.",
+        "c": "Check which response addresses the situation described. Incidental activity happens during daily tasks and can build without a dedicated exercise session."
+      }
+    },
+    {
+      "id": "spx100-w06-practice-005",
+      "version": 1,
+      "course": "SPX100",
+      "week": 6,
+      "topic": "Sitting bouts",
+      "learningOutcome": "Apply sitting bouts to the course content.",
+      "stem": "Two workdays have the same total sitting time. One breaks sitting up regularly. What differs?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The total sitting time, by definition"
+        },
+        {
+          "id": "b",
+          "text": "The work hours from midnight"
+        },
+        {
+          "id": "c",
+          "text": "The duration of scheduled exercise by necessity"
+        },
+        {
+          "id": "d",
+          "text": "The pattern and length of uninterrupted bouts"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Total sedentary minutes do not tell you whether sitting was continuous or interrupted.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 6 learning materials",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Total sedentary minutes do not tell you whether sitting was continuous or interrupted.",
+        "b": "Check which response addresses the situation described. Total sedentary minutes do not tell you whether sitting was continuous or interrupted.",
+        "c": "Check which response addresses the situation described. Total sedentary minutes do not tell you whether sitting was continuous or interrupted."
+      }
+    },
+    {
+      "id": "spx100-w06-practice-006",
+      "version": 1,
+      "course": "SPX100",
+      "week": 6,
+      "topic": "Energy expenditure",
+      "learningOutcome": "Apply energy expenditure to the course content.",
+      "stem": "What usually happens to the movement-related energy cost when a light walking task is replaced by sitting?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It always stays the same because the task duration is unchanged"
+        },
+        {
+          "id": "b",
+          "text": "It doubles because sitting is a more stationary posture"
+        },
+        {
+          "id": "c",
+          "text": "It falls during the period being replaced"
+        },
+        {
+          "id": "d",
+          "text": "It can be inferred only from maximal lifting strength"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Light walking generally costs more energy than seated activity for the same period.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 6 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That conclusion is too broad for the evidence given. Light walking generally costs more energy than seated activity for the same period.",
+        "b": "Check which response addresses the situation described. Light walking generally costs more energy than seated activity for the same period.",
+        "d": "That would leave part of the question unanswered. Light walking generally costs more energy than seated activity for the same period."
+      }
+    },
+    {
+      "id": "spx100-w06-practice-007",
+      "version": 1,
+      "course": "SPX100",
+      "week": 6,
+      "topic": "Inflammatory mechanisms",
+      "learningOutcome": "Apply inflammatory mechanisms to the course content.",
+      "stem": "What are myokines in the teaching model?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A measurement of hip circumference"
+        },
+        {
+          "id": "b",
+          "text": "Signalling molecules released by skeletal muscle, including during contraction"
+        },
+        {
+          "id": "c",
+          "text": "A posture threshold for sedentary time"
+        },
+        {
+          "id": "d",
+          "text": "A category of seated exercise machines"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Muscle can participate in signalling across tissues. Myokines are part of the proposed pathway.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 6 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Muscle can participate in signalling across tissues. Myokines are part of the proposed pathway.",
+        "c": "Check which response addresses the situation described. Muscle can participate in signalling across tissues. Myokines are part of the proposed pathway.",
+        "d": "Check which response addresses the situation described. Muscle can participate in signalling across tissues. Myokines are part of the proposed pathway."
+      }
+    },
+    {
+      "id": "spx100-w06-practice-008",
+      "version": 1,
+      "course": "SPX100",
+      "week": 6,
+      "topic": "Visceral adiposity",
+      "learningOutcome": "Apply visceral adiposity to the course content.",
+      "stem": "Which description concerns visceral adiposity?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fat tissue accumulated around internal organs"
+        },
+        {
+          "id": "b",
+          "text": "A loss of time in standing posture"
+        },
+        {
+          "id": "c",
+          "text": "The ability to contract skeletal muscle"
+        },
+        {
+          "id": "d",
+          "text": "The perceived effort of a light walk"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Visceral adiposity describes location of tissue, and cannot be determined from a step count alone.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 6 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "Check which response addresses the situation described. Visceral adiposity describes location of tissue, and cannot be determined from a step count alone.",
+        "c": "Check which response addresses the situation described. Visceral adiposity describes location of tissue, and cannot be determined from a step count alone.",
+        "d": "Check which response addresses the situation described. Visceral adiposity describes location of tissue, and cannot be determined from a step count alone."
+      }
+    },
+    {
+      "id": "spx100-w06-practice-009",
+      "version": 1,
+      "course": "SPX100",
+      "week": 6,
+      "topic": "Metabolic response",
+      "learningOutcome": "Apply metabolic response to the course content.",
+      "stem": "Why study the timing of sitting interruptions around a meal?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Muscle activity may influence how the body handles glucose after eating"
+        },
+        {
+          "id": "b",
+          "text": "A meal changes the threshold for defining wrist-band colour"
+        },
+        {
+          "id": "c",
+          "text": "One sitting break proves long-term disease prevention"
+        },
+        {
+          "id": "d",
+          "text": "A break provides a direct diagnostic test for insulin resistance"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Teaching examples consider acute metabolic responses as a separate question from long-term disease outcomes.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 6 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "Check which response addresses the situation described. Teaching examples consider acute metabolic responses as a separate question from long-term disease outcomes.",
+        "c": "That conclusion is too broad for the evidence given. Teaching examples consider acute metabolic responses as a separate question from long-term disease outcomes.",
+        "d": "The information in the case supports a limited decision. Teaching examples consider acute metabolic responses as a separate question from long-term disease outcomes."
+      }
+    },
+    {
+      "id": "spx100-w06-practice-010",
+      "version": 1,
+      "course": "SPX100",
+      "week": 6,
+      "topic": "Vascular response",
+      "learningOutcome": "Apply vascular response to the course content.",
+      "stem": "What mechanism makes lower-limb movement breaks physiologically plausible during desk work?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Leg movement always eliminates every vascular risk"
+        },
+        {
+          "id": "b",
+          "text": "Sitting is harmful solely because of reduced caloric intake"
+        },
+        {
+          "id": "c",
+          "text": "Only the brain responds to movement during sitting breaks"
+        },
+        {
+          "id": "d",
+          "text": "Muscle contractions can help maintain local circulation"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Movement can modify local demand and circulation. This does not make it a guarantee for any individual.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 6 learning materials",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That conclusion is too broad for the evidence given. Movement can modify local demand and circulation. This does not make it a guarantee for any individual.",
+        "b": "That would leave part of the question unanswered. Movement can modify local demand and circulation. This does not make it a guarantee for any individual.",
+        "c": "That would leave part of the question unanswered. Movement can modify local demand and circulation. This does not make it a guarantee for any individual."
+      }
+    },
+    {
+      "id": "spx100-w06-practice-011",
+      "version": 1,
+      "course": "SPX100",
+      "week": 6,
+      "topic": "Interpretation",
+      "learningOutcome": "Apply interpretation to the course content.",
+      "stem": "A laboratory study finds a change in blood glucose after replacing a seated period with short walks. What narrower conclusion is justified?",
+      "options": [
+        {
+          "id": "a",
+          "text": "All long-term disease risk was removed for every participant"
+        },
+        {
+          "id": "b",
+          "text": "Walking speed caused every health outcome after the study"
+        },
+        {
+          "id": "c",
+          "text": "The measured short-term response changed under the studied conditions"
+        },
+        {
+          "id": "d",
+          "text": "Participants no longer need to consider other behaviour"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Acute outcomes can support plausible mechanisms. Long-term outcomes require evidence over relevant time periods.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 6 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That conclusion is too broad for the evidence given. Acute outcomes can support plausible mechanisms. Long-term outcomes require evidence over relevant time periods.",
+        "b": "That conclusion is too broad for the evidence given. Acute outcomes can support plausible mechanisms. Long-term outcomes require evidence over relevant time periods.",
+        "d": "Check which response addresses the situation described. Acute outcomes can support plausible mechanisms. Long-term outcomes require evidence over relevant time periods."
+      }
+    },
+    {
+      "id": "spx100-w06-practice-012",
+      "version": 1,
+      "course": "SPX100",
+      "week": 6,
+      "topic": "Environment",
+      "learningOutcome": "Apply environment to the course content.",
+      "stem": "A call centre requires employees to stay seated in one spot for extended calls. Which intervention operates on the work system?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Give a speech about willpower with no change to job demands"
+        },
+        {
+          "id": "b",
+          "text": "Introduce feasible schedules that permit movement breaks"
+        },
+        {
+          "id": "c",
+          "text": "Replace every worker's personal phone with the same model"
+        },
+        {
+          "id": "d",
+          "text": "Collect BMI data without changing any sitting requirement"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "The setting determines opportunities. Work rules can make movement or posture change possible.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 6 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. The setting determines opportunities. Work rules can make movement or posture change possible.",
+        "c": "That conclusion is too broad for the evidence given. The setting determines opportunities. Work rules can make movement or posture change possible.",
+        "d": "Check which response addresses the situation described. The setting determines opportunities. Work rules can make movement or posture change possible."
+      }
+    },
+    {
+      "id": "spx100-w06-practice-013",
+      "version": 1,
+      "course": "SPX100",
+      "week": 6,
+      "topic": "Workstation planning",
+      "learningOutcome": "Apply workstation planning to the course content.",
+      "stem": "Someone wants to alternate sitting and standing at work. Why might small walking breaks still be useful?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Standing still guarantees the same activity dose as brisk walking"
+        },
+        {
+          "id": "b",
+          "text": "Standing changes posture, while light movement adds repeated muscle contractions"
+        },
+        {
+          "id": "c",
+          "text": "Standing makes any assessment of sitting unnecessary"
+        },
+        {
+          "id": "d",
+          "text": "Walking breaks can only occur during competitive exercise"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Posture change and intermittent activity are related options with distinct physiological demands.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 6 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Posture change and intermittent activity are related options with distinct physiological demands.",
+        "c": "Check which response addresses the situation described. Posture change and intermittent activity are related options with distinct physiological demands.",
+        "d": "That would leave part of the question unanswered. Posture change and intermittent activity are related options with distinct physiological demands."
+      }
+    },
+    {
+      "id": "spx100-w06-practice-014",
+      "version": 1,
+      "course": "SPX100",
+      "week": 6,
+      "topic": "Whole-day intervention",
+      "learningOutcome": "Apply whole-day intervention to the course content.",
+      "stem": "Which plan reflects a whole-day approach to physical activity and sitting?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Build feasible movement breaks, transport options and chosen exercise into the person's routine"
+        },
+        {
+          "id": "b",
+          "text": "Only count the highest-intensity minute of the week"
+        },
+        {
+          "id": "c",
+          "text": "Replace sleep with exercise to get more waking minutes"
+        },
+        {
+          "id": "d",
+          "text": "Use a single fitness test as proof of all-day movement"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "The whole-day design considers multiple behaviours and settings, not just one organised session.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 6 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "That would leave part of the question unanswered. The whole-day design considers multiple behaviours and settings, not just one organised session.",
+        "c": "Check which response addresses the situation described. The whole-day design considers multiple behaviours and settings, not just one organised session.",
+        "d": "Check which response addresses the situation described. The whole-day design considers multiple behaviours and settings, not just one organised session."
+      }
+    },
+    {
+      "id": "spx100-w06-practice-015",
+      "version": 1,
+      "course": "SPX100",
+      "week": 6,
+      "topic": "Choice of outcome",
+      "learningOutcome": "Apply choice of outcome to the course content.",
+      "stem": "A programme aims to interrupt sitting, even if total gym visits stay similar. Which outcome should be measured?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Only the type of shoes worn to the gym"
+        },
+        {
+          "id": "b",
+          "text": "Resting heart rate used as the sole indicator of posture"
+        },
+        {
+          "id": "c",
+          "text": "Whether participants can name a guideline"
+        },
+        {
+          "id": "d",
+          "text": "Frequency and duration of prolonged sitting bouts"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "The process target is the pattern of sitting and its interruptions, which requires an aligned measure.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 6 learning materials",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That would leave part of the question unanswered. The process target is the pattern of sitting and its interruptions, which requires an aligned measure.",
+        "b": "Check which response addresses the situation described. The process target is the pattern of sitting and its interruptions, which requires an aligned measure.",
+        "c": "Check which response addresses the situation described. The process target is the pattern of sitting and its interruptions, which requires an aligned measure."
+      }
+    },
+    {
+      "id": "spx100-w06-practice-016",
+      "version": 1,
+      "course": "SPX100",
+      "week": 6,
+      "topic": "Adaptation for access",
+      "learningOutcome": "Apply adaptation for access to the course content.",
+      "stem": "A participant cannot safely stand often. Which intervention principle better respects their context?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Insist on standing at every alarm regardless of ability"
+        },
+        {
+          "id": "b",
+          "text": "Treat any seated movement as useless"
+        },
+        {
+          "id": "c",
+          "text": "Co-design a feasible movement option within individual advice"
+        },
+        {
+          "id": "d",
+          "text": "Apply the same standing prescription used for every worker"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Feasible movement changes should account for capacity and equipment while addressing the underlying aim.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 6 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That conclusion is too broad for the evidence given. Feasible movement changes should account for capacity and equipment while addressing the underlying aim.",
+        "b": "Check which response addresses the situation described. Feasible movement changes should account for capacity and equipment while addressing the underlying aim.",
+        "d": "That conclusion is too broad for the evidence given. Feasible movement changes should account for capacity and equipment while addressing the underlying aim."
+      }
+    },
+    {
+      "id": "spx100-w06-practice-017",
+      "version": 1,
+      "course": "SPX100",
+      "week": 6,
+      "topic": "Clinical translation",
+      "learningOutcome": "Apply clinical translation to the course content.",
+      "stem": "A client jumps from no daytime movement to demanding breaks that disrupt their ability to work. What planning change fits the course?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Increase difficulty until each break becomes maximal"
+        },
+        {
+          "id": "b",
+          "text": "Ignore the problem because the dose sounds impressive"
+        },
+        {
+          "id": "c",
+          "text": "Choose shorter, lighter and more realistic interruptions with the client"
+        },
+        {
+          "id": "d",
+          "text": "Set the same frequency and length for every job"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Small substitutions can accumulate when they fit the day and are tolerable.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 6 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Small substitutions can accumulate when they fit the day and are tolerable.",
+        "b": "That approach loses information needed for the decision. Small substitutions can accumulate when they fit the day and are tolerable.",
+        "d": "That conclusion is too broad for the evidence given. Small substitutions can accumulate when they fit the day and are tolerable."
+      }
+    },
+    {
+      "id": "spx100-w06-practice-018",
+      "version": 1,
+      "course": "SPX100",
+      "week": 6,
+      "topic": "Chronic risk",
+      "learningOutcome": "Apply chronic risk to the course content.",
+      "stem": "What is a defensible message about exercise and prolonged sedentary time?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Training makes all remaining sedentary time irrelevant in every person"
+        },
+        {
+          "id": "b",
+          "text": "Exercise can improve health and sitting patterns may still deserve attention"
+        },
+        {
+          "id": "c",
+          "text": "Only people who never exercise should think about sitting"
+        },
+        {
+          "id": "d",
+          "text": "Sitting alone explains all health differences across groups"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "The exposures are related but distinct. Their combined pattern informs a balanced plan.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 6 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That conclusion is too broad for the evidence given. The exposures are related but distinct. Their combined pattern informs a balanced plan.",
+        "c": "That conclusion is too broad for the evidence given. The exposures are related but distinct. Their combined pattern informs a balanced plan.",
+        "d": "That would leave part of the question unanswered. The exposures are related but distinct. Their combined pattern informs a balanced plan."
+      }
+    },
+    {
+      "id": "spx100-w06-practice-019",
+      "version": 1,
+      "course": "SPX100",
+      "week": 6,
+      "topic": "Physiological markers",
+      "learningOutcome": "Apply physiological markers to the course content.",
+      "stem": "Which example is a surrogate measure in a sitting-interruption study?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Post-meal glucose response measured over one afternoon"
+        },
+        {
+          "id": "b",
+          "text": "Rate of new disease measured for several years"
+        },
+        {
+          "id": "c",
+          "text": "The number of workplaces invited to participate"
+        },
+        {
+          "id": "d",
+          "text": "A checklist of data files collected"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Short-term physiological markers can inform mechanism. They are separate from long-term incidence outcomes.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 6 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "Check which response addresses the situation described. Short-term physiological markers can inform mechanism. They are separate from long-term incidence outcomes.",
+        "c": "Check which response addresses the situation described. Short-term physiological markers can inform mechanism. They are separate from long-term incidence outcomes.",
+        "d": "Check which response addresses the situation described. Short-term physiological markers can inform mechanism. They are separate from long-term incidence outcomes."
+      }
+    },
+    {
+      "id": "spx100-w06-practice-020",
+      "version": 1,
+      "course": "SPX100",
+      "week": 6,
+      "topic": "Behaviour substitution",
+      "learningOutcome": "Apply behaviour substitution to the course content.",
+      "stem": "A person replaces the same seated coffee break with a short easy walk on several days. What is changing directly?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sleep is being replaced with moderate exercise"
+        },
+        {
+          "id": "b",
+          "text": "Weekly exercise is necessarily meeting all targets now"
+        },
+        {
+          "id": "c",
+          "text": "The person is changing sex-specific activity guidelines"
+        },
+        {
+          "id": "d",
+          "text": "Waking sedentary time is being substituted with light physical activity"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "The light bouts change how waking time is allocated, even if the formal exercise schedule stays the same.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 6 learning materials",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. The light bouts change how waking time is allocated, even if the formal exercise schedule stays the same.",
+        "b": "Check which response addresses the situation described. The light bouts change how waking time is allocated, even if the formal exercise schedule stays the same.",
+        "c": "Check which response addresses the situation described. The light bouts change how waking time is allocated, even if the formal exercise schedule stays the same."
+      }
+    }
+  ]
+}

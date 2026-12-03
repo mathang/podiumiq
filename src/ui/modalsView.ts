@@ -245,9 +245,11 @@ export function openWeekPreviewModal(
 }
 
 export function openLearningLogModal(state: PlayerProgressState): void {
-  const code = computeCompletionCode(state);
-  const totalQuestions = state.learningLog.reduce((acc, s) => acc + s.reviews.length, 0);
-  const totalCorrect = state.learningLog.reduce(
+  const course = state.activeCourse;
+  const code = computeCompletionCode(state, course);
+  const log = state.courses[course].learningLog;
+  const totalQuestions = log.reduce((acc, s) => acc + s.reviews.length, 0);
+  const totalCorrect = log.reduce(
     (acc, s) => acc + s.reviews.filter((r) => r.answer.status === 'correct').length,
     0
   );
@@ -255,8 +257,8 @@ export function openLearningLogModal(state: PlayerProgressState): void {
   const panel = showModalHtml(`
     <div class="modal-header">
       <div>
-        <h2 class="modal-title">Learning Report &amp; Export</h2>
-        <p class="modal-sub">Nickname: ${escapeHtml(state.nickname)} · ${totalCorrect}/${totalQuestions} questions answered correctly across ${state.learningLog.length} completed event runs.</p>
+        <h2 class="modal-title">${course} Learning Report &amp; Export</h2>
+        <p class="modal-sub">Nickname: ${escapeHtml(state.nickname)} · ${totalCorrect}/${totalQuestions} questions answered correctly across ${log.length} completed event runs.</p>
       </div>
       <button type="button" class="btn-secondary small" id="log-close">Close</button>
     </div>
@@ -268,11 +270,11 @@ export function openLearningLogModal(state: PlayerProgressState): void {
 
     <div class="review-list">
       ${
-        state.learningLog.length === 0
-          ? '<p style="color:var(--muted);font-size:13px;">Complete an event run (110m Hurdles or 10m Air Rifle) to populate your detailed misconception log.</p>'
-          : [...state.learningLog]
+        log.length === 0
+          ? '<p style="color:var(--muted);font-size:13px;">Complete any of the 12 events to populate your detailed misconception log.</p>'
+          : [...log]
               .reverse()
-              .slice(0, 6)
+              .slice(0, 8)
               .map(
                 (entry) => `
           <div class="review-item">
@@ -304,10 +306,10 @@ export function openLearningLogModal(state: PlayerProgressState): void {
     }
   };
   panel.querySelector<HTMLButtonElement>('#btn-export-csv')!.onclick = () => {
-    triggerFileDownload(`podiumiq-${state.nickname.toLowerCase()}-learning-report.csv`, buildLearningReportCsv(state), 'text/csv;charset=utf-8');
+    triggerFileDownload(`podiumiq-${course.toLowerCase()}-${state.nickname.toLowerCase()}-report.csv`, buildLearningReportCsv(state, course), 'text/csv;charset=utf-8');
   };
   panel.querySelector<HTMLButtonElement>('#btn-export-json')!.onclick = () => {
-    triggerFileDownload(`podiumiq-${state.nickname.toLowerCase()}-learning-report.json`, buildLearningReportJson(state), 'application/json');
+    triggerFileDownload(`podiumiq-${course.toLowerCase()}-${state.nickname.toLowerCase()}-report.json`, buildLearningReportJson(state, course), 'application/json');
   };
 }
 

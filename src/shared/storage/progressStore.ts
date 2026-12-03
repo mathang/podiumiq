@@ -1,3 +1,4 @@
+import type { CourseCode } from '../content/packRegistry';
 import { DODECATHLON_EVENTS, type EventId } from '../rules/dodecathlonEvents';
 import type { QuestionAnswerReview } from '../rules/learningFeedback';
 import type { MedalTier } from '../rules/scoring';
@@ -35,6 +36,7 @@ export interface EventBestRecord {
 
 export interface LearningSessionEntry {
   readonly timestampIso: string;
+  readonly course?: CourseCode;
   readonly eventId: EventId;
   readonly eventName: string;
   readonly week: number;
@@ -42,6 +44,12 @@ export interface LearningSessionEntry {
   readonly medal: MedalTier;
   readonly markLabel: string;
   readonly reviews: readonly QuestionAnswerReview[];
+}
+
+export interface CourseCampaignState {
+  eventBests: Partial<Record<EventId, EventBestRecord>>;
+  learningLog: LearningSessionEntry[];
+  rossDefeated: boolean;
 }
 
 export interface PlayerSettings {
@@ -55,13 +63,16 @@ export interface PlayerSettings {
 }
 
 export interface PlayerProgressState {
-  version: 1;
+  version: 2;
+  activeCourse: CourseCode;
   nickname: string;
   athleteModel: AthleteModelId;
   kitPaletteId: string;
   hairPaletteId: string;
   bibNumber: number;
   settings: PlayerSettings;
+  courses: Record<CourseCode, CourseCampaignState>;
+  /** Convenience mirrors of activeCourse for legacy callers & exports */
   eventBests: Partial<Record<EventId, EventBestRecord>>;
   learningLog: LearningSessionEntry[];
 }
@@ -75,9 +86,15 @@ const MEDAL_RANK: Record<MedalTier, number> = {
   gold: 3,
 };
 
+function emptyCourseState(): CourseCampaignState {
+  return { eventBests: {}, learningLog: [], rossDefeated: false };
+}
+
 export function createDefaultProgress(): PlayerProgressState {
+  const spx101 = emptyCourseState();
   return {
-    version: 1,
+    version: 2,
+    activeCourse: 'SPX101',
     nickname: 'SunCoast',
     athleteModel: 'river',
     kitPaletteId: 'suncoast-teal',
@@ -92,14 +109,27 @@ export function createDefaultProgress(): PlayerProgressState {
       muted: false,
       cameraIndex: 0,
     },
-    eventBests: {},
-    learningLog: [],
+    courses: {
+      SPX101: spx101,
+      SPX100: emptyCourseState(),
+    },
+    eventBests: spx101.eventBests,
+    learningLog: spx101.learningLog,
   };
 }
 
 export function sanitiseNickname(raw: string): string {
   const cleaned = raw.replace(/[^a-zA-Z0-9 _-]/g, '').trim().slice(0, 14);
   return cleaned || 'SunCoast';
+}
+
+function syncActiveCourseMirrors(state: PlayerProgressState): PlayerProgressState {
+  const active = state.courses[state.activeCourse];
+  return {
+    ...state,
+    eventBests: active.eventBests,
+    learningLog: active.learningLog,
+  };
 }
 
 export function loadProgress(storage?: StorageLike): PlayerProgressState {
@@ -109,18 +139,53 @@ export function loadProgress(storage?: StorageLike): PlayerProgressState {
     if (!store) return fallback;
     const raw = store.getItem(PROGRESS_STORAGE_KEY);
     if (!raw) return fallback;
-    const parsed = JSON.parse(raw) as Partial<PlayerProgressState> | null;
-    if (!parsed || parsed.version !== 1) return fallback;
+    const parsed = JSON.parse(raw) as Record<string, unknown> | null;
+    if (!parsed || (parsed.version !== 1 && parsed.version !== 2)) return fallback;
 
-    return {
-      version: 1,
-      nickname: sanitiseNickname(parsed.nickname ?? fallback.nickname),
+    const activeCourse: CourseCode = parsed.activeCourse === 'SPX100' ? 'SPX100' : 'SPX101';
+
+    let courses: Record<CourseCode, CourseCampaignState>;
+    if (parsed.version === 1) {
+      courses = {
+        SPX101: {
+          eventBests: (parsed.eventBests as CourseCampaignState['eventBests']) ?? {},
+          learningLog: Array.isArray(parsed.learningLog)
+            ? (parsed.learningLog as LearningSessionEntry[]).slice(-60)
+            : [],
+          rossDefeated: false,
+        },
+        SPX100: emptyCourseState(),
+      };
+    } else {
+      const rawCourses = parsed.courses as Partial<Record<CourseCode, Partial<CourseCampaignState>>> | undefined;
+      courses = {
+        SPX101: {
+          eventBests: rawCourses?.SPX101?.eventBests ?? {},
+          learningLog: Array.isArray(rawCourses?.SPX101?.learningLog)
+            ? rawCourses!.SPX101!.learningLog!.slice(-60)
+            : [],
+          rossDefeated: Boolean(rawCourses?.SPX101?.rossDefeated),
+        },
+        SPX100: {
+          eventBests: rawCourses?.SPX100?.eventBests ?? {},
+          learningLog: Array.isArray(rawCourses?.SPX100?.learningLog)
+            ? rawCourses!.SPX100!.learningLog!.slice(-60)
+            : [],
+          rossDefeated: Boolean(rawCourses?.SPX100?.rossDefeated),
+        },
+      };
+    }
+
+    const base: PlayerProgressState = {
+      version: 2,
+      activeCourse,
+      nickname: sanitiseNickname(String(parsed.nickname ?? fallback.nickname)),
       athleteModel: parsed.athleteModel === 'sky' ? 'sky' : 'river',
       kitPaletteId: KIT_PALETTES.some((k) => k.id === parsed.kitPaletteId)
-        ? (parsed.kitPaletteId as string)
+        ? String(parsed.kitPaletteId)
         : fallback.kitPaletteId,
       hairPaletteId: HAIR_PALETTES.some((h) => h.id === parsed.hairPaletteId)
-        ? (parsed.hairPaletteId as string)
+        ? String(parsed.hairPaletteId)
         : fallback.hairPaletteId,
       bibNumber:
         typeof parsed.bibNumber === 'number' && parsed.bibNumber >= 1 && parsed.bibNumber <= 99
@@ -128,11 +193,13 @@ export function loadProgress(storage?: StorageLike): PlayerProgressState {
           : fallback.bibNumber,
       settings: {
         ...fallback.settings,
-        ...(parsed.settings ?? {}),
+        ...((parsed.settings as Partial<PlayerSettings>) ?? {}),
       },
-      eventBests: parsed.eventBests ?? {},
-      learningLog: Array.isArray(parsed.learningLog) ? parsed.learningLog.slice(-40) : [],
+      courses,
+      eventBests: {},
+      learningLog: [],
     };
+    return syncActiveCourseMirrors(base);
   } catch {
     return fallback;
   }
@@ -144,16 +211,26 @@ export function saveProgress(state: PlayerProgressState, storage?: StorageLike):
     if (!store) return;
     store.setItem(PROGRESS_STORAGE_KEY, JSON.stringify(state));
   } catch {
-    // Gracefully continue in-memory if browser storage is blocked.
+    // Gracefully continue in-memory if browser storage is disabled.
   }
+}
+
+export function switchActiveCourse(
+  state: PlayerProgressState,
+  course: CourseCode
+): PlayerProgressState {
+  return syncActiveCourseMirrors({ ...state, activeCourse: course });
 }
 
 export function recordEventSession(
   state: PlayerProgressState,
   entry: LearningSessionEntry,
-  pbHurdlesSplitsSec?: readonly number[]
+  pbHurdlesSplitsSec?: readonly number[],
+  rossDefeatedNow = false
 ): PlayerProgressState {
-  const prev = state.eventBests[entry.eventId];
+  const course = entry.course ?? state.activeCourse;
+  const cState = state.courses[course];
+  const prev = cState.eventBests[entry.eventId];
   const isHigherPoints = !prev || entry.points >= prev.bestPoints;
   const bestMedal =
     prev && MEDAL_RANK[prev.bestMedal] > MEDAL_RANK[entry.medal] ? prev.bestMedal : entry.medal;
@@ -169,48 +246,88 @@ export function recordEventSession(
     updatedAtIso: entry.timestampIso,
   };
 
-  return {
-    ...state,
-    eventBests: {
-      ...state.eventBests,
-      [entry.eventId]: updatedBest,
-    },
-    learningLog: [...state.learningLog.slice(-39), entry],
+  const nextCourse: CourseCampaignState = {
+    eventBests: { ...cState.eventBests, [entry.eventId]: updatedBest },
+    learningLog: [...cState.learningLog.slice(-59), { ...entry, course }],
+    rossDefeated: cState.rossDefeated || rossDefeatedNow,
   };
+
+  return syncActiveCourseMirrors({
+    ...state,
+    courses: { ...state.courses, [course]: nextCourse },
+  });
 }
 
-export function computeMedalTally(state: PlayerProgressState): {
+export function computeMedalTally(
+  state: PlayerProgressState,
+  course: CourseCode = state.activeCourse
+): {
   gold: number;
   silver: number;
   bronze: number;
+  completedEvents: number;
   totalPoints: number;
 } {
   let gold = 0;
   let silver = 0;
   let bronze = 0;
+  let completedEvents = 0;
   let totalPoints = 0;
+  const bests = state.courses[course].eventBests;
 
   for (const ev of DODECATHLON_EVENTS) {
-    const rec = state.eventBests[ev.id];
+    const rec = bests[ev.id];
     if (!rec) continue;
+    completedEvents++;
     totalPoints += rec.bestPoints;
     if (rec.bestMedal === 'gold') gold++;
     else if (rec.bestMedal === 'silver') silver++;
     else if (rec.bestMedal === 'bronze') bronze++;
   }
-  return { gold, silver, bronze, totalPoints };
+  return { gold, silver, bronze, completedEvents, totalPoints };
 }
 
-export function computeCompletionCode(state: PlayerProgressState): string {
-  const tally = computeMedalTally(state);
-  const answered = state.learningLog.reduce((acc, e) => acc + e.reviews.length, 0);
-  const correct = state.learningLog.reduce(
+export interface RadarDatum {
+  readonly week: number;
+  readonly shortName: string;
+  readonly points: number;
+  readonly pct: number;
+  readonly medal: MedalTier;
+}
+
+export function buildDodecathlonRadarData(
+  state: PlayerProgressState,
+  course: CourseCode = state.activeCourse
+): RadarDatum[] {
+  const bests = state.courses[course].eventBests;
+  return DODECATHLON_EVENTS.map((ev) => {
+    const rec = bests[ev.id];
+    const points = rec?.bestPoints ?? 0;
+    return {
+      week: ev.week,
+      shortName: ev.shortName,
+      points,
+      pct: Math.min(1, points / 1000),
+      medal: rec?.bestMedal ?? 'none',
+    };
+  });
+}
+
+export function computeCompletionCode(
+  state: PlayerProgressState,
+  course: CourseCode = state.activeCourse
+): string {
+  const tally = computeMedalTally(state, course);
+  const cState = state.courses[course];
+  const answered = cState.learningLog.reduce((acc, e) => acc + e.reviews.length, 0);
+  const correct = cState.learningLog.reduce(
     (acc, e) => acc + e.reviews.filter((r) => r.answer.status === 'correct').length,
     0
   );
   const cleanNick = state.nickname.toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 4) || 'SUN';
   const checksum = ((tally.totalPoints * 7 + correct * 13 + answered * 3) % 9000 + 1000).toString(10);
-  return `PODIUM-SPX101-${cleanNick}-${tally.totalPoints}-${checksum}`;
+  const courseTag = cState.rossDefeated ? `${course}GOLD` : course;
+  return `PODIUM-${courseTag}-${cleanNick}-${tally.totalPoints}-${checksum}`;
 }
 
 function csvEscape(cell: unknown): string {
@@ -219,9 +336,13 @@ function csvEscape(cell: unknown): string {
   return `"${formulaSafe.replace(/"/g, '""')}"`;
 }
 
-export function buildLearningReportCsv(state: PlayerProgressState): string {
+export function buildLearningReportCsv(
+  state: PlayerProgressState,
+  course: CourseCode = state.activeCourse
+): string {
   const headers = [
     'timestamp_iso',
+    'course',
     'nickname',
     'event_name',
     'week',
@@ -240,11 +361,12 @@ export function buildLearningReportCsv(state: PlayerProgressState): string {
   ];
 
   const rows: string[] = [headers.map(csvEscape).join(',')];
-  for (const session of state.learningLog) {
+  for (const session of state.courses[course].learningLog) {
     for (const r of session.reviews) {
       rows.push(
         [
           session.timestampIso,
+          session.course ?? course,
           state.nickname,
           session.eventName,
           session.week,
@@ -269,17 +391,22 @@ export function buildLearningReportCsv(state: PlayerProgressState): string {
   return rows.join('\n');
 }
 
-export function buildLearningReportJson(state: PlayerProgressState): string {
-  const tally = computeMedalTally(state);
+export function buildLearningReportJson(
+  state: PlayerProgressState,
+  course: CourseCode = state.activeCourse
+): string {
+  const tally = computeMedalTally(state, course);
+  const cState = state.courses[course];
   return JSON.stringify(
     {
       game: 'PodiumIQ: The 12-Event Games',
-      course: 'SPX101',
+      course,
       nickname: state.nickname,
-      completionCode: computeCompletionCode(state),
+      rossDefeated: cState.rossDefeated,
+      completionCode: computeCompletionCode(state, course),
       tally,
-      eventBests: state.eventBests,
-      learningLog: state.learningLog,
+      eventBests: cState.eventBests,
+      learningLog: cState.learningLog,
       exportedAtIso: new Date().toISOString(),
     },
     null,

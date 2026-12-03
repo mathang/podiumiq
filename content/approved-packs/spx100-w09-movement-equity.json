@@ -1,0 +1,791 @@
+{
+  "packId": "spx100-w09-movement-equity",
+  "packVersion": 1,
+  "title": "SPX100 Week 9: Movement equity and systems",
+  "course": "SPX100",
+  "description": "Original formative practice based on the SPX100 canonical chatbot knowledge base. Movement equity and systems.",
+  "approvedBy": "CourtIQ source check (original formative practice)",
+  "approvedAtIso": "2026-12-01T00:00:00.000Z",
+  "questions": [
+    {
+      "id": "spx100-w09-practice-001",
+      "version": 1,
+      "course": "SPX100",
+      "week": 9,
+      "topic": "Movement equity",
+      "learningOutcome": "Apply movement equity to the course content.",
+      "stem": "Two suburbs receive the same exercise brochure. Only one has a safe footpath network. What does this demonstrate?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Identical advice guarantees identical behaviour"
+        },
+        {
+          "id": "b",
+          "text": "Equal information can leave unequal movement opportunities"
+        },
+        {
+          "id": "c",
+          "text": "Footpath access is an individual personality trait"
+        },
+        {
+          "id": "d",
+          "text": "Only high-intensity exercise needs suitable places"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Movement equity concerns the conditions that allow people to act on information.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 9 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That conclusion is too broad for the evidence given. Movement equity concerns the conditions that allow people to act on information.",
+        "c": "Check which response addresses the situation described. Movement equity concerns the conditions that allow people to act on information.",
+        "d": "That would leave part of the question unanswered. Movement equity concerns the conditions that allow people to act on information."
+      }
+    },
+    {
+      "id": "spx100-w09-practice-002",
+      "version": 1,
+      "course": "SPX100",
+      "week": 9,
+      "topic": "Priority populations",
+      "learningOutcome": "Apply priority populations to the course content.",
+      "stem": "Why examine affordability and transport together for a low-income area?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Barriers can compound and affect who can use an otherwise good programme"
+        },
+        {
+          "id": "b",
+          "text": "Income automatically determines health status in every resident"
+        },
+        {
+          "id": "c",
+          "text": "Measuring one barrier makes the others irrelevant"
+        },
+        {
+          "id": "d",
+          "text": "Using a uniform fees policy removes all barriers"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Opportunity often depends on several conditions at once.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 9 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "That conclusion is too broad for the evidence given. Opportunity often depends on several conditions at once.",
+        "c": "Check which response addresses the situation described. Opportunity often depends on several conditions at once.",
+        "d": "Check which response addresses the situation described. Opportunity often depends on several conditions at once."
+      }
+    },
+    {
+      "id": "spx100-w09-practice-003",
+      "version": 1,
+      "course": "SPX100",
+      "week": 9,
+      "topic": "Movement ecosystem",
+      "learningOutcome": "Apply movement ecosystem to the course content.",
+      "stem": "Which partnership fits a physical activity ecosystem approach?",
+      "options": [
+        {
+          "id": "a",
+          "text": "One health clinic asks residents to solve every access barrier individually"
+        },
+        {
+          "id": "b",
+          "text": "A sport body uses only game results to guide community investment"
+        },
+        {
+          "id": "c",
+          "text": "One device supplier defines the programme's health outcomes"
+        },
+        {
+          "id": "d",
+          "text": "Schools, transport planners, sport groups and health services coordinate accessible opportunities"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Action across sectors can change opportunity in many settings.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 9 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That conclusion is too broad for the evidence given. Action across sectors can change opportunity in many settings.",
+        "b": "That would leave part of the question unanswered. Action across sectors can change opportunity in many settings.",
+        "c": "Check which response addresses the situation described. Action across sectors can change opportunity in many settings."
+      }
+    },
+    {
+      "id": "spx100-w09-practice-004",
+      "version": 1,
+      "course": "SPX100",
+      "week": 9,
+      "topic": "Active transport",
+      "learningOutcome": "Apply active transport to the course content.",
+      "stem": "A council wants to encourage active travel to the station. Which outcome aligns with that goal?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Only the number of sports club memberships"
+        },
+        {
+          "id": "b",
+          "text": "Number of exercise posters printed"
+        },
+        {
+          "id": "c",
+          "text": "Change in the proportion of journeys made on foot or by bicycle"
+        },
+        {
+          "id": "d",
+          "text": "Average time spent on social media after work"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Mode share measures the type of trip directly and can show whether transport habits change.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 9 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That would leave part of the question unanswered. Mode share measures the type of trip directly and can show whether transport habits change.",
+        "b": "Check which response addresses the situation described. Mode share measures the type of trip directly and can show whether transport habits change.",
+        "d": "Check which response addresses the situation described. Mode share measures the type of trip directly and can show whether transport habits change."
+      }
+    },
+    {
+      "id": "spx100-w09-practice-005",
+      "version": 1,
+      "course": "SPX100",
+      "week": 9,
+      "topic": "Intervention reach",
+      "learningOutcome": "Apply intervention reach to the course content.",
+      "stem": "A free class attracts mostly people already attending other exercise services. What is a sensible next evaluation question?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Should only active people be included in all future evaluations?"
+        },
+        {
+          "id": "b",
+          "text": "Does high attendance by one group prove equity?"
+        },
+        {
+          "id": "c",
+          "text": "What prevents the intended lower-participation groups from finding or using it?"
+        },
+        {
+          "id": "d",
+          "text": "Can an exercise guide eliminate every structural gap?"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Reach should be examined alongside who benefits and who remains excluded.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 9 learning materials",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That would leave part of the question unanswered. Reach should be examined alongside who benefits and who remains excluded.",
+        "b": "That conclusion is too broad for the evidence given. Reach should be examined alongside who benefits and who remains excluded.",
+        "d": "That conclusion is too broad for the evidence given. Reach should be examined alongside who benefits and who remains excluded."
+      }
+    },
+    {
+      "id": "spx100-w09-practice-006",
+      "version": 1,
+      "course": "SPX100",
+      "week": 9,
+      "topic": "CALD access",
+      "learningOutcome": "Apply cald access to the course content.",
+      "stem": "Which action better supports people who prefer health information in another language?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Use more technical English so the terms are unchanged"
+        },
+        {
+          "id": "b",
+          "text": "Co-design communication and provide language support appropriate to the group"
+        },
+        {
+          "id": "c",
+          "text": "Assume every language group has identical preferences"
+        },
+        {
+          "id": "d",
+          "text": "Ask a child to relay all sensitive information by default"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Understanding and culturally responsive engagement are access conditions.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 9 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Understanding and culturally responsive engagement are access conditions.",
+        "c": "That conclusion is too broad for the evidence given. Understanding and culturally responsive engagement are access conditions.",
+        "d": "Check which response addresses the situation described. Understanding and culturally responsive engagement are access conditions."
+      }
+    },
+    {
+      "id": "spx100-w09-practice-007",
+      "version": 1,
+      "course": "SPX100",
+      "week": 9,
+      "topic": "Inclusive infrastructure",
+      "learningOutcome": "Apply inclusive infrastructure to the course content.",
+      "stem": "A recreation centre offers a ramp but its activities have no adaptable equipment or instruction. What is the remaining issue?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Physical entry alone does not guarantee usable participation"
+        },
+        {
+          "id": "b",
+          "text": "The ramp automatically supplies appropriate coaching"
+        },
+        {
+          "id": "c",
+          "text": "Adapted equipment is relevant only to competitive athletes"
+        },
+        {
+          "id": "d",
+          "text": "Attendance must be high when a building meets one access condition"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Functional inclusion includes the activity, equipment and communication in addition to entering a facility.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 9 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "That conclusion is too broad for the evidence given. Functional inclusion includes the activity, equipment and communication in addition to entering a facility.",
+        "c": "That would leave part of the question unanswered. Functional inclusion includes the activity, equipment and communication in addition to entering a facility.",
+        "d": "Check which response addresses the situation described. Functional inclusion includes the activity, equipment and communication in addition to entering a facility."
+      }
+    },
+    {
+      "id": "spx100-w09-practice-008",
+      "version": 1,
+      "course": "SPX100",
+      "week": 9,
+      "topic": "Built environment",
+      "learningOutcome": "Apply built environment to the course content.",
+      "stem": "Which is a systems-level mechanism for a school to support routine movement?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Give every pupil the same competitive result target"
+        },
+        {
+          "id": "b",
+          "text": "Count only activity performed outside the school context"
+        },
+        {
+          "id": "c",
+          "text": "Make free play depend on private transport to a separate venue"
+        },
+        {
+          "id": "d",
+          "text": "Build safe travel arrangements and opportunities to move during the day"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "The daily routine and physical setting shape opportunity at scale.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 9 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That conclusion is too broad for the evidence given. The daily routine and physical setting shape opportunity at scale.",
+        "b": "That would leave part of the question unanswered. The daily routine and physical setting shape opportunity at scale.",
+        "c": "Check which response addresses the situation described. The daily routine and physical setting shape opportunity at scale."
+      }
+    },
+    {
+      "id": "spx100-w09-practice-009",
+      "version": 1,
+      "course": "SPX100",
+      "week": 9,
+      "topic": "Policy specificity",
+      "learningOutcome": "Apply policy specificity to the course content.",
+      "stem": "Which policy goal is most measurable?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Raise awareness generally and assume behaviour changes"
+        },
+        {
+          "id": "b",
+          "text": "Tell workers to value movement more"
+        },
+        {
+          "id": "c",
+          "text": "Buy posters without tracking who can use a break"
+        },
+        {
+          "id": "d",
+          "text": "Increase the share of participating sites providing a protected movement break by the next review"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "A measurable policy names the setting, timeframe and observable objective.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 9 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That approach loses information needed for the decision. A measurable policy names the setting, timeframe and observable objective.",
+        "b": "Check which response addresses the situation described. A measurable policy names the setting, timeframe and observable objective.",
+        "c": "Check which response addresses the situation described. A measurable policy names the setting, timeframe and observable objective."
+      }
+    },
+    {
+      "id": "spx100-w09-practice-010",
+      "version": 1,
+      "course": "SPX100",
+      "week": 9,
+      "topic": "Micro-breaks",
+      "learningOutcome": "Apply micro-breaks to the course content.",
+      "stem": "A workplace introduces short movement interruptions during long desk shifts. Which primary process does it target?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Diagnosing chronic disease from time at work"
+        },
+        {
+          "id": "b",
+          "text": "Replacing all moderate-to-vigorous activity permanently"
+        },
+        {
+          "id": "c",
+          "text": "Interrupting long sedentary bouts"
+        },
+        {
+          "id": "d",
+          "text": "Proving that every employee increased VO₂max"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "The intervention changes the pattern of sedentary time. Fitness and clinical changes require separate measures.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 9 learning materials",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "The information in the case supports a limited decision. The intervention changes the pattern of sedentary time. Fitness and clinical changes require separate measures.",
+        "b": "Check which response addresses the situation described. The intervention changes the pattern of sedentary time. Fitness and clinical changes require separate measures.",
+        "d": "That conclusion is too broad for the evidence given. The intervention changes the pattern of sedentary time. Fitness and clinical changes require separate measures."
+      }
+    },
+    {
+      "id": "spx100-w09-practice-011",
+      "version": 1,
+      "course": "SPX100",
+      "week": 9,
+      "topic": "Individual versus system",
+      "learningOutcome": "Apply individual versus system to the course content.",
+      "stem": "Two clinics have identical advice but one offers evening, accessible sessions. Which aspect changed?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The physiological definition of exercise"
+        },
+        {
+          "id": "b",
+          "text": "Context and access to the recommendation"
+        },
+        {
+          "id": "c",
+          "text": "The training stage of every participant"
+        },
+        {
+          "id": "d",
+          "text": "The biological mechanism of cardiorespiratory fitness"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Changing how a service is offered can remove opportunity barriers with the same underlying advice.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 9 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Changing how a service is offered can remove opportunity barriers with the same underlying advice.",
+        "c": "That conclusion is too broad for the evidence given. Changing how a service is offered can remove opportunity barriers with the same underlying advice.",
+        "d": "Check which response addresses the situation described. Changing how a service is offered can remove opportunity barriers with the same underlying advice."
+      }
+    },
+    {
+      "id": "spx100-w09-practice-012",
+      "version": 1,
+      "course": "SPX100",
+      "week": 9,
+      "topic": "Evidence interpretation",
+      "learningOutcome": "Apply evidence interpretation to the course content.",
+      "stem": "A report finds participation gaps between neighbourhoods. What can it establish directly?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The groups differ in the measured activity outcome"
+        },
+        {
+          "id": "b",
+          "text": "Every resident in the lower-activity area has low motivation"
+        },
+        {
+          "id": "c",
+          "text": "One specific policy caused all observed differences"
+        },
+        {
+          "id": "d",
+          "text": "Moving any one person will produce an exact effect"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "A group comparison can identify a gap. Explaining it requires additional evidence about causes and context.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 9 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "That conclusion is too broad for the evidence given. A group comparison can identify a gap. Explaining it requires additional evidence about causes and context.",
+        "c": "Check which response addresses the situation described. A group comparison can identify a gap. Explaining it requires additional evidence about causes and context.",
+        "d": "Check which response addresses the situation described. A group comparison can identify a gap. Explaining it requires additional evidence about causes and context."
+      }
+    },
+    {
+      "id": "spx100-w09-practice-013",
+      "version": 1,
+      "course": "SPX100",
+      "week": 9,
+      "topic": "Design for inclusion",
+      "learningOutcome": "Apply design for inclusion to the course content.",
+      "stem": "Why invite people from the intended community before selecting a class format?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They can identify barriers and useful options planners may miss"
+        },
+        {
+          "id": "b",
+          "text": "Their involvement guarantees identical preferences"
+        },
+        {
+          "id": "c",
+          "text": "They should only confirm a format already chosen"
+        },
+        {
+          "id": "d",
+          "text": "It means implementation and evaluation are no longer needed"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Engagement helps planners understand local needs and improves practical fit.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 9 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "That conclusion is too broad for the evidence given. Engagement helps planners understand local needs and improves practical fit.",
+        "c": "That would leave part of the question unanswered. Engagement helps planners understand local needs and improves practical fit.",
+        "d": "Check which response addresses the situation described. Engagement helps planners understand local needs and improves practical fit."
+      }
+    },
+    {
+      "id": "spx100-w09-practice-014",
+      "version": 1,
+      "course": "SPX100",
+      "week": 9,
+      "topic": "Population thinking",
+      "learningOutcome": "Apply population thinking to the course content.",
+      "stem": "A local walking programme is popular but a rural route is inaccessible to many households. Which next step fits priority planning?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Copy the urban route design exactly"
+        },
+        {
+          "id": "b",
+          "text": "Drop evaluation because the existing users are satisfied"
+        },
+        {
+          "id": "c",
+          "text": "Judge the rural population from the urban attendance data"
+        },
+        {
+          "id": "d",
+          "text": "Investigate rural transport and seek feasible local alternatives"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "A population approach considers who has meaningful opportunities across settings.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 9 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. A population approach considers who has meaningful opportunities across settings.",
+        "b": "Check which response addresses the situation described. A population approach considers who has meaningful opportunities across settings.",
+        "c": "Check which response addresses the situation described. A population approach considers who has meaningful opportunities across settings."
+      }
+    },
+    {
+      "id": "spx100-w09-practice-015",
+      "version": 1,
+      "course": "SPX100",
+      "week": 9,
+      "topic": "Activation",
+      "learningOutcome": "Apply activation to the course content.",
+      "stem": "Why can moving someone from almost no activity to a small feasible amount matter?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Only levels above an elite benchmark can be worthwhile"
+        },
+        {
+          "id": "b",
+          "text": "A small amount removes all future barriers by itself"
+        },
+        {
+          "id": "c",
+          "text": "Early changes can provide benefit and establish a practical routine"
+        },
+        {
+          "id": "d",
+          "text": "A new routine automatically replaces every sedentary minute"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "A starting point can contribute health benefit and make later participation more feasible.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 9 learning materials",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That would leave part of the question unanswered. A starting point can contribute health benefit and make later participation more feasible.",
+        "b": "Check which response addresses the situation described. A starting point can contribute health benefit and make later participation more feasible.",
+        "d": "That conclusion is too broad for the evidence given. A starting point can contribute health benefit and make later participation more feasible."
+      }
+    },
+    {
+      "id": "spx100-w09-practice-016",
+      "version": 1,
+      "course": "SPX100",
+      "week": 9,
+      "topic": "Economic barriers",
+      "learningOutcome": "Apply economic barriers to the course content.",
+      "stem": "A service wants more equitable access for participants who cannot purchase equipment. Which change targets the barrier?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Publish a more expensive kit list"
+        },
+        {
+          "id": "b",
+          "text": "Offer suitably maintained loan equipment or a no-equipment option"
+        },
+        {
+          "id": "c",
+          "text": "Recruit only people who already own equipment"
+        },
+        {
+          "id": "d",
+          "text": "Treat purchase as a measure of health literacy"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Material costs can prevent entry even when participants want to take part.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 9 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Material costs can prevent entry even when participants want to take part.",
+        "c": "That would leave part of the question unanswered. Material costs can prevent entry even when participants want to take part.",
+        "d": "Check which response addresses the situation described. Material costs can prevent entry even when participants want to take part."
+      }
+    },
+    {
+      "id": "spx100-w09-practice-017",
+      "version": 1,
+      "course": "SPX100",
+      "week": 9,
+      "topic": "Distribution of outcomes",
+      "learningOutcome": "Apply distribution of outcomes to the course content.",
+      "stem": "The total number of sessions rises after a policy change but the participation gap widens. What should the evaluation report?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Only the overall change because an average captures equity"
+        },
+        {
+          "id": "b",
+          "text": "Both the overall change and how it was distributed"
+        },
+        {
+          "id": "c",
+          "text": "The gap proves the session count was wrong"
+        },
+        {
+          "id": "d",
+          "text": "Only people with the highest attendance can have access barriers"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Population improvement and equitable distribution are separate evaluation questions.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 9 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That would leave part of the question unanswered. Population improvement and equitable distribution are separate evaluation questions.",
+        "c": "That conclusion is too broad for the evidence given. Population improvement and equitable distribution are separate evaluation questions.",
+        "d": "That would leave part of the question unanswered. Population improvement and equitable distribution are separate evaluation questions."
+      }
+    },
+    {
+      "id": "spx100-w09-practice-018",
+      "version": 1,
+      "course": "SPX100",
+      "week": 9,
+      "topic": "Movement design",
+      "learningOutcome": "Apply movement design to the course content.",
+      "stem": "Which is an example of social and built opportunity working together?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A safe path connects residents to a regular walking group"
+        },
+        {
+          "id": "b",
+          "text": "An inaccessible path has a poster recommending group exercise"
+        },
+        {
+          "id": "c",
+          "text": "A fitness centre offers a test without a route to attend it"
+        },
+        {
+          "id": "d",
+          "text": "A study collects only physiologic measures after equipment purchase"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Opportunity is stronger when physical access and socially supported participation align.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 9 learning materials",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "Check which response addresses the situation described. Opportunity is stronger when physical access and socially supported participation align.",
+        "c": "Check which response addresses the situation described. Opportunity is stronger when physical access and socially supported participation align.",
+        "d": "That would leave part of the question unanswered. Opportunity is stronger when physical access and socially supported participation align."
+      }
+    },
+    {
+      "id": "spx100-w09-practice-019",
+      "version": 1,
+      "course": "SPX100",
+      "week": 9,
+      "topic": "System effects",
+      "learningOutcome": "Apply system effects to the course content.",
+      "stem": "Why might education alone fall short in a community with limited places to be active?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Knowledge never affects any behaviour"
+        },
+        {
+          "id": "b",
+          "text": "Limited places automatically improve session intensity"
+        },
+        {
+          "id": "c",
+          "text": "Environment determines participation identically in every person"
+        },
+        {
+          "id": "d",
+          "text": "Knowledge can improve without removing environmental constraints"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Information is one component. Supportive places, schedules and services can make it actionable.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 9 learning materials",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That conclusion is too broad for the evidence given. Information is one component. Supportive places, schedules and services can make it actionable.",
+        "b": "That conclusion is too broad for the evidence given. Information is one component. Supportive places, schedules and services can make it actionable.",
+        "c": "That conclusion is too broad for the evidence given. Information is one component. Supportive places, schedules and services can make it actionable."
+      }
+    },
+    {
+      "id": "spx100-w09-practice-020",
+      "version": 1,
+      "course": "SPX100",
+      "week": 9,
+      "topic": "Policy evaluation",
+      "learningOutcome": "Apply policy evaluation to the course content.",
+      "stem": "What should be paired with a baseline measure when assessing a community movement strategy?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A different construct at follow-up with no explanation"
+        },
+        {
+          "id": "b",
+          "text": "Only a comment about the programme's popularity"
+        },
+        {
+          "id": "c",
+          "text": "The same relevant indicator at follow-up and information on implementation"
+        },
+        {
+          "id": "d",
+          "text": "A promise that health outcomes will improve irrespective of use"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Comparable measures and implementation evidence help interpret observed changes.",
+      "sourceRef": "SPX100 canonical chatbot knowledge base, 21 October 2026. Week 9 learning materials",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Comparable measures and implementation evidence help interpret observed changes.",
+        "b": "That would leave part of the question unanswered. Comparable measures and implementation evidence help interpret observed changes.",
+        "d": "Check which response addresses the situation described. Comparable measures and implementation evidence help interpret observed changes."
+      }
+    }
+  ]
+}
