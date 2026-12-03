@@ -773,7 +773,7 @@ button:focus-visible, input:focus-visible, select:focus-visible {
 /* Tactile Control Bars */
 .touch-bar {
   position: absolute;
-  bottom: max(16px, env(safe-area-inset-bottom));
+  bottom: max(70px, calc(58px + env(safe-area-inset-bottom)));
   left: 16px;
   right: 16px;
   z-index: 8;
@@ -854,7 +854,7 @@ button:focus-visible, input:focus-visible, select:focus-visible {
 
 .shooting-touch-bar {
   position: absolute;
-  bottom: max(28px, env(safe-area-inset-bottom));
+  bottom: max(70px, calc(58px + env(safe-area-inset-bottom)));
   left: 16px;
   right: 16px;
   z-index: 8;
@@ -1354,8 +1354,8 @@ button:focus-visible, input:focus-visible, select:focus-visible {
   .shot-totals-row strong {
     font-size: 20px;
   }
-  .shooting-touch-bar {
-    bottom: 22px;
+  .touch-bar, .shooting-touch-bar {
+    bottom: 62px;
   }
   .aim-pad {
     width: 92px;

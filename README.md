@@ -1,5 +1,8 @@
 # PodiumIQ: The 12-Event Games
 
+- **Live Game (Netlify):** https://podiumiq-games.netlify.app
+- **GitHub Repository:** https://github.com/mathang/podiumiq
+
 **PodiumIQ** is an interactive 3D browser-based multi-sport championship learning game for **SPX101 (Introduction to Sport and Exercise Science)** and **SPX100 (Physical Activity and Health)**, designed as a sibling companion to [CourtIQ](https://github.com/mathang/courtiq).
 
 Every week of course content unlocks an original 3D sporting venue set around the Sunshine Coast Sporting Precinct. Before high-leverage moments—clearing hurdles, sighting an air rifle, reading a kayak slalom gate, timing a velodrome slingshot, decoding a fencing lunge, or balancing an overhead jerk—time enters **Protected Reading Focus**, freezing answer choices briefly so students can read the stem without rushing before answering to gain an athletic advantage.
