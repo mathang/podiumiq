@@ -1,0 +1,791 @@
+{
+  "packId": "spx101-w07-physiology-2",
+  "course": "SPX101",
+  "packVersion": 2,
+  "title": "SPX101 Week 7: Physiology Part 2",
+  "description": "20 original formative practice questions based on the published SPX101 teaching material.",
+  "approvedBy": "CourtIQ source check (AI-authored practice)",
+  "approvedAtIso": "2026-12-01T00:00:00.000Z",
+  "questions": [
+    {
+      "id": "spx101-w07-integration-case",
+      "version": 1,
+      "course": "SPX101",
+      "week": 7,
+      "topic": "Energy systems",
+      "learningOutcome": "Compare contributions to ATP supply",
+      "stem": "A cyclist starts a six-second sprint. Which account best explains the rapid rise in power?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Phosphagen supply rises rapidly while other pathways also contribute"
+        },
+        {
+          "id": "b",
+          "text": "Only the phosphagen pathway is active"
+        },
+        {
+          "id": "c",
+          "text": "Oxygen use stops during the sprint"
+        },
+        {
+          "id": "d",
+          "text": "The aerobic system supplies ATP only during recovery"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "ATP pathways overlap throughout exercise, but their relative rates and capacities differ.",
+      "optionFeedback": {
+        "b": "Even a very short bout uses several pathways.",
+        "c": "Muscle oxygen use continues during a sprint.",
+        "d": "Aerobic metabolism contributes during activity as well as recovery."
+      },
+      "sourceRef": "[CANVAS-W07-P462] Physiology Part 2",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w07-applied-01",
+      "version": 1,
+      "course": "SPX101",
+      "week": 7,
+      "topic": "ATP supply",
+      "learningOutcome": "Apply atp supply to a practical scenario.",
+      "stem": "Which fuel system can replace ATP fastest during the opening strides of a maximal acceleration?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fat oxidation"
+        },
+        {
+          "id": "b",
+          "text": "New glycogen synthesis"
+        },
+        {
+          "id": "c",
+          "text": "Protein synthesis"
+        },
+        {
+          "id": "d",
+          "text": "Phosphocreatine breakdown"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Phosphocreatine transfers phosphate rapidly to ADP. Its limited supply makes this especially important at the onset of intense work.",
+      "optionFeedback": {
+        "a": "Fat is an important aerobic fuel, but its rate of ATP supply is lower.",
+        "b": "Synthesis stores carbohydrate rather than rapidly releasing energy for contraction.",
+        "c": "Building proteins is not the immediate means of restoring ATP during a sprint."
+      },
+      "sourceRef": "[CANVAS-W07-P462] Physiology Part 2",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w07-applied-02",
+      "version": 1,
+      "course": "SPX101",
+      "week": 7,
+      "topic": "Changing energy demand",
+      "learningOutcome": "Apply changing energy demand to a practical scenario.",
+      "stem": "A learner says aerobic metabolism switches on only after the first two minutes of a run. Which observation best revises that claim?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Oxygen use rises from the start while faster pathways cover part of the initial demand"
+        },
+        {
+          "id": "b",
+          "text": "Breathing increases only when glycogen is gone"
+        },
+        {
+          "id": "c",
+          "text": "All three pathways produce ATP at identical rates"
+        },
+        {
+          "id": "d",
+          "text": "Phosphocreatine is unnecessary in any event lasting over two minutes"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "The pathways operate together. The rate of aerobic ATP production increases as oxygen uptake responds to the new workload.",
+      "optionFeedback": {
+        "b": "Ventilation can rise well before glycogen is depleted.",
+        "c": "The relative rates change with exercise intensity and duration.",
+        "d": "The early changes in demand still recruit rapid pathways."
+      },
+      "sourceRef": "[CANVAS-W07-P463] Physiology Part 2",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w07-applied-03",
+      "version": 1,
+      "course": "SPX101",
+      "week": 7,
+      "topic": "Lactate turnover",
+      "learningOutcome": "Apply lactate turnover to a practical scenario.",
+      "stem": "Two runners have the same blood lactate concentration at one point during a run. What can be inferred from that single reading?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They must have identical endurance capacity"
+        },
+        {
+          "id": "b",
+          "text": "Their measured concentrations match, while individual rates of production and removal may differ"
+        },
+        {
+          "id": "c",
+          "text": "Both are producing lactate at the same rate"
+        },
+        {
+          "id": "d",
+          "text": "Neither is removing lactate"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "A blood value reflects the balance between lactate entering and leaving the measured compartment.",
+      "optionFeedback": {
+        "a": "One concentration does not establish a performance capacity.",
+        "c": "Production cannot be inferred separately from removal using one concentration.",
+        "d": "Removal can occur while blood concentration is stable or rising."
+      },
+      "sourceRef": "[CANVAS-W07-P462] Physiology Part 2",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w07-applied-04",
+      "version": 1,
+      "course": "SPX101",
+      "week": 7,
+      "topic": "Lactate as fuel",
+      "learningOutcome": "Apply lactate as fuel to a practical scenario.",
+      "stem": "During an easier interval after a hard effort, what can happen to lactate released from working muscle?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It must all be excreted before exercise resumes"
+        },
+        {
+          "id": "b",
+          "text": "It becomes a permanent waste product at any intensity"
+        },
+        {
+          "id": "c",
+          "text": "It can be transported and oxidised as a fuel"
+        },
+        {
+          "id": "d",
+          "text": "It remains trapped in the original muscle for days"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Lactate is an energy substrate that other muscle fibres and tissues can use.",
+      "optionFeedback": {
+        "a": "The body can reuse lactate without first excreting it.",
+        "b": "Its carbon can contribute to ongoing metabolism.",
+        "d": "Lactate can move between tissues during exercise and recovery."
+      },
+      "sourceRef": "[CANVAS-W07-P462] Physiology Part 2",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w07-applied-05",
+      "version": 1,
+      "course": "SPX101",
+      "week": 7,
+      "topic": "Fatigue",
+      "learningOutcome": "Apply fatigue to a practical scenario.",
+      "stem": "Late in a task, a muscle produces less force even when its motor nerve receives the same external stimulation. Which interpretation best fits?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Motivation alone explains the decline"
+        },
+        {
+          "id": "b",
+          "text": "Central drive has necessarily increased"
+        },
+        {
+          "id": "c",
+          "text": "It proves lactate caused the entire decline"
+        },
+        {
+          "id": "d",
+          "text": "There is evidence of a peripheral contribution to fatigue"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "A decline in the stimulated response is consistent with changes at or beyond the site of stimulation.",
+      "optionFeedback": {
+        "a": "Stimulation tests force production without requiring the same voluntary effort.",
+        "b": "This comparison does not measure the person's voluntary neural drive.",
+        "c": "A reduction in force does not isolate one metabolite as the cause."
+      },
+      "sourceRef": "[CANVAS-W07-P465] Physiology Part 2",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w07-applied-06",
+      "version": 1,
+      "course": "SPX101",
+      "week": 7,
+      "topic": "Fatigue",
+      "learningOutcome": "Apply fatigue to a practical scenario.",
+      "stem": "Which observation would most directly suggest reduced voluntary activation during a sustained effort?",
+      "options": [
+        {
+          "id": "a",
+          "text": "An external stimulus produces extra force during the attempted maximal contraction"
+        },
+        {
+          "id": "b",
+          "text": "An athlete reports heavy legs the following morning"
+        },
+        {
+          "id": "c",
+          "text": "The athlete's heart rate rises"
+        },
+        {
+          "id": "d",
+          "text": "The athlete has eaten a high-carbohydrate meal"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Extra evoked force indicates that voluntary drive did not activate all available force-producing capacity at that moment.",
+      "optionFeedback": {
+        "b": "Perceived heaviness alone does not localise fatigue.",
+        "c": "Heart rate is a cardiovascular response and does not isolate voluntary activation.",
+        "d": "Meal composition does not directly measure force recruitment."
+      },
+      "sourceRef": "[CANVAS-W07-P465] Physiology Part 2",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w07-applied-07",
+      "version": 1,
+      "course": "SPX101",
+      "week": 7,
+      "topic": "Monitoring intensity",
+      "learningOutcome": "Apply monitoring intensity to a practical scenario.",
+      "stem": "A coach wants to compare how hard a lifter found sets of five. Which record most directly captures the lifter’s perceived effort?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The duration of the trip to the gym"
+        },
+        {
+          "id": "b",
+          "text": "A rating of perceived exertion obtained consistently after each set"
+        },
+        {
+          "id": "c",
+          "text": "The average heart rate over the entire afternoon"
+        },
+        {
+          "id": "d",
+          "text": "The colour of the resistance plates"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Effort ratings reflect the participant's response. Consistent instructions and timing make comparisons more interpretable.",
+      "optionFeedback": {
+        "a": "Travel time does not measure the set's perceived effort.",
+        "c": "A long average mixes work, rest and unrelated activities.",
+        "d": "Plate colour does not indicate the effort experienced by a particular lifter."
+      },
+      "sourceRef": "[CANVAS-W07-P464] Physiology Part 2",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w07-applied-08",
+      "version": 1,
+      "course": "SPX101",
+      "week": 7,
+      "topic": "Substrate availability",
+      "learningOutcome": "Apply substrate availability to a practical scenario.",
+      "stem": "A rider opens a long event far faster than planned, then struggles to maintain the target pace. Which response best uses course physiology?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Assume the ATP systems worked one at a time"
+        },
+        {
+          "id": "b",
+          "text": "Exclude pacing because the event is predominantly aerobic"
+        },
+        {
+          "id": "c",
+          "text": "Review the opening pace and carbohydrate demands alongside other causes of fatigue"
+        },
+        {
+          "id": "d",
+          "text": "Assume a single blood lactate value explains the entire event"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Higher early demand can accelerate carbohydrate use. Performance reflects interacting physiological and pacing factors.",
+      "optionFeedback": {
+        "a": "Metabolic pathways overlap throughout exercise.",
+        "b": "Pacing still affects fuel use and sustainable intensity.",
+        "d": "One value cannot establish the cause of prolonged fatigue."
+      },
+      "sourceRef": "[CANVAS-W07-P462] Physiology Part 2",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w07-practice-010",
+      "version": 1,
+      "course": "SPX101",
+      "week": 7,
+      "topic": "Energy interaction",
+      "learningOutcome": "Apply energy interaction to the course content.",
+      "stem": "A field player does a brief sprint after several minutes of jogging. What changes rapidly when they accelerate?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aerobic ATP production necessarily stops entirely"
+        },
+        {
+          "id": "b",
+          "text": "Stored ATP becomes unlimited for the whole sprint"
+        },
+        {
+          "id": "c",
+          "text": "Fat becomes the sole source of rapidly available ATP"
+        },
+        {
+          "id": "d",
+          "text": "The relative ATP contribution of faster pathways rises"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Activity intensity can shift the mix of energy pathways without turning one completely off.",
+      "sourceRef": "SPX101 Week 7 tutor knowledge base",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That would leave part of the question unanswered. Activity intensity can shift the mix of energy pathways without turning one completely off.",
+        "b": "Check which response addresses the situation described. Activity intensity can shift the mix of energy pathways without turning one completely off.",
+        "c": "Check which response addresses the situation described. Activity intensity can shift the mix of energy pathways without turning one completely off."
+      }
+    },
+    {
+      "id": "spx101-w07-practice-011",
+      "version": 1,
+      "course": "SPX101",
+      "week": 7,
+      "topic": "Glycolysis",
+      "learningOutcome": "Apply glycolysis to the course content.",
+      "stem": "Why can carbohydrate contribute heavily when a bout is intense?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Carbohydrate cannot be used by working muscle"
+        },
+        {
+          "id": "b",
+          "text": "Glycolysis directly requires fat to become ATP"
+        },
+        {
+          "id": "c",
+          "text": "Glycolysis can supply ATP rapidly from glucose or glycogen"
+        },
+        {
+          "id": "d",
+          "text": "Its ATP supply is independent of enzyme activity"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Carbohydrate breakdown can produce ATP at a high rate, which matters when demand rises quickly.",
+      "sourceRef": "SPX101 Week 7 tutor knowledge base",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Carbohydrate breakdown can produce ATP at a high rate, which matters when demand rises quickly.",
+        "b": "Check which response addresses the situation described. Carbohydrate breakdown can produce ATP at a high rate, which matters when demand rises quickly.",
+        "d": "Check which response addresses the situation described. Carbohydrate breakdown can produce ATP at a high rate, which matters when demand rises quickly."
+      }
+    },
+    {
+      "id": "spx101-w07-practice-012",
+      "version": 1,
+      "course": "SPX101",
+      "week": 7,
+      "topic": "Aerobic metabolism",
+      "learningOutcome": "Apply aerobic metabolism to the course content.",
+      "stem": "Why does the aerobic contribution generally rise during a sustained bout that a person can tolerate?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The activity ceases to need ATP over time"
+        },
+        {
+          "id": "b",
+          "text": "Oxygen delivery and utilisation increase towards the demand of the work"
+        },
+        {
+          "id": "c",
+          "text": "Phosphocreatine alone keeps replacing ATP indefinitely"
+        },
+        {
+          "id": "d",
+          "text": "Heart rate measures aerobic contribution with perfect precision"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Aerobic supply adapts as oxygen uptake rises and accounts for more of the sustained demand.",
+      "sourceRef": "SPX101 Week 7 tutor knowledge base",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Aerobic supply adapts as oxygen uptake rises and accounts for more of the sustained demand.",
+        "c": "That would leave part of the question unanswered. Aerobic supply adapts as oxygen uptake rises and accounts for more of the sustained demand.",
+        "d": "Check which response addresses the situation described. Aerobic supply adapts as oxygen uptake rises and accounts for more of the sustained demand."
+      }
+    },
+    {
+      "id": "spx101-w07-practice-013",
+      "version": 1,
+      "course": "SPX101",
+      "week": 7,
+      "topic": "Power and capacity",
+      "learningOutcome": "Apply power and capacity to the course content.",
+      "stem": "How can a system have high ATP production power and relatively limited capacity?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It can supply ATP quickly but sustain that rate only briefly"
+        },
+        {
+          "id": "b",
+          "text": "It can supply a limitless quantity of ATP at any rate"
+        },
+        {
+          "id": "c",
+          "text": "Its maximum rate and total supply always mean the same thing"
+        },
+        {
+          "id": "d",
+          "text": "It operates only when the person is asleep"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Power is the rate of supply. Capacity concerns how much energy can be provided over time.",
+      "sourceRef": "SPX101 Week 7 tutor knowledge base",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "Check which response addresses the situation described. Power is the rate of supply. Capacity concerns how much energy can be provided over time.",
+        "c": "That conclusion is too broad for the evidence given. Power is the rate of supply. Capacity concerns how much energy can be provided over time.",
+        "d": "That would leave part of the question unanswered. Power is the rate of supply. Capacity concerns how much energy can be provided over time."
+      }
+    },
+    {
+      "id": "spx101-w07-practice-014",
+      "version": 1,
+      "course": "SPX101",
+      "week": 7,
+      "topic": "Work-rest design",
+      "learningOutcome": "Apply work-rest design to the course content.",
+      "stem": "A coach compares a set of short sprints with 20-second or two-minute recoveries. Why can the output differ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The recovery interval affects energy restoration and fatigue before the next bout"
+        },
+        {
+          "id": "b",
+          "text": "An identical sprint distance guarantees identical performance"
+        },
+        {
+          "id": "c",
+          "text": "Recovery cancels every difference in fitness"
+        },
+        {
+          "id": "d",
+          "text": "Rest duration only affects what the stopwatch displays"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Repeated sprint performance depends on recovery as well as the work duration.",
+      "sourceRef": "SPX101 Week 7 tutor knowledge base",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "That conclusion is too broad for the evidence given. Repeated sprint performance depends on recovery as well as the work duration.",
+        "c": "That conclusion is too broad for the evidence given. Repeated sprint performance depends on recovery as well as the work duration.",
+        "d": "That would leave part of the question unanswered. Repeated sprint performance depends on recovery as well as the work duration."
+      }
+    },
+    {
+      "id": "spx101-w07-practice-015",
+      "version": 1,
+      "course": "SPX101",
+      "week": 7,
+      "topic": "Fatigue",
+      "learningOutcome": "Apply fatigue to the course content.",
+      "stem": "A player holds different paces early and late despite trying hard in both periods. Which interpretation is most defensible?",
+      "options": [
+        {
+          "id": "a",
+          "text": "One metabolite always explains all performance decline"
+        },
+        {
+          "id": "b",
+          "text": "Effort and output mean exactly the same thing"
+        },
+        {
+          "id": "c",
+          "text": "It proves a particular condition from pace alone"
+        },
+        {
+          "id": "d",
+          "text": "The fall in performance can reflect several interacting sources of fatigue"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Fatigue can have peripheral and central contributions, with pacing and task context also relevant.",
+      "sourceRef": "SPX101 Week 7 tutor knowledge base",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That conclusion is too broad for the evidence given. Fatigue can have peripheral and central contributions, with pacing and task context also relevant.",
+        "b": "Check which response addresses the situation described. Fatigue can have peripheral and central contributions, with pacing and task context also relevant.",
+        "c": "That conclusion is too broad for the evidence given. Fatigue can have peripheral and central contributions, with pacing and task context also relevant."
+      }
+    },
+    {
+      "id": "spx101-w07-practice-016",
+      "version": 1,
+      "course": "SPX101",
+      "week": 7,
+      "topic": "Lactate interpretation",
+      "learningOutcome": "Apply lactate interpretation to the course content.",
+      "stem": "A runner has rising lactate concentration and still sustains their workload. What can the concentration establish by itself?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The exact instant the aerobic system turned off"
+        },
+        {
+          "id": "b",
+          "text": "Direct measurement of all intramuscular acid and force changes"
+        },
+        {
+          "id": "c",
+          "text": "A change in sampled concentration, with production and removal still to be considered"
+        },
+        {
+          "id": "d",
+          "text": "The athlete's maximal power in another event"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Blood lactate concentration reflects processes of appearance, distribution and removal. It is not a standalone causal explanation.",
+      "sourceRef": "SPX101 Week 7 tutor knowledge base",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Blood lactate concentration reflects processes of appearance, distribution and removal. It is not a standalone causal explanation.",
+        "b": "Check which response addresses the situation described. Blood lactate concentration reflects processes of appearance, distribution and removal. It is not a standalone causal explanation.",
+        "d": "Check which response addresses the situation described. Blood lactate concentration reflects processes of appearance, distribution and removal. It is not a standalone causal explanation."
+      }
+    },
+    {
+      "id": "spx101-w07-practice-017",
+      "version": 1,
+      "course": "SPX101",
+      "week": 7,
+      "topic": "Pacing",
+      "learningOutcome": "Apply pacing to the course content.",
+      "stem": "Which question helps a coach distinguish a pacing problem from an isolated equipment issue?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Which lane marker was painted most recently?"
+        },
+        {
+          "id": "b",
+          "text": "How did the effort, split times and symptoms change across the bout?"
+        },
+        {
+          "id": "c",
+          "text": "How many days did the athlete own the same shoes?"
+        },
+        {
+          "id": "d",
+          "text": "What was their final time without intermediate information?"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Comparing how load and effort evolved can help interpret when and why output changed.",
+      "sourceRef": "SPX101 Week 7 tutor knowledge base",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Comparing how load and effort evolved can help interpret when and why output changed.",
+        "c": "Check which response addresses the situation described. Comparing how load and effort evolved can help interpret when and why output changed.",
+        "d": "Check which response addresses the situation described. Comparing how load and effort evolved can help interpret when and why output changed."
+      }
+    },
+    {
+      "id": "spx101-w07-practice-018",
+      "version": 1,
+      "course": "SPX101",
+      "week": 7,
+      "topic": "Monitoring intensity",
+      "learningOutcome": "Apply monitoring intensity to the course content.",
+      "stem": "Why might RPE and heart rate be paired during a training session?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They are two names for the same measurement"
+        },
+        {
+          "id": "b",
+          "text": "They describe complementary aspects of how the athlete responds"
+        },
+        {
+          "id": "c",
+          "text": "RPE directly gives beats per minute"
+        },
+        {
+          "id": "d",
+          "text": "Agreement proves all external work was identical"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Perceived effort and physiological response can both inform interpretation, but one does not directly measure the other.",
+      "sourceRef": "SPX101 Week 7 tutor knowledge base",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Perceived effort and physiological response can both inform interpretation, but one does not directly measure the other.",
+        "c": "Check which response addresses the situation described. Perceived effort and physiological response can both inform interpretation, but one does not directly measure the other.",
+        "d": "That conclusion is too broad for the evidence given. Perceived effort and physiological response can both inform interpretation, but one does not directly measure the other."
+      }
+    },
+    {
+      "id": "spx101-w07-practice-019",
+      "version": 1,
+      "course": "SPX101",
+      "week": 7,
+      "topic": "Intensity dose",
+      "learningOutcome": "Apply intensity dose to the course content.",
+      "stem": "In an interval programme, which comparison best captures both work and recovery demands?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Compare effort or workload across work bouts along with recovery durations"
+        },
+        {
+          "id": "b",
+          "text": "Record the single longest rest only"
+        },
+        {
+          "id": "c",
+          "text": "Use the name of the session as the only dose variable"
+        },
+        {
+          "id": "d",
+          "text": "Treat work and rest minutes as indistinguishable"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Intensity and recovery structure together influence the training stimulus and repeatability.",
+      "sourceRef": "SPX101 Week 7 tutor knowledge base",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "That would leave part of the question unanswered. Intensity and recovery structure together influence the training stimulus and repeatability.",
+        "c": "That would leave part of the question unanswered. Intensity and recovery structure together influence the training stimulus and repeatability.",
+        "d": "Check which response addresses the situation described. Intensity and recovery structure together influence the training stimulus and repeatability."
+      }
+    },
+    {
+      "id": "spx101-w07-practice-020",
+      "version": 1,
+      "course": "SPX101",
+      "week": 7,
+      "topic": "Application",
+      "learningOutcome": "Apply application to the course content.",
+      "stem": "Which test question best distinguishes central and peripheral fatigue in a lab discussion?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Did the athlete own the same stopwatch last month?"
+        },
+        {
+          "id": "b",
+          "text": "Was the favourite warm-up music used?"
+        },
+        {
+          "id": "c",
+          "text": "Did all repeated attempts have identical clothing?"
+        },
+        {
+          "id": "d",
+          "text": "Did the decline reflect reduced neural drive, changes within the muscle, or contributions from both?"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "The distinction involves where the causes of reduced output occur, with more than one mechanism possible.",
+      "sourceRef": "SPX101 Week 7 tutor knowledge base",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. The distinction involves where the causes of reduced output occur, with more than one mechanism possible.",
+        "b": "Check which response addresses the situation described. The distinction involves where the causes of reduced output occur, with more than one mechanism possible.",
+        "c": "That conclusion is too broad for the evidence given. The distinction involves where the causes of reduced output occur, with more than one mechanism possible."
+      }
+    }
+  ]
+}

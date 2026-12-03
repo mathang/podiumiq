@@ -1,0 +1,791 @@
+{
+  "packId": "spx101-w06-cardiorespiratory-physiology",
+  "packVersion": 1,
+  "title": "SPX101 Week 6: Cardiorespiratory physiology",
+  "course": "SPX101",
+  "description": "20 original formative questions on homeostasis, cardiac function, respiration, oxygen delivery and use, interpreting intensity, submaximal testing. Based on published SPX101 teaching pages.",
+  "approvedBy": "CourtIQ source check (AI-authored practice)",
+  "approvedAtIso": "2026-11-30T00:00:00Z",
+  "questions": [
+    {
+      "id": "spx101-w06-court-001",
+      "version": 1,
+      "course": "SPX101",
+      "week": 6,
+      "topic": "Homeostasis",
+      "learningOutcome": "Explain compensatory responses to changing exercise demands.",
+      "stem": "At the start of a run, muscle ATP use increases. Why must ATP production rise almost immediately?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Only stored ATP can power the first several minutes"
+        },
+        {
+          "id": "b",
+          "text": "The amount of stored ATP is small relative to continuing demand"
+        },
+        {
+          "id": "c",
+          "text": "The heart pumps ATP directly into each contracting fibre"
+        },
+        {
+          "id": "d",
+          "text": "Ventilation replaces the need for cellular ATP"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Sustained contraction requires ATP to be continually resynthesised.",
+      "optionFeedback": {
+        "a": "The limited store could not support several minutes of running unaided.",
+        "c": "Circulation supports delivery of oxygen and substrates for ATP production.",
+        "d": "Breathing supports gas exchange while the muscle still requires ATP."
+      },
+      "sourceRef": "[CANVAS-W06-P455] 6.1 Pre-recorded Learning Material",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w06-court-002",
+      "version": 1,
+      "course": "SPX101",
+      "week": 6,
+      "topic": "Homeostasis",
+      "learningOutcome": "Explain compensatory responses to changing exercise demands.",
+      "stem": "A cyclist's core temperature begins to rise and sweating increases. How does evaporating sweat help regulate temperature?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It increases heat loss and opposes the original rise"
+        },
+        {
+          "id": "b",
+          "text": "It increases heat production to match the original rise"
+        },
+        {
+          "id": "c",
+          "text": "It directly increases oxygen extraction by the muscles"
+        },
+        {
+          "id": "d",
+          "text": "It establishes a permanent new core temperature"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "A response that counteracts the disturbance helps maintain homeostasis.",
+      "optionFeedback": {
+        "b": "Increasing heat production would reinforce the disturbance.",
+        "c": "Evaporation's immediate role here is heat transfer.",
+        "d": "A compensatory response does not establish a permanent new set point."
+      },
+      "sourceRef": "[CANVAS-W06-P455] 6.1 Pre-recorded Learning Material",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w06-court-003",
+      "version": 1,
+      "course": "SPX101",
+      "week": 6,
+      "topic": "Cardiac function",
+      "learningOutcome": "Relate heart rate, stroke volume and venous return to cardiac output.",
+      "stem": "In a fictional exercise trial, heart rate is 120 beats/min and stroke volume is 100 mL/beat. What is cardiac output?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1.2 L/min"
+        },
+        {
+          "id": "b",
+          "text": "120 L/min"
+        },
+        {
+          "id": "c",
+          "text": "12 L/min"
+        },
+        {
+          "id": "d",
+          "text": "220 mL/min"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Multiply 120 by 100 to obtain 12,000 mL/min, then divide by 1,000.",
+      "optionFeedback": {
+        "a": "That is ten times smaller than 12,000 mL/min.",
+        "b": "Check the conversion from millilitres to litres after multiplying.",
+        "d": "Heart rate and stroke volume are multiplied, not added."
+      },
+      "sourceRef": "[CANVAS-W06-P455] 6.1 Pre-recorded Learning Material",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w06-court-004",
+      "version": 1,
+      "course": "SPX101",
+      "week": 6,
+      "topic": "Cardiac function",
+      "learningOutcome": "Relate heart rate, stroke volume and venous return to cardiac output.",
+      "stem": "Two fictional athletes both pump 10 L/min. One has a lower heart rate. What must be true at this time?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They eject more blood per beat"
+        },
+        {
+          "id": "b",
+          "text": "They eject less blood per beat"
+        },
+        {
+          "id": "c",
+          "text": "Their tidal volume must be identical"
+        },
+        {
+          "id": "d",
+          "text": "Their muscles must extract identical amounts of oxygen"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "At a given cardiac output, a lower heart rate requires a higher stroke volume.",
+      "optionFeedback": {
+        "b": "Lower values for both factors would reduce cardiac output.",
+        "c": "Tidal volume is not part of the cardiac output equation.",
+        "d": "Equal blood flow alone does not determine tissue oxygen extraction."
+      },
+      "sourceRef": "[CANVAS-W06-P455] 6.1 Pre-recorded Learning Material",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w06-court-005",
+      "version": 1,
+      "course": "SPX101",
+      "week": 6,
+      "topic": "Cardiac function",
+      "learningOutcome": "Relate heart rate, stroke volume and venous return to cardiac output.",
+      "stem": "Heart rate rises rapidly as a person starts a gentle warm-up. Which neural change helps explain the early rise?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A rapid increase in vagal braking"
+        },
+        {
+          "id": "b",
+          "text": "A reduction in skeletal-muscle oxygen demand"
+        },
+        {
+          "id": "c",
+          "text": "An immediate increase in red blood cell number"
+        },
+        {
+          "id": "d",
+          "text": "Withdrawal of parasympathetic braking"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Reducing vagal influence allows the heart rate to increase rapidly at exercise onset.",
+      "optionFeedback": {
+        "a": "Increased vagal influence would tend to slow the heart.",
+        "b": "Beginning exercise generally increases muscular energy demand.",
+        "c": "Producing new cells cannot explain this immediate response."
+      },
+      "sourceRef": "[CANVAS-W06-P455] 6.1 Pre-recorded Learning Material",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w06-court-006",
+      "version": 1,
+      "course": "SPX101",
+      "week": 6,
+      "topic": "Cardiac function",
+      "learningOutcome": "Relate heart rate, stroke volume and venous return to cardiac output.",
+      "stem": "Working leg muscles compress veins during rhythmic exercise. What helps this move blood towards the heart?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The veins pump using a second heartbeat"
+        },
+        {
+          "id": "b",
+          "text": "One-way venous valves limit backward flow"
+        },
+        {
+          "id": "c",
+          "text": "Alveolar gas pressure directly pushes blood through leg veins"
+        },
+        {
+          "id": "d",
+          "text": "Arterial oxygen extraction closes each vein"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Muscle compression and valves together support venous return.",
+      "optionFeedback": {
+        "a": "Skeletal-muscle pressure contributes without a second cardiac pump.",
+        "c": "The local muscle pump acts by compressing veins.",
+        "d": "Oxygen extraction does not operate the venous valves."
+      },
+      "sourceRef": "[CANVAS-W06-P455] 6.1 Pre-recorded Learning Material",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w06-court-007",
+      "version": 1,
+      "course": "SPX101",
+      "week": 6,
+      "topic": "Cardiac function",
+      "learningOutcome": "Relate heart rate, stroke volume and venous return to cardiac output.",
+      "stem": "Greater venous return increases ventricular filling before a beat. Which response fits the Frank–Starling mechanism within physiological limits?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The heart must halve its rate on the next beat"
+        },
+        {
+          "id": "b",
+          "text": "The lungs must double their tidal volume"
+        },
+        {
+          "id": "c",
+          "text": "More blood necessarily stays in the ventricle after every beat"
+        },
+        {
+          "id": "d",
+          "text": "A stronger contraction can eject a greater stroke volume"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Greater filling stretches cardiac muscle fibres and can increase force of contraction.",
+      "optionFeedback": {
+        "a": "The mechanism concerns filling and contraction, not a fixed rate adjustment.",
+        "b": "Lung volume is not the direct outcome of ventricular filling.",
+        "c": "Greater filling can support greater ejection rather than obligatory retention."
+      },
+      "sourceRef": "[CANVAS-W06-P455] 6.1 Pre-recorded Learning Material",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w06-court-008",
+      "version": 1,
+      "course": "SPX101",
+      "week": 6,
+      "topic": "Respiration",
+      "learningOutcome": "Interpret breathing mechanics, ventilation and gas exchange.",
+      "stem": "A fictional participant breathes 24 times/min with a tidal volume of 1.5 L. What is minute ventilation?",
+      "options": [
+        {
+          "id": "a",
+          "text": "16 L/min"
+        },
+        {
+          "id": "b",
+          "text": "36 L/min"
+        },
+        {
+          "id": "c",
+          "text": "25.5 L/min"
+        },
+        {
+          "id": "d",
+          "text": "3.6 L/min"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Minute ventilation equals breaths per minute multiplied by litres per breath.",
+      "optionFeedback": {
+        "a": "Dividing breathing frequency by tidal volume does not give minute ventilation.",
+        "c": "Adding breaths per minute to litres per breath mixes unlike units.",
+        "d": "Check the decimal place in 24 multiplied by 1.5."
+      },
+      "sourceRef": "[CANVAS-W06-P455] 6.1 Pre-recorded Learning Material",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w06-court-009",
+      "version": 1,
+      "course": "SPX101",
+      "week": 6,
+      "topic": "Respiration",
+      "learningOutcome": "Interpret breathing mechanics, ventilation and gas exchange.",
+      "stem": "Two breathing patterns move the same total litres per minute. Why can slower, deeper breaths deliver more fresh air to alveoli if dead space per breath is fixed?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The anatomical dead space disappears during a deeper breath"
+        },
+        {
+          "id": "b",
+          "text": "Alveoli exchange gas only during slow breathing"
+        },
+        {
+          "id": "c",
+          "text": "A smaller fraction of each deeper breath stays in conducting airways"
+        },
+        {
+          "id": "d",
+          "text": "Each extra shallow breath adds no dead-space ventilation"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Fewer breaths at the same minute ventilation means less ventilation is spent repeatedly filling dead space.",
+      "optionFeedback": {
+        "a": "Conducting airways still occupy volume.",
+        "b": "Gas exchange can occur with either breathing pattern.",
+        "d": "Every breath moves some air through conducting airways."
+      },
+      "sourceRef": "[CANVAS-W06-P455] 6.1 Pre-recorded Learning Material",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w06-court-010",
+      "version": 1,
+      "course": "SPX101",
+      "week": 6,
+      "topic": "Respiration",
+      "learningOutcome": "Interpret breathing mechanics, ventilation and gas exchange.",
+      "stem": "As workload rises, ventilation starts rising disproportionately relative to oxygen uptake. What does that pattern indicate?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A ventilatory threshold region"
+        },
+        {
+          "id": "b",
+          "text": "A complete stop in oxidative metabolism"
+        },
+        {
+          "id": "c",
+          "text": "An immediate loss of cardiac output"
+        },
+        {
+          "id": "d",
+          "text": "A fixed breathing rate shared by all people"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "The relationship between ventilation and oxygen uptake changes around the ventilatory threshold.",
+      "optionFeedback": {
+        "b": "Oxidative metabolism continues beyond the threshold.",
+        "c": "The ventilatory pattern alone does not show that blood flow has fallen.",
+        "d": "The threshold is identified from the response pattern, not a universal rate."
+      },
+      "sourceRef": "[CANVAS-W06-P455] 6.1 Pre-recorded Learning Material",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w06-court-011",
+      "version": 1,
+      "course": "SPX101",
+      "week": 6,
+      "topic": "Oxygen delivery and use",
+      "learningOutcome": "Apply the Fick relationship between flow, extraction and oxygen uptake.",
+      "stem": "During exercise, cardiac output stays constant while arterial–venous oxygen difference widens. What does the Fick relationship predict?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Oxygen uptake decreases"
+        },
+        {
+          "id": "b",
+          "text": "Oxygen uptake increases"
+        },
+        {
+          "id": "c",
+          "text": "Oxygen uptake stays fixed because heart rate is unchanged"
+        },
+        {
+          "id": "d",
+          "text": "Oxygen uptake equals breathing frequency"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "At constant blood flow, extracting more oxygen from each litre increases oxygen uptake.",
+      "optionFeedback": {
+        "a": "A larger extraction difference increases the product of flow and extraction.",
+        "c": "Extraction can change oxygen uptake independently of a heart-rate change.",
+        "d": "Breathing frequency and whole-body oxygen uptake are different quantities."
+      },
+      "sourceRef": "[CANVAS-W06-P455] 6.1 Pre-recorded Learning Material",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w06-court-012",
+      "version": 1,
+      "course": "SPX101",
+      "week": 6,
+      "topic": "Oxygen delivery and use",
+      "learningOutcome": "Apply the Fick relationship between flow, extraction and oxygen uptake.",
+      "stem": "In a fictional trial, blood flow is 10 L/min and tissues extract 0.12 L of oxygen per litre of blood. What is oxygen uptake?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0.012 L O₂/min"
+        },
+        {
+          "id": "b",
+          "text": "12 L O₂/min"
+        },
+        {
+          "id": "c",
+          "text": "1.2 L O₂/min"
+        },
+        {
+          "id": "d",
+          "text": "10.12 L O₂/min"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Multiplying 10 L blood/min by 0.12 L oxygen/L blood gives 1.2 L oxygen/min.",
+      "optionFeedback": {
+        "a": "This divides the extraction quantity by flow instead of multiplying.",
+        "b": "Check the decimal placement when multiplying by 0.12.",
+        "d": "Flow and extraction are combined as a product."
+      },
+      "sourceRef": "[CANVAS-W06-P455] 6.1 Pre-recorded Learning Material",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w06-court-013",
+      "version": 1,
+      "course": "SPX101",
+      "week": 6,
+      "topic": "Interpreting intensity",
+      "learningOutcome": "Distinguish practical proxies from direct measures.",
+      "stem": "A runner's heart rate is higher on a hot day at the same pace. What is the best interpretation?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Consider temperature, hydration, effort and measurement conditions together"
+        },
+        {
+          "id": "b",
+          "text": "The watch directly measured a matching increase in oxygen uptake"
+        },
+        {
+          "id": "c",
+          "text": "The pace must have increased because the pulse rose"
+        },
+        {
+          "id": "d",
+          "text": "Fitness must have declined since the previous session"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Heart rate reflects internal demand and can differ at the same external workload.",
+      "optionFeedback": {
+        "b": "Heart rate is a proxy rather than a direct measurement of oxygen uptake.",
+        "c": "The same external pace can produce different internal responses.",
+        "d": "A single reading cannot isolate a change in fitness."
+      },
+      "sourceRef": "[CANVAS-W06-P457] 6.2 Knowledge Interactive",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w06-court-014",
+      "version": 1,
+      "course": "SPX101",
+      "week": 6,
+      "topic": "Interpreting intensity",
+      "learningOutcome": "Distinguish practical proxies from direct measures.",
+      "stem": "Two people of the same age get the same predicted maximum heart rate. Why can the same target still feel different?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The formula measures each person's actual peak response"
+        },
+        {
+          "id": "b",
+          "text": "Their oxygen extraction must be identical"
+        },
+        {
+          "id": "c",
+          "text": "A heart-rate zone fixes perceived exertion exactly"
+        },
+        {
+          "id": "d",
+          "text": "The age formula estimates a group pattern and individuals vary"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "An estimated maximum can be above or below a particular person's true maximum.",
+      "optionFeedback": {
+        "a": "A calculation from age does not measure an exercise response.",
+        "b": "Age alone does not fix tissue extraction.",
+        "c": "Perceived effort can differ even at a similar recorded heart rate."
+      },
+      "sourceRef": "[CANVAS-W06-P457] 6.2 Knowledge Interactive",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w06-court-015",
+      "version": 1,
+      "course": "SPX101",
+      "week": 6,
+      "topic": "Submaximal testing",
+      "learningOutcome": "Recognise assumptions behind cycle-based aerobic estimates.",
+      "stem": "In the Week 6 YMCA cycle activity, resistance stays constant but cadence drifts above the prescribed 50 rpm. Why does it matter?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The resistance setting fixes power at every cadence"
+        },
+        {
+          "id": "b",
+          "text": "The external power can change even with the same resistance setting"
+        },
+        {
+          "id": "c",
+          "text": "Heart rate corrects the workload table automatically"
+        },
+        {
+          "id": "d",
+          "text": "Cadence affects only how long the reading takes"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Power depends on how fast work is done as well as the resistance. The workload table assumes the specified cadence.",
+      "optionFeedback": {
+        "a": "At a fixed braking resistance, a faster cadence increases work per unit time.",
+        "c": "A heart-rate response does not restore the intended external workload.",
+        "d": "It also affects the power being produced at that setting."
+      },
+      "sourceRef": "[CANVAS-W06-P459] 6.3 Workshop Activities",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w06-court-016",
+      "version": 1,
+      "course": "SPX101",
+      "week": 6,
+      "topic": "Respiration",
+      "learningOutcome": "Interpret breathing mechanics, ventilation and gas exchange.",
+      "stem": "During a normal inspiration, the diaphragm contracts and moves down. How does this help air enter?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Thoracic volume falls and alveolar pressure rises"
+        },
+        {
+          "id": "b",
+          "text": "Alveolar pressure rises above atmospheric pressure"
+        },
+        {
+          "id": "c",
+          "text": "The heart draws air directly into the alveoli"
+        },
+        {
+          "id": "d",
+          "text": "Thoracic volume rises and alveolar pressure falls below atmospheric pressure"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Air flows down the pressure gradient as the chest expands.",
+      "optionFeedback": {
+        "a": "That pressure change would favour outward flow.",
+        "b": "Air would tend to leave the lungs under that gradient.",
+        "c": "Thoracic pressure changes generated by respiratory muscles drive airflow."
+      },
+      "sourceRef": "[CANVAS-W06-P455] 6.1 Pre-recorded Learning Material",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w06-court-017",
+      "version": 1,
+      "course": "SPX101",
+      "week": 6,
+      "topic": "Homeostasis",
+      "learningOutcome": "Explain compensatory responses to changing exercise demands.",
+      "stem": "Which sequence best traces oxygen from the environment to a working leg muscle?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Alveoli, pulmonary capillary blood, left heart, systemic arteries, muscle"
+        },
+        {
+          "id": "b",
+          "text": "Alveoli, systemic veins, right heart, muscle"
+        },
+        {
+          "id": "c",
+          "text": "Alveoli, left heart, pulmonary artery, muscle"
+        },
+        {
+          "id": "d",
+          "text": "Alveoli, respiratory muscles, systemic veins, muscle"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Oxygen diffuses into pulmonary blood and is pumped from the left heart through the systemic circulation to working tissue.",
+      "optionFeedback": {
+        "b": "Systemic venous blood returns from tissues towards the right heart.",
+        "c": "The pulmonary artery leads from the right heart to the lungs.",
+        "d": "Breathing muscles support ventilation and do not deliver inhaled oxygen directly to a working limb."
+      },
+      "sourceRef": "[CANVAS-W06-P455] 6.1 Pre-recorded Learning Material",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w06-court-018",
+      "version": 1,
+      "course": "SPX101",
+      "week": 6,
+      "topic": "Cardiac function",
+      "learningOutcome": "Relate heart rate, stroke volume and venous return to cardiac output.",
+      "stem": "At the same exercise workload after training, heart rate is lower. Which additional measure would most directly reveal if cardiac output was maintained?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Standing height measured before exercise"
+        },
+        {
+          "id": "b",
+          "text": "Breathing frequency counted at rest"
+        },
+        {
+          "id": "c",
+          "text": "Stroke volume at that workload"
+        },
+        {
+          "id": "d",
+          "text": "Age entered into a maximum heart-rate calculator"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Cardiac output is heart rate times stroke volume. A sufficient increase in stroke volume can offset a lower rate.",
+      "optionFeedback": {
+        "a": "Height alone does not supply the missing factor in cardiac output.",
+        "b": "Resting breathing frequency cannot determine exercise stroke volume.",
+        "d": "A predicted maximum does not give blood ejected per beat at this workload."
+      },
+      "sourceRef": "[CANVAS-W06-P455] 6.1 Pre-recorded Learning Material",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w06-court-019",
+      "version": 1,
+      "course": "SPX101",
+      "week": 6,
+      "topic": "Oxygen delivery and use",
+      "learningOutcome": "Apply the Fick relationship between flow, extraction and oxygen uptake.",
+      "stem": "Which description best captures what the arterial–venous oxygen difference represents?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The difference between breathing frequency and heart rate"
+        },
+        {
+          "id": "b",
+          "text": "The volume ejected by the ventricle per beat"
+        },
+        {
+          "id": "c",
+          "text": "The total volume of air entering the lungs per minute"
+        },
+        {
+          "id": "d",
+          "text": "Oxygen removed by tissues from each unit of blood passing through them"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "The difference compares oxygen content in arterial blood with oxygen content in returning venous blood.",
+      "optionFeedback": {
+        "a": "Those rates have different physiological meanings and do not measure oxygen content.",
+        "b": "That quantity is stroke volume.",
+        "c": "That describes minute ventilation rather than oxygen extraction."
+      },
+      "sourceRef": "[CANVAS-W06-P455] 6.1 Pre-recorded Learning Material",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w06-court-020",
+      "version": 1,
+      "course": "SPX101",
+      "week": 6,
+      "topic": "Submaximal testing",
+      "learningOutcome": "Recognise assumptions behind cycle-based aerobic estimates.",
+      "stem": "A laboratory estimates aerobic capacity from workload and submaximal heart rate. What is the most defensible description of the result?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A direct measurement of maximal oxygen uptake"
+        },
+        {
+          "id": "b",
+          "text": "An exact measure of muscle oxygen extraction"
+        },
+        {
+          "id": "c",
+          "text": "An estimate influenced by the protocol, measurements and prediction assumptions"
+        },
+        {
+          "id": "d",
+          "text": "A guarantee of readiness for any exercise intensity"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Submaximal responses are used to infer aerobic capacity, so workload control and measurement conditions matter.",
+      "optionFeedback": {
+        "a": "The described procedure uses submaximal prediction rather than measuring maximal gas exchange.",
+        "b": "Heart rate and workload alone do not directly measure extraction.",
+        "d": "A capacity estimate cannot replace screening or appropriate professional judgement."
+      },
+      "sourceRef": "[CANVAS-W06-P459] 6.3 Workshop Activities",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    }
+  ]
+}

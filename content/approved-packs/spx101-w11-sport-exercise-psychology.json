@@ -1,0 +1,791 @@
+{
+  "packId": "spx101-w11-sport-exercise-psychology",
+  "course": "SPX101",
+  "packVersion": 2,
+  "title": "SPX101 Week 11: Sport & Exercise Psychology",
+  "description": "20 original formative practice questions based on the published SPX101 teaching material.",
+  "approvedBy": "CourtIQ source check (AI-authored practice)",
+  "approvedAtIso": "2026-12-01T00:00:00.000Z",
+  "questions": [
+    {
+      "id": "spx101-w11-integration-case",
+      "version": 1,
+      "course": "SPX101",
+      "week": 11,
+      "topic": "Coping planning",
+      "learningOutcome": "Select a strategy for managing a practical barrier",
+      "stem": "Rain frequently disrupts a participant's walking plan. Which statement is a coping plan?",
+      "options": [
+        {
+          "id": "a",
+          "text": "If rain closes the track, I will walk in the covered centre at lunch"
+        },
+        {
+          "id": "b",
+          "text": "I intend to be more active this semester"
+        },
+        {
+          "id": "c",
+          "text": "Walking three times a week is important to me"
+        },
+        {
+          "id": "d",
+          "text": "Most of my teammates enjoy being outdoors"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "A coping plan identifies a barrier and a specific response that the person can carry out.",
+      "optionFeedback": {
+        "b": "A goal does not provide a response to the barrier.",
+        "c": "A personal value does not specify what to do when it rains.",
+        "d": "A group preference does not create an alternative session."
+      },
+      "sourceRef": "[CANVAS-W11-P417] Sport & Exercise Psychology",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w11-applied-01",
+      "version": 1,
+      "course": "SPX101",
+      "week": 11,
+      "topic": "Attention regulation",
+      "learningOutcome": "Apply attention regulation to a practical scenario.",
+      "stem": "A player misses a free throw and starts thinking about what the spectators think. Which cue best redirects attention to the next shot?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Try to estimate the crowd's opinion in more detail"
+        },
+        {
+          "id": "b",
+          "text": "Review every mistake from the entire game before shooting"
+        },
+        {
+          "id": "c",
+          "text": "Promise never to feel pressure again"
+        },
+        {
+          "id": "d",
+          "text": "Use one practised cue tied to the immediate shooting task"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "A concise task-relevant cue directs attention to an action the player can carry out now.",
+      "optionFeedback": {
+        "a": "This keeps attention on evaluation rather than task execution.",
+        "b": "A lengthy internal review increases distraction at release.",
+        "c": "A useful routine can be followed even when pressure remains."
+      },
+      "sourceRef": "[CANVAS-W11-P417] Sport & Exercise Psychology",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w11-applied-02",
+      "version": 1,
+      "course": "SPX101",
+      "week": 11,
+      "topic": "Self-talk",
+      "learningOutcome": "Apply self-talk to a practical scenario.",
+      "stem": "Which self-talk phrase offers a specific action a performer can control?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Set my feet and follow through"
+        },
+        {
+          "id": "b",
+          "text": "Nobody is allowed to miss"
+        },
+        {
+          "id": "c",
+          "text": "The other team must play badly"
+        },
+        {
+          "id": "d",
+          "text": "Everyone must admire my technique"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Instructional self-talk can guide attention toward a controllable aspect of performance.",
+      "optionFeedback": {
+        "b": "This focuses on avoiding failure and gives no action.",
+        "c": "An opponent's performance is outside the player's control.",
+        "d": "Other people's opinions are outside the player's immediate control."
+      },
+      "sourceRef": "[CANVAS-W11-P418] Sport & Exercise Psychology",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w11-applied-03",
+      "version": 1,
+      "course": "SPX101",
+      "week": 11,
+      "topic": "Arousal",
+      "learningOutcome": "Apply arousal to a practical scenario.",
+      "stem": "Two teammates report similar pre-game arousal. One feels ready, the other finds it distracting. What is the best coaching response?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Conclude the more anxious athlete cannot learn to perform"
+        },
+        {
+          "id": "b",
+          "text": "Explore each athlete's interpretation and practise a suitable individual routine"
+        },
+        {
+          "id": "c",
+          "text": "Assume the same arousal is optimal for both athletes"
+        },
+        {
+          "id": "d",
+          "text": "Aim to eliminate all arousal in every player"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "The effects of arousal depend on the person, task and interpretation of the situation.",
+      "optionFeedback": {
+        "a": "Skills and routines can be practised.",
+        "c": "Athletes can experience and interpret similar arousal differently.",
+        "d": "Some arousal can support readiness and effort."
+      },
+      "sourceRef": "[CANVAS-W11-P420] Sport & Exercise Psychology",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w11-applied-04",
+      "version": 1,
+      "course": "SPX101",
+      "week": 11,
+      "topic": "Action planning",
+      "learningOutcome": "Apply action planning to a practical scenario.",
+      "stem": "Which statement most clearly turns an exercise intention into an action plan?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I really ought to exercise sometime"
+        },
+        {
+          "id": "b",
+          "text": "My friends often go outside"
+        },
+        {
+          "id": "c",
+          "text": "I will walk with my neighbour at the park after work on Tuesday"
+        },
+        {
+          "id": "d",
+          "text": "Walking is good for people"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "An action plan specifies the behaviour and when, where or how it will happen.",
+      "optionFeedback": {
+        "a": "The intention still lacks an implementation detail.",
+        "b": "Other people's habits do not specify this person's action.",
+        "d": "A general belief gives no time or context for action."
+      },
+      "sourceRef": "[CANVAS-W11-P417] Sport & Exercise Psychology",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w11-applied-05",
+      "version": 1,
+      "course": "SPX101",
+      "week": 11,
+      "topic": "Autonomy",
+      "learningOutcome": "Apply autonomy to a practical scenario.",
+      "stem": "A coach wants to help a student choose an activity they will continue. Which conversation best supports autonomy?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Threaten exclusion unless they copy the coach's favourite workout"
+        },
+        {
+          "id": "b",
+          "text": "Tell them their preferences are irrelevant"
+        },
+        {
+          "id": "c",
+          "text": "Invent a claim that everyone else already follows the plan"
+        },
+        {
+          "id": "d",
+          "text": "Ask which options fit the student's goals and invite them to choose a starting point"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Meaningful options and a collaborative discussion help someone make a choice they can own.",
+      "optionFeedback": {
+        "a": "A threat puts pressure on the participant.",
+        "b": "This removes the participant's role in the decision.",
+        "c": "A false social norm undermines informed choice."
+      },
+      "sourceRef": "[CANVAS-W11-P418] Sport & Exercise Psychology",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w11-applied-06",
+      "version": 1,
+      "course": "SPX101",
+      "week": 11,
+      "topic": "Communication",
+      "learningOutcome": "Apply communication to a practical scenario.",
+      "stem": "A student says that almost nobody attends optional practice, hoping this will persuade more people to come. What is a risk of this message?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It may communicate that skipping practice is the usual behaviour"
+        },
+        {
+          "id": "b",
+          "text": "It establishes that practice is medically unsafe"
+        },
+        {
+          "id": "c",
+          "text": "It guarantees attendance will increase"
+        },
+        {
+          "id": "d",
+          "text": "It removes the need to communicate practical session details"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "A descriptive norm tells people what others commonly do, which can have unintended effects.",
+      "optionFeedback": {
+        "b": "Attendance figures alone give no such conclusion.",
+        "c": "People can interpret descriptive norms in different ways.",
+        "d": "People still need to know when and how to participate."
+      },
+      "sourceRef": "[CANVAS-W11-P418] Sport & Exercise Psychology",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w11-applied-07",
+      "version": 1,
+      "course": "SPX101",
+      "week": 11,
+      "topic": "Professional scope",
+      "learningOutcome": "Apply professional scope to a practical scenario.",
+      "stem": "A player describes ongoing distress beyond a coach's competence. Which response fits the coach's role?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ask teammates to decide whether the concern is genuine"
+        },
+        {
+          "id": "b",
+          "text": "Listen, take the concern seriously and support access to appropriate qualified help"
+        },
+        {
+          "id": "c",
+          "text": "Diagnose the condition from the conversation"
+        },
+        {
+          "id": "d",
+          "text": "Promise that more training will resolve the distress"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Recognising scope and supporting access to qualified care are part of responsible practice.",
+      "optionFeedback": {
+        "a": "That can undermine privacy and appropriate support.",
+        "c": "Diagnosis requires appropriate clinical competence.",
+        "d": "Training is not a guaranteed treatment for persistent distress."
+      },
+      "sourceRef": "[CANVAS-W11-P420] Sport & Exercise Psychology",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w11-applied-08",
+      "version": 1,
+      "course": "SPX101",
+      "week": 11,
+      "topic": "Pre-performance routines",
+      "learningOutcome": "Apply pre-performance routines to a practical scenario.",
+      "stem": "A student is anxious before demonstrating a practical test. Which approach lets them evaluate a short routine?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Use whether the assessor smiles as the only outcome"
+        },
+        {
+          "id": "b",
+          "text": "Assume anxiety means rehearsal is pointless"
+        },
+        {
+          "id": "c",
+          "text": "Rehearse the routine, observe its effect on task focus and refine it after feedback"
+        },
+        {
+          "id": "d",
+          "text": "Try a completely different routine at every instruction"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "A repeatable routine provides an opportunity to regulate attention and evaluate a specific change.",
+      "optionFeedback": {
+        "a": "The assessor's expression does not directly measure task execution.",
+        "b": "A routine can still be practised in the presence of anxiety.",
+        "d": "Frequent changes make evaluation difficult."
+      },
+      "sourceRef": "[CANVAS-W11-P419] Sport & Exercise Psychology",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w11-practice-010",
+      "version": 1,
+      "course": "SPX101",
+      "week": 11,
+      "topic": "Pressure",
+      "learningOutcome": "Apply pressure to the course content.",
+      "stem": "An athlete worries about how one upcoming performance will be judged. Which coaching question best supports a process focus?",
+      "options": [
+        {
+          "id": "a",
+          "text": "How can you guarantee an outcome before attempting it?"
+        },
+        {
+          "id": "b",
+          "text": "Which spectator will decide your preparation for you?"
+        },
+        {
+          "id": "c",
+          "text": "What is the highest possible reward if you never make a mistake?"
+        },
+        {
+          "id": "d",
+          "text": "What action can you control at the start of the movement?"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Process cues direct attention to a specific action within the athlete's control.",
+      "sourceRef": "SPX101 Week 11 tutor knowledge base",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That conclusion is too broad for the evidence given. Process cues direct attention to a specific action within the athlete's control.",
+        "b": "Check which response addresses the situation described. Process cues direct attention to a specific action within the athlete's control.",
+        "c": "That conclusion is too broad for the evidence given. Process cues direct attention to a specific action within the athlete's control."
+      }
+    },
+    {
+      "id": "spx101-w11-practice-011",
+      "version": 1,
+      "course": "SPX101",
+      "week": 11,
+      "topic": "Focus",
+      "learningOutcome": "Apply focus to the course content.",
+      "stem": "An athlete says too many instructions before a lift are distracting. Which adjustment is reasonable?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Deliver the same long instructions more quickly"
+        },
+        {
+          "id": "b",
+          "text": "Ask the crowd to shout several new cues at once"
+        },
+        {
+          "id": "c",
+          "text": "Choose one concise cue with the athlete and practise it before testing"
+        },
+        {
+          "id": "d",
+          "text": "Tell the athlete to remember every prior error before lifting"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "A short practised cue can limit unnecessary attentional demand during performance.",
+      "sourceRef": "SPX101 Week 11 tutor knowledge base",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. A short practised cue can limit unnecessary attentional demand during performance.",
+        "b": "Check which response addresses the situation described. A short practised cue can limit unnecessary attentional demand during performance.",
+        "d": "That conclusion is too broad for the evidence given. A short practised cue can limit unnecessary attentional demand during performance."
+      }
+    },
+    {
+      "id": "spx101-w11-practice-012",
+      "version": 1,
+      "course": "SPX101",
+      "week": 11,
+      "topic": "Self-talk",
+      "learningOutcome": "Apply self-talk to the course content.",
+      "stem": "How can a student test if a phrase is useful for them?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Adopt it once and declare it works for every athlete"
+        },
+        {
+          "id": "b",
+          "text": "Use it in repeated practice and reflect on attention and performance"
+        },
+        {
+          "id": "c",
+          "text": "Measure unrelated performance to judge the phrase alone"
+        },
+        {
+          "id": "d",
+          "text": "Use another athlete's confidence report as their own data"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Trying the phrase in a repeatable situation gives feedback about its individual usefulness.",
+      "sourceRef": "SPX101 Week 11 tutor knowledge base",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That conclusion is too broad for the evidence given. Trying the phrase in a repeatable situation gives feedback about its individual usefulness.",
+        "c": "That would leave part of the question unanswered. Trying the phrase in a repeatable situation gives feedback about its individual usefulness.",
+        "d": "Check which response addresses the situation described. Trying the phrase in a repeatable situation gives feedback about its individual usefulness."
+      }
+    },
+    {
+      "id": "spx101-w11-practice-013",
+      "version": 1,
+      "course": "SPX101",
+      "week": 11,
+      "topic": "Arousal interpretation",
+      "learningOutcome": "Apply arousal interpretation to the course content.",
+      "stem": "A student notices a fast heartbeat before a practical demonstration. Which interpretation aligns with the course?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bodily arousal can be interpreted differently depending on the person and situation"
+        },
+        {
+          "id": "b",
+          "text": "Heart rate alone proves they cannot perform"
+        },
+        {
+          "id": "c",
+          "text": "Everyone benefits from identical arousal in all tasks"
+        },
+        {
+          "id": "d",
+          "text": "Arousal means the planned task must always stop"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Arousal and its interpretation are related but not interchangeable. The response can vary by person and context.",
+      "sourceRef": "SPX101 Week 11 tutor knowledge base",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "That conclusion is too broad for the evidence given. Arousal and its interpretation are related but not interchangeable. The response can vary by person and context.",
+        "c": "That conclusion is too broad for the evidence given. Arousal and its interpretation are related but not interchangeable. The response can vary by person and context.",
+        "d": "That conclusion is too broad for the evidence given. Arousal and its interpretation are related but not interchangeable. The response can vary by person and context."
+      }
+    },
+    {
+      "id": "spx101-w11-practice-014",
+      "version": 1,
+      "course": "SPX101",
+      "week": 11,
+      "topic": "Action planning",
+      "learningOutcome": "Apply action planning to the course content.",
+      "stem": "A participant keeps a goal of exercising more but cannot tell when it will happen. Which addition helps?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Identify a specific routine cue, activity and place for the first attempt"
+        },
+        {
+          "id": "b",
+          "text": "Only increase the importance rating they gave last month"
+        },
+        {
+          "id": "c",
+          "text": "Decide the plan once the quarter has ended"
+        },
+        {
+          "id": "d",
+          "text": "Treat the intended behaviour as already completed"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Action planning translates a general goal into a clear opportunity to perform it.",
+      "sourceRef": "SPX101 Week 11 tutor knowledge base",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "That would leave part of the question unanswered. Action planning translates a general goal into a clear opportunity to perform it.",
+        "c": "Check which response addresses the situation described. Action planning translates a general goal into a clear opportunity to perform it.",
+        "d": "Check which response addresses the situation described. Action planning translates a general goal into a clear opportunity to perform it."
+      }
+    },
+    {
+      "id": "spx101-w11-practice-015",
+      "version": 1,
+      "course": "SPX101",
+      "week": 11,
+      "topic": "Adherence",
+      "learningOutcome": "Apply adherence to the course content.",
+      "stem": "A participant stops training when a buddy goes away for work. What is a useful next step in planning?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Presume the person does not care about exercise"
+        },
+        {
+          "id": "b",
+          "text": "Make the schedule identical and assume their barrier disappeared"
+        },
+        {
+          "id": "c",
+          "text": "Count each missed bout as the participant's fitness score"
+        },
+        {
+          "id": "d",
+          "text": "Agree a backup routine or alternative support consistent with their goals"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "A flexible plan addresses the change in social opportunity and supports continued participation.",
+      "sourceRef": "SPX101 Week 11 tutor knowledge base",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. A flexible plan addresses the change in social opportunity and supports continued participation.",
+        "b": "That conclusion is too broad for the evidence given. A flexible plan addresses the change in social opportunity and supports continued participation.",
+        "c": "Check which response addresses the situation described. A flexible plan addresses the change in social opportunity and supports continued participation."
+      }
+    },
+    {
+      "id": "spx101-w11-practice-016",
+      "version": 1,
+      "course": "SPX101",
+      "week": 11,
+      "topic": "Coping planning",
+      "learningOutcome": "Apply coping planning to the course content.",
+      "stem": "Which statement gives the practitioner a useful backup for transport disruption?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I should be more active by next month."
+        },
+        {
+          "id": "b",
+          "text": "The gym programme is worthwhile."
+        },
+        {
+          "id": "c",
+          "text": "If I cannot reach the centre, I will practise the agreed home routine."
+        },
+        {
+          "id": "d",
+          "text": "The group normally meets on Mondays."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "A coping plan specifies what to do when a known barrier occurs.",
+      "sourceRef": "SPX101 Week 11 tutor knowledge base",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. A coping plan specifies what to do when a known barrier occurs.",
+        "b": "Check which response addresses the situation described. A coping plan specifies what to do when a known barrier occurs.",
+        "d": "Check which response addresses the situation described. A coping plan specifies what to do when a known barrier occurs."
+      }
+    },
+    {
+      "id": "spx101-w11-practice-017",
+      "version": 1,
+      "course": "SPX101",
+      "week": 11,
+      "topic": "Ethical influence",
+      "learningOutcome": "Apply ethical influence to the course content.",
+      "stem": "Which message uses credible information while supporting autonomy?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Invent success statistics and require immediate agreement"
+        },
+        {
+          "id": "b",
+          "text": "Share a relevant benefit and let the person choose among workable options"
+        },
+        {
+          "id": "c",
+          "text": "Hide relevant risks to make the choice easier"
+        },
+        {
+          "id": "d",
+          "text": "Tell the person their preferences are irrelevant"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Ethical influence provides truthful information while preserving informed choice.",
+      "sourceRef": "SPX101 Week 11 tutor knowledge base",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Ethical influence provides truthful information while preserving informed choice.",
+        "c": "Check which response addresses the situation described. Ethical influence provides truthful information while preserving informed choice.",
+        "d": "Check which response addresses the situation described. Ethical influence provides truthful information while preserving informed choice."
+      }
+    },
+    {
+      "id": "spx101-w11-practice-018",
+      "version": 1,
+      "course": "SPX101",
+      "week": 11,
+      "topic": "Framing",
+      "learningOutcome": "Apply framing to the course content.",
+      "stem": "How might a practitioner frame an activity programme for someone who values independence?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Promise that signing up prevents all loss of independence"
+        },
+        {
+          "id": "b",
+          "text": "Link feasible movement to the daily activities the participant wants to keep doing"
+        },
+        {
+          "id": "c",
+          "text": "Use only elite outcome targets unrelated to the person"
+        },
+        {
+          "id": "d",
+          "text": "Represent the programme as a test of personal worth"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Framing can make relevance clear without exaggerating benefit or applying pressure.",
+      "sourceRef": "SPX101 Week 11 tutor knowledge base",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Framing can make relevance clear without exaggerating benefit or applying pressure.",
+        "c": "That would leave part of the question unanswered. Framing can make relevance clear without exaggerating benefit or applying pressure.",
+        "d": "Check which response addresses the situation described. Framing can make relevance clear without exaggerating benefit or applying pressure."
+      }
+    },
+    {
+      "id": "spx101-w11-practice-019",
+      "version": 1,
+      "course": "SPX101",
+      "week": 11,
+      "topic": "Social norms",
+      "learningOutcome": "Apply social norms to the course content.",
+      "stem": "A campaign wants to mention what peers usually do. Which check matters before using the claim?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Make sure the description is accurate and consider what behaviour it may normalise"
+        },
+        {
+          "id": "b",
+          "text": "Use the largest number available regardless of the source"
+        },
+        {
+          "id": "c",
+          "text": "Assume every norm message has the same impact"
+        },
+        {
+          "id": "d",
+          "text": "Avoid sharing when or where to participate"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Norms communicate perceived common behaviour and can influence different groups in different ways.",
+      "sourceRef": "SPX101 Week 11 tutor knowledge base",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "Check which response addresses the situation described. Norms communicate perceived common behaviour and can influence different groups in different ways.",
+        "c": "That conclusion is too broad for the evidence given. Norms communicate perceived common behaviour and can influence different groups in different ways.",
+        "d": "Check which response addresses the situation described. Norms communicate perceived common behaviour and can influence different groups in different ways."
+      }
+    },
+    {
+      "id": "spx101-w11-practice-020",
+      "version": 1,
+      "course": "SPX101",
+      "week": 11,
+      "topic": "Professional boundaries",
+      "learningOutcome": "Apply professional boundaries to the course content.",
+      "stem": "An athlete asks a coach to provide a mental health diagnosis. What action fits the role?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Decide the diagnosis from how they played one match"
+        },
+        {
+          "id": "b",
+          "text": "Dismiss the concern if they are still practising"
+        },
+        {
+          "id": "c",
+          "text": "Share the conversation with the whole team to gather opinions"
+        },
+        {
+          "id": "d",
+          "text": "Listen and connect them with an appropriate qualified professional"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Coaches can help people seek qualified support within privacy and scope boundaries.",
+      "sourceRef": "SPX101 Week 11 tutor knowledge base",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "The information in the case supports a limited decision. Coaches can help people seek qualified support within privacy and scope boundaries.",
+        "b": "Check which response addresses the situation described. Coaches can help people seek qualified support within privacy and scope boundaries.",
+        "c": "Check which response addresses the situation described. Coaches can help people seek qualified support within privacy and scope boundaries."
+      }
+    }
+  ]
+}

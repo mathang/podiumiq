@@ -1,0 +1,791 @@
+{
+  "packId": "spx101-w03-coaching-science",
+  "packVersion": 1,
+  "title": "SPX101 Week 3: Coaching science",
+  "course": "SPX101",
+  "description": "20 original formative questions on coaching approaches, constraints, representative practice, coaching technology, practice design. Based on published SPX101 teaching pages.",
+  "approvedBy": "CourtIQ source check (AI-authored practice)",
+  "approvedAtIso": "2026-11-30T00:00:00Z",
+  "questions": [
+    {
+      "id": "spx101-w03-court-001",
+      "version": 1,
+      "course": "SPX101",
+      "week": 3,
+      "topic": "Coaching approaches",
+      "learningOutcome": "Choose an approach that fits the learner, task and safety requirements.",
+      "stem": "A novice is about to use an unfamiliar machine with a safety catch. Which coaching action best fits this first attempt?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Let the learner discover the catch during a heavy set"
+        },
+        {
+          "id": "b",
+          "text": "Add a time limit before explaining the catch"
+        },
+        {
+          "id": "c",
+          "text": "Demonstrate the safety procedure and check understanding"
+        },
+        {
+          "id": "d",
+          "text": "Score only how quickly the learner begins"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "A clear instruction is efficient when an error has immediate safety consequences.",
+      "optionFeedback": {
+        "a": "Unsafe trial and error is unnecessary for a safety procedure.",
+        "b": "Pressure makes little sense before the safety procedure is understood.",
+        "d": "Speed does not demonstrate safe operation."
+      },
+      "sourceRef": "[CANVAS-W03-P434] 3.1 Pre-recorded Learning Material",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w03-court-002",
+      "version": 1,
+      "course": "SPX101",
+      "week": 3,
+      "topic": "Coaching approaches",
+      "learningOutcome": "Choose an approach that fits the learner, task and safety requirements.",
+      "stem": "A coach demonstrates one passing technique, asks for ten identical repetitions and corrects deviations. Which approach is most evident?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Constraints-led exploration"
+        },
+        {
+          "id": "b",
+          "text": "Representative decision practice"
+        },
+        {
+          "id": "c",
+          "text": "Athlete-led goal setting"
+        },
+        {
+          "id": "d",
+          "text": "Prescriptive coaching"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "The coach supplies a movement model and directs practice towards it.",
+      "optionFeedback": {
+        "a": "The learner is following a specified model rather than exploring solutions to a game problem.",
+        "b": "No changing game information or decision is described.",
+        "c": "The description gives the coach control of the model and task."
+      },
+      "sourceRef": "[CANVAS-W03-P434] 3.1 Pre-recorded Learning Material",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w03-court-003",
+      "version": 1,
+      "course": "SPX101",
+      "week": 3,
+      "topic": "Coaching approaches",
+      "learningOutcome": "Choose an approach that fits the learner, task and safety requirements.",
+      "stem": "A clinical exercise professional helps a person learn a daily movement within an agreed clinical plan. Which action is an example of coaching?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Limit coaching to people preparing for competition"
+        },
+        {
+          "id": "b",
+          "text": "Use the sport version of the task at the same dose"
+        },
+        {
+          "id": "c",
+          "text": "Adjust the task difficulty and give feedback on attempts"
+        },
+        {
+          "id": "d",
+          "text": "Score the movement by speed alone in every session"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Coaching can build movement skill and confidence in a clinical setting as well as in sport.",
+      "optionFeedback": {
+        "a": "A competitive goal is unnecessary for skill learning.",
+        "b": "Goals, risks and starting abilities differ between settings.",
+        "d": "The appropriate outcome depends on the person's functional goal."
+      },
+      "sourceRef": "[CANVAS-W03-P434] 3.1 Pre-recorded Learning Material",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w03-court-004",
+      "version": 1,
+      "course": "SPX101",
+      "week": 3,
+      "topic": "Constraints",
+      "learningOutcome": "Distinguish task, environmental and individual constraints.",
+      "stem": "A coach awards two points for a basket after a pass to an open teammate. Which constraint changed?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Individual constraint"
+        },
+        {
+          "id": "b",
+          "text": "Task constraint"
+        },
+        {
+          "id": "c",
+          "text": "Weather constraint"
+        },
+        {
+          "id": "d",
+          "text": "Physical surface constraint"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "The scoring rule changes which actions the game rewards.",
+      "optionFeedback": {
+        "a": "The change is in the rules rather than a player's characteristics.",
+        "c": "The weather has not changed in this example.",
+        "d": "The playing surface is the same under both scoring rules."
+      },
+      "sourceRef": "[CANVAS-W03-P434] 3.1 Pre-recorded Learning Material",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w03-court-005",
+      "version": 1,
+      "course": "SPX101",
+      "week": 3,
+      "topic": "Constraints",
+      "learningOutcome": "Distinguish task, environmental and individual constraints.",
+      "stem": "Two players attempt the same rebound under identical rules. One has a greater standing reach. Which constraint differs?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Individual constraint"
+        },
+        {
+          "id": "b",
+          "text": "Task constraint"
+        },
+        {
+          "id": "c",
+          "text": "Environmental constraint"
+        },
+        {
+          "id": "d",
+          "text": "Scoring constraint"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Standing reach is a characteristic of the performer that affects available actions.",
+      "optionFeedback": {
+        "b": "The rules and target are the same for both performers.",
+        "c": "Both players are acting in the same setting.",
+        "d": "No scoring rule changed between players."
+      },
+      "sourceRef": "[CANVAS-W03-P434] 3.1 Pre-recorded Learning Material",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w03-court-006",
+      "version": 1,
+      "course": "SPX101",
+      "week": 3,
+      "topic": "Constraints",
+      "learningOutcome": "Distinguish task, environmental and individual constraints.",
+      "stem": "A crosswind makes a previously easy pass drift off target. Which type of constraint changed?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Individual constraint"
+        },
+        {
+          "id": "b",
+          "text": "Task rule"
+        },
+        {
+          "id": "c",
+          "text": "Environmental constraint"
+        },
+        {
+          "id": "d",
+          "text": "Practice goal"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "The wind alters the background conditions in which the pass is made.",
+      "optionFeedback": {
+        "a": "No change to the passer's characteristics is described.",
+        "b": "The permitted actions and scoring rules have not changed.",
+        "d": "The goal can stay the same despite the new wind."
+      },
+      "sourceRef": "[CANVAS-W03-P434] 3.1 Pre-recorded Learning Material",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w03-court-007",
+      "version": 1,
+      "course": "SPX101",
+      "week": 3,
+      "topic": "Constraints",
+      "learningOutcome": "Distinguish task, environmental and individual constraints.",
+      "stem": "A coach wants players to look for passing options earlier. Which single change most directly encourages that behaviour?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Limit how long each attacker may hold the ball"
+        },
+        {
+          "id": "b",
+          "text": "Give extra points for long possessions"
+        },
+        {
+          "id": "c",
+          "text": "Remove teammates from the practice"
+        },
+        {
+          "id": "d",
+          "text": "Give points only for individual dribbles"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "A possession-time rule makes finding a passing option sooner more valuable.",
+      "optionFeedback": {
+        "b": "Rewarding longer holds can work against the target behaviour.",
+        "c": "Removing passing options also removes the decision to pass.",
+        "d": "That rule rewards keeping possession rather than finding teammates."
+      },
+      "sourceRef": "[CANVAS-W03-P434] 3.1 Pre-recorded Learning Material",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w03-court-008",
+      "version": 1,
+      "course": "SPX101",
+      "week": 3,
+      "topic": "Representative practice",
+      "learningOutcome": "Design practice that preserves relevant perception and decisions.",
+      "stem": "A defender changes position just before a pass. Which practice keeps perception and action linked?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pass to a fixed cone regardless of the defender"
+        },
+        {
+          "id": "b",
+          "text": "Name three passing lanes after practice only"
+        },
+        {
+          "id": "c",
+          "text": "Follow a recorded whistle pattern with no defender"
+        },
+        {
+          "id": "d",
+          "text": "Read the defender and choose an available passing lane"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "The player's action is selected using information from the defender in that moment.",
+      "optionFeedback": {
+        "a": "The decision no longer depends on the defender's position.",
+        "b": "Describing lanes after practice does not couple the read to the pass.",
+        "c": "A whistle sequence does not supply the relevant defensive information."
+      },
+      "sourceRef": "[CANVAS-W03-P435] 3.2 Knowledge Interactive",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w03-court-009",
+      "version": 1,
+      "course": "SPX101",
+      "week": 3,
+      "topic": "Representative practice",
+      "learningOutcome": "Design practice that preserves relevant perception and decisions.",
+      "stem": "A player scores with different footwork when defenders approach from different angles. Which observation best supports adaptable skill?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Every successful attempt uses identical joint angles"
+        },
+        {
+          "id": "b",
+          "text": "The solutions remain effective under changing defensive pressure"
+        },
+        {
+          "id": "c",
+          "text": "The player repeats the coach's words exactly"
+        },
+        {
+          "id": "d",
+          "text": "The player is fastest when no decision is required"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Functional variation can help the learner solve the same game problem across different conditions.",
+      "optionFeedback": {
+        "a": "A fixed pattern may not adapt to different defensive approaches.",
+        "c": "Verbal recall does not demonstrate adaptation during play.",
+        "d": "Speed in a fixed drill does not establish performance under changing pressure."
+      },
+      "sourceRef": "[CANVAS-W03-P435] 3.2 Knowledge Interactive",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w03-court-010",
+      "version": 1,
+      "course": "SPX101",
+      "week": 3,
+      "topic": "Representative practice",
+      "learningOutcome": "Design practice that preserves relevant perception and decisions.",
+      "stem": "A tall player can pass over a defender while a shorter teammate chooses a bounce pass. What is an affordance in this example?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A universal instruction for all players to pass high"
+        },
+        {
+          "id": "b",
+          "text": "The written definition of a legal pass"
+        },
+        {
+          "id": "c",
+          "text": "The defender's height measured in isolation"
+        },
+        {
+          "id": "d",
+          "text": "A passing opportunity available to a particular player in that situation"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Available actions depend on the relationship between the person and the environment.",
+      "optionFeedback": {
+        "a": "The same opportunity may not be available to every player.",
+        "b": "Rules constrain play but do not by themselves describe the opportunities a player perceives.",
+        "c": "A single height value omits the relationship to the passer and available lanes."
+      },
+      "sourceRef": "[CANVAS-W03-P435] 3.2 Knowledge Interactive",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w03-court-011",
+      "version": 1,
+      "course": "SPX101",
+      "week": 3,
+      "topic": "Coaching technology",
+      "learningOutcome": "Match a measure to a coaching decision.",
+      "stem": "A coach wants to know whether an athlete slowed the bar midway through a lift. Which measurement best matches that question?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Average heart rate across the entire session"
+        },
+        {
+          "id": "b",
+          "text": "Bar displacement over time from a string potentiometer"
+        },
+        {
+          "id": "c",
+          "text": "Total distance covered from a GPS watch"
+        },
+        {
+          "id": "d",
+          "text": "Peak EMG from one muscle only"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "A displacement trace can yield bar velocity over the relevant phase of the lift.",
+      "optionFeedback": {
+        "a": "A session average does not identify bar speed at a specific phase.",
+        "c": "Whole-body field movement is different from the bar's within-lift path.",
+        "d": "Muscle excitation does not directly specify bar speed."
+      },
+      "sourceRef": "[CANVAS-W03-P434] 3.1 Pre-recorded Learning Material",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w03-court-012",
+      "version": 1,
+      "course": "SPX101",
+      "week": 3,
+      "topic": "Coaching technology",
+      "learningOutcome": "Match a measure to a coaching decision.",
+      "stem": "A coach wants to compare the timing of muscle excitation during two techniques. Which tool addresses that question most directly?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A GPS receiver"
+        },
+        {
+          "id": "b",
+          "text": "A force platform"
+        },
+        {
+          "id": "c",
+          "text": "Surface electromyography"
+        },
+        {
+          "id": "d",
+          "text": "A heart-rate strap"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "EMG records electrical activity associated with muscle excitation over time.",
+      "optionFeedback": {
+        "a": "GPS measures movement through space rather than muscle excitation.",
+        "b": "A platform measures external force at contact rather than the muscle's electrical signal.",
+        "d": "A cardiac rhythm signal cannot identify excitation timing in the target skeletal muscle."
+      },
+      "sourceRef": "[CANVAS-W03-P434] 3.1 Pre-recorded Learning Material",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w03-court-013",
+      "version": 1,
+      "course": "SPX101",
+      "week": 3,
+      "topic": "Coaching technology",
+      "learningOutcome": "Match a measure to a coaching decision.",
+      "stem": "A team dashboard displays many new metrics. Which question should the coach ask first?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Which coaching decision could change if this measure changed?"
+        },
+        {
+          "id": "b",
+          "text": "Which metric has the most decimal places?"
+        },
+        {
+          "id": "c",
+          "text": "Which plot is most visually dramatic?"
+        },
+        {
+          "id": "d",
+          "text": "Which metric needs the most expensive sensor?"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "A measurement is useful when it is trustworthy, relevant and actionable for a defined decision.",
+      "optionFeedback": {
+        "b": "Extra digits do not establish relevance or accuracy.",
+        "c": "Appearance does not identify a decision the coach can improve.",
+        "d": "Equipment cost does not establish usefulness for the task."
+      },
+      "sourceRef": "[CANVAS-W03-P434] 3.1 Pre-recorded Learning Material",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w03-court-014",
+      "version": 1,
+      "course": "SPX101",
+      "week": 3,
+      "topic": "Practice design",
+      "learningOutcome": "Evaluate the effect of a change to a practice game.",
+      "stem": "A coach narrows the playing area to encourage forward passes. What is the most informative observation during the trial?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Whether the markers look evenly spaced"
+        },
+        {
+          "id": "b",
+          "text": "Whether players actually recognise and use forward lanes more often"
+        },
+        {
+          "id": "c",
+          "text": "Whether the coach predicted the result confidently"
+        },
+        {
+          "id": "d",
+          "text": "Whether a player can repeat the rule afterwards"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Observe the intended behaviour to see whether the change produces the desired learning opportunities.",
+      "optionFeedback": {
+        "a": "Marker spacing verifies setup but cannot show the behavioural effect.",
+        "c": "Prediction is a hypothesis to test against observed play.",
+        "d": "Rule recall alone does not establish a change in decisions."
+      },
+      "sourceRef": "[CANVAS-W03-P439] 3.4 Workshop Activities",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w03-court-015",
+      "version": 1,
+      "course": "SPX101",
+      "week": 3,
+      "topic": "Representative practice",
+      "learningOutcome": "Design practice that preserves relevant perception and decisions.",
+      "stem": "A player completes a memorised drill smoothly but struggles against a moving opponent. What is the most targeted next practice?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Repeat the identical sequence for more repetitions"
+        },
+        {
+          "id": "b",
+          "text": "Give the action sequence immediately before every repetition"
+        },
+        {
+          "id": "c",
+          "text": "Add a defender whose movements determine the available options"
+        },
+        {
+          "id": "d",
+          "text": "Time only the first movement in isolation"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Representative practice restores the information and decisions that were missing from the fixed drill.",
+      "optionFeedback": {
+        "a": "More practice of the same sequence still omits the defensive read.",
+        "b": "Prescribing the answer removes the player's independent decision.",
+        "d": "This measures execution speed while leaving the decision problem out."
+      },
+      "sourceRef": "[CANVAS-W03-P435] 3.2 Knowledge Interactive",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w03-court-016",
+      "version": 1,
+      "course": "SPX101",
+      "week": 3,
+      "topic": "Constraints",
+      "learningOutcome": "Distinguish task, environmental and individual constraints.",
+      "stem": "A learner becomes fatigued midway through an otherwise unchanged practice. Why might their preferred solution change?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A change in an individual constraint can alter the actions available"
+        },
+        {
+          "id": "b",
+          "text": "The scoring system has changed automatically"
+        },
+        {
+          "id": "c",
+          "text": "The playing surface must have changed"
+        },
+        {
+          "id": "d",
+          "text": "The learner has necessarily forgotten the correct movement"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Fatigue can change speed, strength, attention and the actions the learner can use successfully.",
+      "optionFeedback": {
+        "b": "The scenario explicitly keeps the rules the same.",
+        "c": "Fatigue can affect action even on the same surface.",
+        "d": "A different solution may be an adaptation to current capacity."
+      },
+      "sourceRef": "[CANVAS-W03-P434] 3.1 Pre-recorded Learning Material",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w03-court-017",
+      "version": 1,
+      "course": "SPX101",
+      "week": 3,
+      "topic": "Coaching technology",
+      "learningOutcome": "Match a measure to a coaching decision.",
+      "stem": "Two players cover the same GPS distance but report different effort. Which coaching interpretation is strongest?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The players experienced identical physiological strain"
+        },
+        {
+          "id": "b",
+          "text": "The report of effort must be wrong in one player"
+        },
+        {
+          "id": "c",
+          "text": "GPS distance can replace every internal-load measure"
+        },
+        {
+          "id": "d",
+          "text": "The external distance is similar while each player's internal response may differ"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "GPS describes movement. Perceived effort and physiological responses add different information.",
+      "optionFeedback": {
+        "a": "Equal distance does not establish equal internal load.",
+        "b": "Different players can respond differently to the same external work.",
+        "c": "Distance cannot directly measure how the work affected each player."
+      },
+      "sourceRef": "[CANVAS-W03-P434] 3.1 Pre-recorded Learning Material",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w03-court-018",
+      "version": 1,
+      "course": "SPX101",
+      "week": 3,
+      "topic": "Practice design",
+      "learningOutcome": "Evaluate the effect of a change to a practice game.",
+      "stem": "A new scoring rule appears to help beginners find space. Which later observation best tests transfer?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Count how often players repeat the rule verbatim"
+        },
+        {
+          "id": "b",
+          "text": "Check whether players still find space when ordinary scoring returns"
+        },
+        {
+          "id": "c",
+          "text": "Keep the same scoring bonus indefinitely and observe it only there"
+        },
+        {
+          "id": "d",
+          "text": "Ask the coach which version seemed more fun"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Transfer asks whether the behaviour persists under the performance conditions the practice is intended to serve.",
+      "optionFeedback": {
+        "a": "Rule recall alone does not test the sporting decision.",
+        "c": "The bonus could scaffold behaviour that disappears when withdrawn.",
+        "d": "Enjoyment can matter without showing transfer of the specific behaviour."
+      },
+      "sourceRef": "[CANVAS-W03-P439] 3.4 Workshop Activities",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w03-court-019",
+      "version": 1,
+      "course": "SPX101",
+      "week": 3,
+      "topic": "Coaching approaches",
+      "learningOutcome": "Choose an approach that fits the learner, task and safety requirements.",
+      "stem": "A group of novices struggles when several new rules and distractions are introduced at once. What is the most informative adjustment?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Add more rules until performance improves"
+        },
+        {
+          "id": "b",
+          "text": "Remove every decision for the rest of training"
+        },
+        {
+          "id": "c",
+          "text": "Prescribe one identical solution for every later game situation"
+        },
+        {
+          "id": "d",
+          "text": "Simplify the challenge while keeping the key decision in play"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Adjusting task demands can help learners explore the target decision at a manageable level.",
+      "optionFeedback": {
+        "a": "More simultaneous demands may obscure the learning target.",
+        "b": "That would also remove the decision-making goal.",
+        "c": "Changing games require learners to adapt to different information."
+      },
+      "sourceRef": "[CANVAS-W03-P434] 3.1 Pre-recorded Learning Material",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w03-court-020",
+      "version": 1,
+      "course": "SPX101",
+      "week": 3,
+      "topic": "Representative practice",
+      "learningOutcome": "Design practice that preserves relevant perception and decisions.",
+      "stem": "A coach wants to improve decisions in a pressured game. Which choice is the most representative manipulation?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Use realistic opponents with a time limit linked to the game goal"
+        },
+        {
+          "id": "b",
+          "text": "Add loud noise to a seated spelling test"
+        },
+        {
+          "id": "c",
+          "text": "Practice a fixed response selected before opponents move"
+        },
+        {
+          "id": "d",
+          "text": "Score only a player's fastest isolated sprint"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Pressure is most relevant when it preserves the information and responses the athlete needs in competition.",
+      "optionFeedback": {
+        "b": "Difficulty alone does not reproduce the sporting information or actions.",
+        "c": "The player cannot adapt the action to the opponent's information.",
+        "d": "Sprint time alone does not assess decisions in changing play."
+      },
+      "sourceRef": "[CANVAS-W03-P435] 3.2 Knowledge Interactive",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    }
+  ]
+}

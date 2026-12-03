@@ -1,0 +1,791 @@
+{
+  "packId": "spx101-w12-careers",
+  "course": "SPX101",
+  "packVersion": 2,
+  "title": "SPX101 Week 12: Careers & Thinking Ahead",
+  "description": "20 original formative practice questions based on the published SPX101 teaching material.",
+  "approvedBy": "CourtIQ source check (AI-authored practice)",
+  "approvedAtIso": "2026-12-01T00:00:00.000Z",
+  "questions": [
+    {
+      "id": "spx101-w12-integration-case",
+      "version": 1,
+      "course": "SPX101",
+      "week": 12,
+      "topic": "Career reflection",
+      "learningOutcome": "Use evidence of skills to select a next step",
+      "stem": "A student is exploring sport science placements. Which next step gives a supervisor the clearest evidence of their current skills?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Share a brief de-identified example of analysis and explain their role"
+        },
+        {
+          "id": "b",
+          "text": "List a preferred job title with no example"
+        },
+        {
+          "id": "c",
+          "text": "Promise to undertake every role in the service"
+        },
+        {
+          "id": "d",
+          "text": "Report only how many sport science posts they follow"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "A concrete example gives the supervisor a basis for feedback and matching placement tasks.",
+      "optionFeedback": {
+        "b": "A job title does not demonstrate a skill.",
+        "c": "A broad promise does not show current competence.",
+        "d": "Following posts offers little evidence of applied analysis."
+      },
+      "sourceRef": "[CANVAS-W12-P423] Careers & Thinking Ahead",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w12-applied-01",
+      "version": 1,
+      "course": "SPX101",
+      "week": 12,
+      "topic": "Career exploration",
+      "learningOutcome": "Apply career exploration to a practical scenario.",
+      "stem": "A student enjoys both supporting community exercise and analysing team performance. Which early step keeps both paths open while gathering evidence?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Arrange short conversations with practitioners in both settings and reflect on the work involved"
+        },
+        {
+          "id": "b",
+          "text": "Choose the path with the most impressive title immediately"
+        },
+        {
+          "id": "c",
+          "text": "Assume one positive class means only one career is possible"
+        },
+        {
+          "id": "d",
+          "text": "Wait for a perfect job description to appear before asking questions"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Exploring contrasting settings helps the student compare actual tasks with their interests.",
+      "optionFeedback": {
+        "b": "A title alone gives little information about daily work.",
+        "c": "An enjoyable class is evidence of interest rather than a binding decision.",
+        "d": "Small exploratory actions can generate information now."
+      },
+      "sourceRef": "[CANVAS-W12-P422] Careers & Thinking Ahead",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w12-applied-02",
+      "version": 1,
+      "course": "SPX101",
+      "week": 12,
+      "topic": "Pathways",
+      "learningOutcome": "Apply pathways to a practical scenario.",
+      "stem": "A student wants a career involving clinical exercise management of people with chronic conditions. What should they investigate first?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Whether any role with exercise in the title has the same scope"
+        },
+        {
+          "id": "b",
+          "text": "The relevant accredited exercise physiology pathway and its entry requirements"
+        },
+        {
+          "id": "c",
+          "text": "Whether owning gym equipment confers a clinical credential"
+        },
+        {
+          "id": "d",
+          "text": "Whether playing elite sport automatically qualifies them to prescribe clinically"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "The intended scope should guide the student's research into qualifications, accreditation and supervised experience.",
+      "optionFeedback": {
+        "a": "Roles can differ substantially in competence and scope.",
+        "c": "Ownership does not establish professional qualifications.",
+        "d": "Sport participation does not replace education and accreditation."
+      },
+      "sourceRef": "[CANVAS-W12-P421] Careers & Thinking Ahead",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w12-applied-03",
+      "version": 1,
+      "course": "SPX101",
+      "week": 12,
+      "topic": "Career evidence",
+      "learningOutcome": "Apply career evidence to a practical scenario.",
+      "stem": "Which account best demonstrates how a student used feedback to improve a practical skill?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A list of workshops attended with no example"
+        },
+        {
+          "id": "b",
+          "text": "A statement that feedback is unnecessary once a test is passed"
+        },
+        {
+          "id": "c",
+          "text": "A specific description of a testing error, the correction and what the next observed attempt showed"
+        },
+        {
+          "id": "d",
+          "text": "A claim that they are always accurate"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "A specific before-and-after example shows reflection and the ability to act on feedback.",
+      "optionFeedback": {
+        "a": "Attendance alone does not show how feedback changed performance.",
+        "b": "Feedback can support continued professional development.",
+        "d": "A broad claim gives no evidence of change."
+      },
+      "sourceRef": "[CANVAS-W12-P424] Careers & Thinking Ahead",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w12-applied-04",
+      "version": 1,
+      "course": "SPX101",
+      "week": 12,
+      "topic": "Professional reputation",
+      "learningOutcome": "Apply professional reputation to a practical scenario.",
+      "stem": "Two students attend the same placement. Which behaviour best builds a reputation a supervisor can describe with evidence?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Claim sole ownership of the team's outputs"
+        },
+        {
+          "id": "b",
+          "text": "Disclose client details to prove involvement"
+        },
+        {
+          "id": "c",
+          "text": "Contact the supervisor only when a reference is urgently needed"
+        },
+        {
+          "id": "d",
+          "text": "Prepare for assigned tasks, follow through and ask for feedback on completed work"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "A reputation develops through observable, reliable conduct over time.",
+      "optionFeedback": {
+        "a": "Misrepresenting contributions damages credibility.",
+        "b": "Professional examples must respect confidentiality.",
+        "c": "That offers little opportunity to observe consistent practice."
+      },
+      "sourceRef": "[CANVAS-W12-P422] Careers & Thinking Ahead",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w12-applied-05",
+      "version": 1,
+      "course": "SPX101",
+      "week": 12,
+      "topic": "Serendipity",
+      "learningOutcome": "Apply serendipity to a practical scenario.",
+      "stem": "A chance conversation alerts a student to a research volunteer opportunity. What turns that chance event into a practical career step?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Follow up appropriately and check what the role involves and whether it fits"
+        },
+        {
+          "id": "b",
+          "text": "Assume meeting someone guarantees a position"
+        },
+        {
+          "id": "c",
+          "text": "Accept without asking about duties or supervision"
+        },
+        {
+          "id": "d",
+          "text": "Ignore opportunities outside the student's original job list"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Unexpected opportunities are more useful when a student follows them up thoughtfully.",
+      "optionFeedback": {
+        "b": "An introduction is an opportunity rather than a guarantee.",
+        "c": "Informed decisions require understanding expectations.",
+        "d": "Exploration can reveal related pathways worth assessing."
+      },
+      "sourceRef": "[CANVAS-W12-P422] Careers & Thinking Ahead",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w12-applied-06",
+      "version": 1,
+      "course": "SPX101",
+      "week": 12,
+      "topic": "Research careers",
+      "learningOutcome": "Apply research careers to a practical scenario.",
+      "stem": "A student particularly enjoys forming questions, analysing data and evaluating what a result supports. Which exploratory activity best tests that interest?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Assume an interest in analysis removes the need to learn methods"
+        },
+        {
+          "id": "b",
+          "text": "Ask about a supervised research project with defined tasks and feedback"
+        },
+        {
+          "id": "c",
+          "text": "Choose any role with a sports logo"
+        },
+        {
+          "id": "d",
+          "text": "Conclude research is open only to elite performers"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "A supervised project helps the student sample research tasks and identify further development needs.",
+      "optionFeedback": {
+        "a": "Research competence still requires methodological skills.",
+        "c": "Branding does not show whether a role involves research.",
+        "d": "Research work is based on appropriate training and methods."
+      },
+      "sourceRef": "[CANVAS-W12-P421] Careers & Thinking Ahead",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w12-applied-07",
+      "version": 1,
+      "course": "SPX101",
+      "week": 12,
+      "topic": "Networking",
+      "learningOutcome": "Apply networking to a practical scenario.",
+      "stem": "At a career event a student has time for one question. Which question is most likely to reveal what an unfamiliar role actually involves?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Is your entire profession identical to this one job?"
+        },
+        {
+          "id": "b",
+          "text": "Will the job title alone explain every entry requirement?"
+        },
+        {
+          "id": "c",
+          "text": "What tasks take most of a typical week and what skills do you use for them?"
+        },
+        {
+          "id": "d",
+          "text": "Can you guarantee I will get your job?"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Asking about routine tasks and required skills provides concrete information for comparing pathways.",
+      "optionFeedback": {
+        "a": "One practitioner can describe their experience but cannot represent every role.",
+        "b": "Requirements need to be checked for the specific role and pathway.",
+        "d": "A guarantee gives little insight into the role and is unlikely to be possible."
+      },
+      "sourceRef": "[CANVAS-W12-P423] Careers & Thinking Ahead",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w12-applied-08",
+      "version": 1,
+      "course": "SPX101",
+      "week": 12,
+      "topic": "Development planning",
+      "learningOutcome": "Apply development planning to a practical scenario.",
+      "stem": "A student wants to improve their skills in explaining test results. Which plan gives them the clearest way to check progress?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Write down that communication is important and take no further action"
+        },
+        {
+          "id": "b",
+          "text": "Wait until graduation to receive feedback"
+        },
+        {
+          "id": "c",
+          "text": "Measure success only by the number of contacts in their phone"
+        },
+        {
+          "id": "d",
+          "text": "Practise one explanation with a peer, obtain specific feedback and repeat it next week"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "A specific task, feedback and a planned repeat connect a career goal to observable improvement.",
+      "optionFeedback": {
+        "a": "A value statement does not create practice or evidence.",
+        "b": "Delayed feedback limits opportunities to refine the skill.",
+        "c": "That count does not assess explanations of test results."
+      },
+      "sourceRef": "[CANVAS-W12-P424] Careers & Thinking Ahead",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w12-practice-010",
+      "version": 1,
+      "course": "SPX101",
+      "week": 12,
+      "topic": "Professional paths",
+      "learningOutcome": "Apply professional paths to the course content.",
+      "stem": "A fictional student wants to support general exercise and fitness in community settings. Which professional pathway should they consider?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Accredited Exercise Scientist within their scope"
+        },
+        {
+          "id": "b",
+          "text": "Clinical exercise physiology solely because the word exercise is used"
+        },
+        {
+          "id": "c",
+          "text": "A laboratory role unrelated to their goals as the only option"
+        },
+        {
+          "id": "d",
+          "text": "Any accreditation treated as proof of the same professional scope"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Exploring role responsibilities and scope helps connect an interest to training and practice options.",
+      "sourceRef": "SPX101 Week 12 tutor knowledge base",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "That would leave part of the question unanswered. Exploring role responsibilities and scope helps connect an interest to training and practice options.",
+        "c": "That would leave part of the question unanswered. Exploring role responsibilities and scope helps connect an interest to training and practice options.",
+        "d": "Check which response addresses the situation described. Exploring role responsibilities and scope helps connect an interest to training and practice options."
+      }
+    },
+    {
+      "id": "spx101-w12-practice-011",
+      "version": 1,
+      "course": "SPX101",
+      "week": 12,
+      "topic": "Professional paths",
+      "learningOutcome": "Apply professional paths to the course content.",
+      "stem": "A student is drawn to measurement and evidence generation. Which opportunity would let them test that interest?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Choose a qualification without looking at what its work involves"
+        },
+        {
+          "id": "b",
+          "text": "Treat headline popularity as a research skill"
+        },
+        {
+          "id": "c",
+          "text": "Decide that research never involves collaboration"
+        },
+        {
+          "id": "d",
+          "text": "Assist with an appropriately supervised project and a defined task"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "A supervised project can show how questions, data and interpretation fit the work.",
+      "sourceRef": "SPX101 Week 12 tutor knowledge base",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. A supervised project can show how questions, data and interpretation fit the work.",
+        "b": "Check which response addresses the situation described. A supervised project can show how questions, data and interpretation fit the work.",
+        "c": "That conclusion is too broad for the evidence given. A supervised project can show how questions, data and interpretation fit the work."
+      }
+    },
+    {
+      "id": "spx101-w12-practice-012",
+      "version": 1,
+      "course": "SPX101",
+      "week": 12,
+      "topic": "Placement",
+      "learningOutcome": "Apply placement to the course content.",
+      "stem": "Before accepting a placement in a new setting, what information should a student seek?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Only how prominent the organisation's logo is"
+        },
+        {
+          "id": "b",
+          "text": "A promise that no feedback will be required"
+        },
+        {
+          "id": "c",
+          "text": "Expected duties, supervision and opportunities for relevant learning"
+        },
+        {
+          "id": "d",
+          "text": "Whether the placement will guarantee a permanent job"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Workplace learning depends on what the student will practise, the support available and relevance to their goals.",
+      "sourceRef": "SPX101 Week 12 tutor knowledge base",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That would leave part of the question unanswered. Workplace learning depends on what the student will practise, the support available and relevance to their goals.",
+        "b": "Check which response addresses the situation described. Workplace learning depends on what the student will practise, the support available and relevance to their goals.",
+        "d": "That conclusion is too broad for the evidence given. Workplace learning depends on what the student will practise, the support available and relevance to their goals."
+      }
+    },
+    {
+      "id": "spx101-w12-practice-013",
+      "version": 1,
+      "course": "SPX101",
+      "week": 12,
+      "topic": "Professional identity",
+      "learningOutcome": "Apply professional identity to the course content.",
+      "stem": "A placement supervisor asks why a student chose an exercise-testing role. Which answer best shows developing professional identity?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Say every role in sport and health is identical"
+        },
+        {
+          "id": "b",
+          "text": "Connect their values, strengths and learning goals to specific responsibilities"
+        },
+        {
+          "id": "c",
+          "text": "Only name the title they want on their profile"
+        },
+        {
+          "id": "d",
+          "text": "Offer no examples because skill development is unrelated to identity"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Professional identity includes how a person understands their role, responsibilities and development.",
+      "sourceRef": "SPX101 Week 12 tutor knowledge base",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That conclusion is too broad for the evidence given. Professional identity includes how a person understands their role, responsibilities and development.",
+        "c": "That would leave part of the question unanswered. Professional identity includes how a person understands their role, responsibilities and development.",
+        "d": "Check which response addresses the situation described. Professional identity includes how a person understands their role, responsibilities and development."
+      }
+    },
+    {
+      "id": "spx101-w12-practice-014",
+      "version": 1,
+      "course": "SPX101",
+      "week": 12,
+      "topic": "Feedback",
+      "learningOutcome": "Apply feedback to the course content.",
+      "stem": "A supervisor offers constructive feedback on trial instructions. Which follow-up helps convert it into evidence of learning?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Describe the feedback without attempting any change"
+        },
+        {
+          "id": "b",
+          "text": "Revise the instructions, practise the change and collect specific feedback on the next effort"
+        },
+        {
+          "id": "c",
+          "text": "Undertake a different task so the original skill is never rechecked"
+        },
+        {
+          "id": "d",
+          "text": "Claim competence on the basis of hearing the comment alone"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Using feedback involves trying an adjustment and observing what changes in performance.",
+      "sourceRef": "SPX101 Week 12 tutor knowledge base",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Using feedback involves trying an adjustment and observing what changes in performance.",
+        "c": "That conclusion is too broad for the evidence given. Using feedback involves trying an adjustment and observing what changes in performance.",
+        "d": "That would leave part of the question unanswered. Using feedback involves trying an adjustment and observing what changes in performance."
+      }
+    },
+    {
+      "id": "spx101-w12-practice-015",
+      "version": 1,
+      "course": "SPX101",
+      "week": 12,
+      "topic": "Transferable skills",
+      "learningOutcome": "Apply transferable skills to the course content.",
+      "stem": "Which example shows transferable evidence from a practical class?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Explain how you standardised a protocol and communicated a result to support reliable work"
+        },
+        {
+          "id": "b",
+          "text": "Report only the length of the class"
+        },
+        {
+          "id": "c",
+          "text": "Assume a class result grants every accreditation"
+        },
+        {
+          "id": "d",
+          "text": "List equipment names without describing what you did"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "A concrete account of actions and reasoning makes a skill interpretable in another setting.",
+      "sourceRef": "SPX101 Week 12 tutor knowledge base",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "That would leave part of the question unanswered. A concrete account of actions and reasoning makes a skill interpretable in another setting.",
+        "c": "That conclusion is too broad for the evidence given. A concrete account of actions and reasoning makes a skill interpretable in another setting.",
+        "d": "Check which response addresses the situation described. A concrete account of actions and reasoning makes a skill interpretable in another setting."
+      }
+    },
+    {
+      "id": "spx101-w12-practice-016",
+      "version": 1,
+      "course": "SPX101",
+      "week": 12,
+      "topic": "Reputation",
+      "learningOutcome": "Apply reputation to the course content.",
+      "stem": "What behaviour builds a credible reputation during a short internship?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Claim credit for another person's decisions"
+        },
+        {
+          "id": "b",
+          "text": "Withhold updates until a problem is unavoidable"
+        },
+        {
+          "id": "c",
+          "text": "Share private files to demonstrate that you had access"
+        },
+        {
+          "id": "d",
+          "text": "Follow through on commitments and be clear about your contribution"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "A reputation is grounded in trustworthy conduct and observable contributions.",
+      "sourceRef": "SPX101 Week 12 tutor knowledge base",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. A reputation is grounded in trustworthy conduct and observable contributions.",
+        "b": "Check which response addresses the situation described. A reputation is grounded in trustworthy conduct and observable contributions.",
+        "c": "Check which response addresses the situation described. A reputation is grounded in trustworthy conduct and observable contributions."
+      }
+    },
+    {
+      "id": "spx101-w12-practice-017",
+      "version": 1,
+      "course": "SPX101",
+      "week": 12,
+      "topic": "Visibility",
+      "learningOutcome": "Apply visibility to the course content.",
+      "stem": "Which action can help make a developing capability visible while respecting privacy?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Post an identifiable assessment recording without consent"
+        },
+        {
+          "id": "b",
+          "text": "Claim a highly technical role you did not perform"
+        },
+        {
+          "id": "c",
+          "text": "Share a brief de-identified example with permission and explain what you learned"
+        },
+        {
+          "id": "d",
+          "text": "Assume visibility requires publishing every stage of a project"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Evidence of work can be shared selectively within confidentiality and permission boundaries.",
+      "sourceRef": "SPX101 Week 12 tutor knowledge base",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Evidence of work can be shared selectively within confidentiality and permission boundaries.",
+        "b": "Check which response addresses the situation described. Evidence of work can be shared selectively within confidentiality and permission boundaries.",
+        "d": "That conclusion is too broad for the evidence given. Evidence of work can be shared selectively within confidentiality and permission boundaries."
+      }
+    },
+    {
+      "id": "spx101-w12-practice-018",
+      "version": 1,
+      "course": "SPX101",
+      "week": 12,
+      "topic": "Optionality",
+      "learningOutcome": "Apply optionality to the course content.",
+      "stem": "A student is unsure whether they prefer applied coaching or assessment. Which strategy increases optionality?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Avoid opportunities that could reveal new interests"
+        },
+        {
+          "id": "b",
+          "text": "Commit immediately to one title without gathering information"
+        },
+        {
+          "id": "c",
+          "text": "Choose experiences that develop useful skills and test both interests"
+        },
+        {
+          "id": "d",
+          "text": "Wait until certain before building any experience"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Transferable skills and smaller experiments can keep several credible pathways open.",
+      "sourceRef": "SPX101 Week 12 tutor knowledge base",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Transferable skills and smaller experiments can keep several credible pathways open.",
+        "b": "Check which response addresses the situation described. Transferable skills and smaller experiments can keep several credible pathways open.",
+        "d": "Check which response addresses the situation described. Transferable skills and smaller experiments can keep several credible pathways open."
+      }
+    },
+    {
+      "id": "spx101-w12-practice-019",
+      "version": 1,
+      "course": "SPX101",
+      "week": 12,
+      "topic": "Following up",
+      "learningOutcome": "Apply following up to the course content.",
+      "stem": "A practitioner suggests someone else the student should speak with. What is a professional follow-up?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Request exclusive access to their private records as a first step"
+        },
+        {
+          "id": "b",
+          "text": "Send a short message explaining the connection and ask a concrete question"
+        },
+        {
+          "id": "c",
+          "text": "Assume the introduction guarantees a role"
+        },
+        {
+          "id": "d",
+          "text": "Expect them to infer the purpose from a blank message"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "A brief relevant follow-up respects the person's time and can turn an introduction into useful information.",
+      "sourceRef": "SPX101 Week 12 tutor knowledge base",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. A brief relevant follow-up respects the person's time and can turn an introduction into useful information.",
+        "c": "That approach loses information needed for the decision. A brief relevant follow-up respects the person's time and can turn an introduction into useful information.",
+        "d": "That approach loses information needed for the decision. A brief relevant follow-up respects the person's time and can turn an introduction into useful information."
+      }
+    },
+    {
+      "id": "spx101-w12-practice-020",
+      "version": 1,
+      "course": "SPX101",
+      "week": 12,
+      "topic": "Career action",
+      "learningOutcome": "Apply career action to the course content.",
+      "stem": "Which action plan is easiest to review after one week?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Arrange one conversation about a role, note what you learned and choose a next step"
+        },
+        {
+          "id": "b",
+          "text": "Hope a suitable career opportunity appears"
+        },
+        {
+          "id": "c",
+          "text": "Read job titles without defining what to learn"
+        },
+        {
+          "id": "d",
+          "text": "Make decisions based only on other people's assumptions"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "A time-bound action with a reflection step converts a career interest into evidence for a decision.",
+      "sourceRef": "SPX101 Week 12 tutor knowledge base",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "Check which response addresses the situation described. A time-bound action with a reflection step converts a career interest into evidence for a decision.",
+        "c": "Check which response addresses the situation described. A time-bound action with a reflection step converts a career interest into evidence for a decision.",
+        "d": "That would leave part of the question unanswered. A time-bound action with a reflection step converts a career interest into evidence for a decision."
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "podiumiq",
+  "version": "0.1.0",
+  "private": true,
+  "description": "PodiumIQ: The 12-Event Games — AAA 3D Sport Science Learning Games for SPX101",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 5174",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 4174",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/three": "^0.170.0",
+    "playwright-core": "^1.52.0",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.5",
+    "vitest": "^2.1.8"
+  }
+}

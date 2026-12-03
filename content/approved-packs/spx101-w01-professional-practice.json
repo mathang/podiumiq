@@ -1,0 +1,791 @@
+{
+  "packId": "spx101-w01-professional-practice",
+  "packVersion": 1,
+  "title": "SPX101 Week 1: Professional practice and evidence",
+  "course": "SPX101",
+  "description": "20 original formative questions on essa roles, scope and accreditation, evidence in practice, referencing with endnote. Based on published SPX101 teaching pages.",
+  "approvedBy": "CourtIQ source check (AI-authored practice)",
+  "approvedAtIso": "2026-11-30T00:00:00Z",
+  "questions": [
+    {
+      "id": "spx101-w01-court-001",
+      "version": 1,
+      "course": "SPX101",
+      "week": 1,
+      "topic": "ESSA roles",
+      "learningOutcome": "Match a practitioner's scope to a person's goal and risk.",
+      "stem": "A community centre wants a walking program for generally healthy office workers. Which ESSA stream best fits the main goal?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Accredited Exercise Physiologist (AEP)"
+        },
+        {
+          "id": "b",
+          "text": "Accredited Sports Scientist (ASpS)"
+        },
+        {
+          "id": "c",
+          "text": "A clinical rehabilitation team"
+        },
+        {
+          "id": "d",
+          "text": "Accredited Exercise Scientist (AES)"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "The brief centres on prevention, general fitness and participation in a generally healthy group.",
+      "optionFeedback": {
+        "a": "The brief does not identify a clinical exercise management need.",
+        "b": "The program targets general health rather than competitive performance.",
+        "c": "The centre has described a prevention program for generally healthy participants."
+      },
+      "sourceRef": "[CANVAS-W01-P408] 1.2 Knowledge Interactive - The 3 Streams",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w01-court-002",
+      "version": 1,
+      "course": "SPX101",
+      "week": 1,
+      "topic": "ESSA roles",
+      "learningOutcome": "Match a practitioner's scope to a person's goal and risk.",
+      "stem": "A sprinter wants to investigate why speed falls in the final 20 m of a race. Which ESSA role best matches the brief?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ASpS for performance analysis"
+        },
+        {
+          "id": "b",
+          "text": "AES for population health promotion"
+        },
+        {
+          "id": "c",
+          "text": "AEP for clinical exercise management"
+        },
+        {
+          "id": "d",
+          "text": "AEP for injury rehabilitation"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "The aim is to improve a competition outcome using athlete monitoring and analysis.",
+      "optionFeedback": {
+        "b": "Population health is a different aim from analysing an athlete's sprint performance.",
+        "c": "The brief describes a performance question and gives no clinical concern.",
+        "d": "A slowing sprint alone does not establish an injury."
+      },
+      "sourceRef": "[CANVAS-W01-P408] 1.2 Knowledge Interactive - The 3 Streams",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w01-court-003",
+      "version": 1,
+      "course": "SPX101",
+      "week": 1,
+      "topic": "ESSA roles",
+      "learningOutcome": "Match a practitioner's scope to a person's goal and risk.",
+      "stem": "A hospital team wants exercise input for a patient relearning walking after a stroke. Which ESSA professional is the closest fit?",
+      "options": [
+        {
+          "id": "a",
+          "text": "An AES leading a general walking group"
+        },
+        {
+          "id": "b",
+          "text": "An ASpS specialising in race pacing"
+        },
+        {
+          "id": "c",
+          "text": "An AEP working with the rehabilitation team"
+        },
+        {
+          "id": "d",
+          "text": "An ASpS specialising in athlete selection"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "A neurological condition and functional rehabilitation require clinical exercise expertise and collaboration.",
+      "optionFeedback": {
+        "a": "A general fitness plan does not address the described clinical needs.",
+        "b": "Race performance is a different goal from restoring mobility after stroke.",
+        "d": "Athlete selection does not address individual clinical rehabilitation."
+      },
+      "sourceRef": "[CANVAS-W01-P408] 1.2 Knowledge Interactive - The 3 Streams",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w01-court-004",
+      "version": 1,
+      "course": "SPX101",
+      "week": 1,
+      "topic": "Scope and accreditation",
+      "learningOutcome": "Explain how competence, professional boundaries and referral protect the public.",
+      "stem": "An elite player now needs exercise adjusted around a diagnosed condition and medication effects. What should guide who leads?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The player's competition level alone"
+        },
+        {
+          "id": "b",
+          "text": "The usual performance coach's familiarity"
+        },
+        {
+          "id": "c",
+          "text": "The available monitoring equipment"
+        },
+        {
+          "id": "d",
+          "text": "The clinical needs, risks and relevant competence"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "An athlete can have a clinical exercise need. The decision follows the task and risk, alongside individual scope.",
+      "optionFeedback": {
+        "a": "Competition level does not remove the clinical issues.",
+        "b": "Familiarity does not establish clinical exercise competence.",
+        "c": "Sensors cannot determine who has appropriate professional scope."
+      },
+      "sourceRef": "[CANVAS-W01-P407] 1.1 Pre-recorded Learning Material",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w01-court-005",
+      "version": 1,
+      "course": "SPX101",
+      "week": 1,
+      "topic": "Scope and accreditation",
+      "learningOutcome": "Explain how competence, professional boundaries and referral protect the public.",
+      "stem": "An AES is asked to manage a problem beyond their training. Which action demonstrates professional responsibility?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Copy a protocol used by a specialist"
+        },
+        {
+          "id": "b",
+          "text": "Proceed after the client accepts the uncertainty"
+        },
+        {
+          "id": "c",
+          "text": "Explain the limit and arrange an appropriate referral"
+        },
+        {
+          "id": "d",
+          "text": "Use a lighter version of the same protocol"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Recognising the boundary and involving an appropriately qualified professional protects the client.",
+      "optionFeedback": {
+        "a": "Having the protocol does not establish competence to apply it.",
+        "b": "Consent does not expand a practitioner's scope.",
+        "d": "A lower dose does not resolve a lack of relevant competence."
+      },
+      "sourceRef": "[CANVAS-W01-P407] 1.1 Pre-recorded Learning Material",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w01-court-006",
+      "version": 1,
+      "course": "SPX101",
+      "week": 1,
+      "topic": "Scope and accreditation",
+      "learningOutcome": "Explain how competence, professional boundaries and referral protect the public.",
+      "stem": "Two practitioners hold the same accreditation. What still matters before either leads a specialised case?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Whether their job titles match exactly"
+        },
+        {
+          "id": "b",
+          "text": "Relevant training and experience for this case"
+        },
+        {
+          "id": "c",
+          "text": "Which practitioner has the larger caseload"
+        },
+        {
+          "id": "d",
+          "text": "Whether the client has seen the title before"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Accreditation identifies a professional scope. Each practitioner must also work within their own competence.",
+      "optionFeedback": {
+        "a": "Matching titles do not establish the same case-specific experience.",
+        "c": "Caseload size alone does not show relevant competence.",
+        "d": "Client familiarity cannot establish the practitioner's skills."
+      },
+      "sourceRef": "[CANVAS-W01-P407] 1.1 Pre-recorded Learning Material",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w01-court-007",
+      "version": 1,
+      "course": "SPX101",
+      "week": 1,
+      "topic": "Scope and accreditation",
+      "learningOutcome": "Explain how competence, professional boundaries and referral protect the public.",
+      "stem": "Why does accreditation matter to someone choosing an exercise professional?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It identifies professional standards and scope"
+        },
+        {
+          "id": "b",
+          "text": "It guarantees an identical result for all clients"
+        },
+        {
+          "id": "c",
+          "text": "It makes separate screening unnecessary"
+        },
+        {
+          "id": "d",
+          "text": "It permits every accredited person to treat injury"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Accreditation helps the public judge the expertise and professional responsibilities associated with a role.",
+      "optionFeedback": {
+        "b": "Outcomes still differ with context and individual response.",
+        "c": "Screening addresses the individual participant's risk.",
+        "d": "Different streams have different scopes, and individual competence matters."
+      },
+      "sourceRef": "[CANVAS-W01-P407] 1.1 Pre-recorded Learning Material",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w01-court-008",
+      "version": 1,
+      "course": "SPX101",
+      "week": 1,
+      "topic": "Evidence in practice",
+      "learningOutcome": "Judge the suitability of evidence for a particular decision.",
+      "stem": "A study supports a program, but its participants differ substantially from your group. What is the next step?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Adopt the protocol because it was published"
+        },
+        {
+          "id": "b",
+          "text": "Discard the study because groups differ"
+        },
+        {
+          "id": "c",
+          "text": "Check whether the findings apply to this group"
+        },
+        {
+          "id": "d",
+          "text": "Use only the study's largest reported effect"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "A credible result still needs interpretation in light of the population, goal and circumstances.",
+      "optionFeedback": {
+        "a": "Publication alone does not establish transfer to another population.",
+        "b": "Differences require appraisal and may limit rather than eliminate relevance.",
+        "d": "Selecting a favourable number ignores relevance and uncertainty."
+      },
+      "sourceRef": "[CANVAS-W01-P407] 1.1 Pre-recorded Learning Material",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w01-court-009",
+      "version": 1,
+      "course": "SPX101",
+      "week": 1,
+      "topic": "Evidence in practice",
+      "learningOutcome": "Judge the suitability of evidence for a particular decision.",
+      "stem": "A client prefers a different activity from the one used in a trial. What best reflects evidence-based practice?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Combine relevant evidence, professional judgement and the client's circumstances"
+        },
+        {
+          "id": "b",
+          "text": "Follow the trial regardless of feasibility"
+        },
+        {
+          "id": "c",
+          "text": "Use the client's preference as the entire evidence base"
+        },
+        {
+          "id": "d",
+          "text": "Choose the activity with the best advertising"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "An evidence-informed decision accounts for the research, the practitioner's expertise and the person involved.",
+      "optionFeedback": {
+        "b": "Feasibility and the person's circumstances influence the decision.",
+        "c": "Preference matters alongside the available evidence and expertise.",
+        "d": "Advertising does not establish quality or suitability."
+      },
+      "sourceRef": "[CANVAS-W01-P407] 1.1 Pre-recorded Learning Material",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w01-court-010",
+      "version": 1,
+      "course": "SPX101",
+      "week": 1,
+      "topic": "Evidence in practice",
+      "learningOutcome": "Judge the suitability of evidence for a particular decision.",
+      "stem": "A social-media post says an exercise doubles recovery speed. Which check best tests whether its citation supports that claim?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Count the authors on the paper"
+        },
+        {
+          "id": "b",
+          "text": "Check whether the post includes a graph"
+        },
+        {
+          "id": "c",
+          "text": "Check how often the post has been shared"
+        },
+        {
+          "id": "d",
+          "text": "Read the original study's outcome and comparison"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "The cited evidence must actually measure the outcome and comparison described in the claim.",
+      "optionFeedback": {
+        "a": "Author count cannot establish what was measured.",
+        "b": "A graph may show a different outcome or omit its comparison.",
+        "c": "Popularity does not test the evidence."
+      },
+      "sourceRef": "[CANVAS-W01-P407] 1.1 Pre-recorded Learning Material",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w01-court-011",
+      "version": 1,
+      "course": "SPX101",
+      "week": 1,
+      "topic": "Referencing with EndNote",
+      "learningOutcome": "Check the accuracy and traceability of an academic citation.",
+      "stem": "An EndNote citation appears in Word with the journal name where the author should be. What should you do?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Change the document font"
+        },
+        {
+          "id": "b",
+          "text": "Check and correct the source record, then update Word"
+        },
+        {
+          "id": "c",
+          "text": "Reapply the same citation style only"
+        },
+        {
+          "id": "d",
+          "text": "Delete the journal title from every citation manually"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "An incorrect author field can propagate to every citation of that record.",
+      "optionFeedback": {
+        "a": "Font settings affect appearance, not author metadata.",
+        "c": "A style formats existing fields and cannot reliably repair a wrong author.",
+        "d": "Manual display edits leave the faulty record in the library."
+      },
+      "sourceRef": "[CANVAS-W01-P410] 1.3 Pre-Workshop Prep: Referencing Using EndNote",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w01-court-012",
+      "version": 1,
+      "course": "SPX101",
+      "week": 1,
+      "topic": "Referencing with EndNote",
+      "learningOutcome": "Check the accuracy and traceability of an academic citation.",
+      "stem": "A library database offers RIS export and a PDF. What is the RIS file useful for?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Providing the full article text for annotation"
+        },
+        {
+          "id": "b",
+          "text": "Judging whether the research methods are appropriate"
+        },
+        {
+          "id": "c",
+          "text": "Setting the marking criteria in Word"
+        },
+        {
+          "id": "d",
+          "text": "Importing structured citation details into a reference manager"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "RIS carries bibliographic fields that can be imported and then checked against the source.",
+      "optionFeedback": {
+        "a": "The PDF normally contains the article text.",
+        "b": "File format cannot appraise study quality.",
+        "c": "RIS transfers reference metadata, not assessment criteria."
+      },
+      "sourceRef": "[CANVAS-W01-P410] 1.3 Pre-Workshop Prep: Referencing Using EndNote",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w01-court-013",
+      "version": 1,
+      "course": "SPX101",
+      "week": 1,
+      "topic": "Referencing with EndNote",
+      "learningOutcome": "Check the accuracy and traceability of an academic citation.",
+      "stem": "A correctly formatted reference list includes a paper about cyclists. Your sentence makes a claim about swimmers. What still needs checking?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Whether the entries appear in alphabetical order"
+        },
+        {
+          "id": "b",
+          "text": "Whether the cited evidence actually supports that sentence"
+        },
+        {
+          "id": "c",
+          "text": "Whether the PDF is saved in an EndNote group"
+        },
+        {
+          "id": "d",
+          "text": "Whether the citation uses hanging indentation"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Correct formatting cannot establish that a study supports a particular claim or population.",
+      "optionFeedback": {
+        "a": "Ordering cannot resolve a mismatch of evidence and claim.",
+        "c": "Library organisation does not assess applicability.",
+        "d": "Indentation concerns presentation rather than interpretation."
+      },
+      "sourceRef": "[CANVAS-W01-P410] 1.3 Pre-Workshop Prep: Referencing Using EndNote",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w01-court-014",
+      "version": 1,
+      "course": "SPX101",
+      "week": 1,
+      "topic": "Referencing with EndNote",
+      "learningOutcome": "Check the accuracy and traceability of an academic citation.",
+      "stem": "A reference imports as a website, but it is a journal article. What is the best first correction?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Change the article's publication year"
+        },
+        {
+          "id": "b",
+          "text": "Rename the PDF to the journal title"
+        },
+        {
+          "id": "c",
+          "text": "Check its reference type and fields against the article"
+        },
+        {
+          "id": "d",
+          "text": "Switch from APA style to a numbered style"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "The reference type tells EndNote which fields to use when formatting the citation.",
+      "optionFeedback": {
+        "a": "The year must match the source and does not fix its reference type.",
+        "b": "A filename is separate from the reference record.",
+        "d": "Changing styles still formats the underlying incorrect record."
+      },
+      "sourceRef": "[CANVAS-W01-P410] 1.3 Pre-Workshop Prep: Referencing Using EndNote",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w01-court-015",
+      "version": 1,
+      "course": "SPX101",
+      "week": 1,
+      "topic": "ESSA roles",
+      "learningOutcome": "Match a practitioner's scope to a person's goal and risk.",
+      "stem": "A personal trainer and an exercise professional share a client's program. Which arrangement best supports collaboration?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Agree on delivery roles, review points and referral boundaries"
+        },
+        {
+          "id": "b",
+          "text": "Have both independently change the same prescription"
+        },
+        {
+          "id": "c",
+          "text": "Let the most available person handle any clinical issue"
+        },
+        {
+          "id": "d",
+          "text": "Give all exercise decisions to whoever recruited the client"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Clear roles let each person contribute within their competence and communicate when the client's needs change.",
+      "optionFeedback": {
+        "b": "Uncoordinated changes make responsibility and monitoring unclear.",
+        "c": "Availability does not establish clinical scope.",
+        "d": "Recruitment does not determine expertise or case needs."
+      },
+      "sourceRef": "[CANVAS-W01-P408] 1.2 Knowledge Interactive - The 3 Streams",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w01-court-016",
+      "version": 1,
+      "course": "SPX101",
+      "week": 1,
+      "topic": "Referencing with EndNote",
+      "learningOutcome": "Check the accuracy and traceability of an academic citation.",
+      "stem": "A group wants to reuse the same paper in two EndNote topic collections. What is a useful approach?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Create two records with slightly different author spellings"
+        },
+        {
+          "id": "b",
+          "text": "Keep one checked reference record and organise it into relevant groups"
+        },
+        {
+          "id": "c",
+          "text": "Store the article title only in a Word comment"
+        },
+        {
+          "id": "d",
+          "text": "Remove the DOI from one of the copies"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "One reliable record can support multiple topics while avoiding inconsistent duplicate citations.",
+      "optionFeedback": {
+        "a": "Differences between duplicates can create inconsistent citations.",
+        "c": "A comment loses the structured metadata used to cite the paper.",
+        "d": "Changing an identifier creates a less reliable record."
+      },
+      "sourceRef": "[CANVAS-W01-P410] 1.3 Pre-Workshop Prep: Referencing Using EndNote",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w01-court-017",
+      "version": 1,
+      "course": "SPX101",
+      "week": 1,
+      "topic": "Evidence in practice",
+      "learningOutcome": "Judge the suitability of evidence for a particular decision.",
+      "stem": "A paper reports a group average improvement. Which statement most accurately communicates it to a participant?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Every participant improved by the reported average"
+        },
+        {
+          "id": "b",
+          "text": "The participant must receive the largest benefit observed"
+        },
+        {
+          "id": "c",
+          "text": "The group improved on average and their own response may differ"
+        },
+        {
+          "id": "d",
+          "text": "The evidence is useless because the client was not in the trial"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "A group-level estimate informs an individual decision but cannot predict their exact response.",
+      "optionFeedback": {
+        "a": "A group average does not specify each person's result.",
+        "b": "The largest observed response is not a promise to an individual.",
+        "d": "Evidence can still inform decisions when its applicability is examined."
+      },
+      "sourceRef": "[CANVAS-W01-P407] 1.1 Pre-recorded Learning Material",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w01-court-018",
+      "version": 1,
+      "course": "SPX101",
+      "week": 1,
+      "topic": "Scope and accreditation",
+      "learningOutcome": "Explain how competence, professional boundaries and referral protect the public.",
+      "stem": "An exercise professional notices that a request falls outside their current competence. How can they explain a referral constructively?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Identify the need, explain their scope and describe the next point of contact"
+        },
+        {
+          "id": "b",
+          "text": "Give a provisional diagnosis to justify the referral"
+        },
+        {
+          "id": "c",
+          "text": "Tell the client only that the task is complicated"
+        },
+        {
+          "id": "d",
+          "text": "Avoid explaining the limits of the current service"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "A clear explanation helps the client understand how referral supports their care.",
+      "optionFeedback": {
+        "b": "Recognising a concern does not authorise diagnosis.",
+        "c": "This leaves the person without an explanation or a next step.",
+        "d": "Transparent boundaries help clients understand and trust the process."
+      },
+      "sourceRef": "[CANVAS-W01-P407] 1.1 Pre-recorded Learning Material",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w01-court-019",
+      "version": 1,
+      "course": "SPX101",
+      "week": 1,
+      "topic": "Referencing with EndNote",
+      "learningOutcome": "Check the accuracy and traceability of an academic citation.",
+      "stem": "Several papers have nearly identical titles. Which information best helps verify the exact source behind a claim?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Choose whichever PDF has the shortest filename"
+        },
+        {
+          "id": "b",
+          "text": "Choose the first result alphabetically"
+        },
+        {
+          "id": "c",
+          "text": "Use the database search date as the publication year"
+        },
+        {
+          "id": "d",
+          "text": "Check authors, year, journal and DOI against the original article"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "These fields help identify the specific work that should support the claim.",
+      "optionFeedback": {
+        "a": "A filename is not reliable bibliographic identification.",
+        "b": "Alphabetical order does not establish which work was cited.",
+        "c": "The search date and publication date describe different events."
+      },
+      "sourceRef": "[CANVAS-W01-P410] 1.3 Pre-Workshop Prep: Referencing Using EndNote",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w01-court-020",
+      "version": 1,
+      "course": "SPX101",
+      "week": 1,
+      "topic": "Evidence in practice",
+      "learningOutcome": "Judge the suitability of evidence for a particular decision.",
+      "stem": "A wearable produces a number labelled recovery. What should a practitioner establish before using it to change a program?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Whether the displayed value looks sufficiently precise"
+        },
+        {
+          "id": "b",
+          "text": "What the number measures and whether it supports that decision"
+        },
+        {
+          "id": "c",
+          "text": "Whether the athlete can read the number quickly"
+        },
+        {
+          "id": "d",
+          "text": "Whether another product uses a similar label"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "The label alone is insufficient. The construct, evidence and fit to the decision matter.",
+      "optionFeedback": {
+        "a": "Numerical precision alone gives no evidence that the output represents recovery.",
+        "c": "Ease of reading does not establish what the measurement means.",
+        "d": "Shared terminology does not establish that a measure is valid."
+      },
+      "sourceRef": "[CANVAS-W01-P407] 1.1 Pre-recorded Learning Material",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    }
+  ]
+}

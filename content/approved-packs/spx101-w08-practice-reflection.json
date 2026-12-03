@@ -1,0 +1,791 @@
+{
+  "packId": "spx101-w08-practice-reflection",
+  "course": "SPX101",
+  "packVersion": 2,
+  "title": "SPX101 Week 8: Practice + Reflection = Mastery",
+  "description": "20 original formative practice questions based on the published SPX101 teaching material.",
+  "approvedBy": "CourtIQ source check (AI-authored practice)",
+  "approvedAtIso": "2026-12-01T00:00:00.000Z",
+  "questions": [
+    {
+      "id": "spx101-w08-integration-case",
+      "version": 1,
+      "course": "SPX101",
+      "week": 8,
+      "topic": "Standardising grip testing",
+      "learningOutcome": "Use reflection to improve repeatability",
+      "stem": "A student notices that their partner bent the elbow differently on each grip attempt. What should change at the next session?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Demonstrate and record the prescribed position before every trial"
+        },
+        {
+          "id": "b",
+          "text": "Keep the best reading and ignore posture"
+        },
+        {
+          "id": "c",
+          "text": "Add more trials without changing the cue"
+        },
+        {
+          "id": "d",
+          "text": "Switch hands after each weak result"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "A consistent position makes repeated grip measurements easier to interpret.",
+      "optionFeedback": {
+        "b": "A high reading can still reflect a different position.",
+        "c": "Additional trials repeat the same source of variation.",
+        "d": "Changing sides introduces another difference."
+      },
+      "sourceRef": "[CANVAS-W08-P468] Practice + Reflection = Mastery",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w08-applied-01",
+      "version": 1,
+      "course": "SPX101",
+      "week": 8,
+      "topic": "Grip protocol",
+      "learningOutcome": "Apply grip protocol to a practical scenario.",
+      "stem": "A student changes the dynamometer handle setting between a participant’s grip sessions. What belongs in the interpretation?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The change in setting may have influenced the score"
+        },
+        {
+          "id": "b",
+          "text": "The later value is automatically the true value"
+        },
+        {
+          "id": "c",
+          "text": "A different handle setting only affects people who are left-handed"
+        },
+        {
+          "id": "d",
+          "text": "Handle setting matters only if the device is new"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Handle position affects the task. Use a consistent setting or document the difference when interpreting repeat measurements.",
+      "optionFeedback": {
+        "b": "Changing a test condition does not make the later result definitive.",
+        "c": "Grip position can affect force production in either hand.",
+        "d": "It remains part of the protocol throughout testing."
+      },
+      "sourceRef": "[CANVAS-W08-P468] Practice + Reflection = Mastery",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w08-applied-02",
+      "version": 1,
+      "course": "SPX101",
+      "week": 8,
+      "topic": "Walking speed",
+      "learningOutcome": "Apply walking speed to a practical scenario.",
+      "stem": "A student gives a rolling start on Monday and asks the same walker to start from still on Friday. Why is comparison difficult?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Only footwear can change a walking-speed score"
+        },
+        {
+          "id": "b",
+          "text": "The static start includes acceleration in the timed task"
+        },
+        {
+          "id": "c",
+          "text": "Both scores measure exactly the same movement because the distance is fixed"
+        },
+        {
+          "id": "d",
+          "text": "A rolling start always makes a timed walkway longer"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Starting from rest and entering at walking speed place different demands within the measured section.",
+      "optionFeedback": {
+        "a": "Instructions, timing and procedure can also alter a result.",
+        "c": "Timing the same distance can still capture different portions of gait.",
+        "d": "Starting procedure and measured distance are separate features."
+      },
+      "sourceRef": "[CANVAS-W08-P466] Practice + Reflection = Mastery",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w08-applied-03",
+      "version": 1,
+      "course": "SPX101",
+      "week": 8,
+      "topic": "Walking speed",
+      "learningOutcome": "Apply walking speed to a practical scenario.",
+      "stem": "A participant covers the timed four metres in 3.2 seconds. Which calculation gives mean speed for that section?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4 multiplied by 3.2, giving 12.8 metres per second"
+        },
+        {
+          "id": "b",
+          "text": "4 minus 3.2, giving 0.8 metres per second"
+        },
+        {
+          "id": "c",
+          "text": "4 divided by 3.2, giving 1.25 metres per second"
+        },
+        {
+          "id": "d",
+          "text": "3.2 divided by 4, giving 0.8 metres per second"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Mean walking speed is the timed distance divided by elapsed time.",
+      "optionFeedback": {
+        "a": "Speed is distance divided by time.",
+        "b": "Subtracting time from distance does not give speed.",
+        "d": "Time divided by distance gives pace in seconds per metre."
+      },
+      "sourceRef": "[CANVAS-W08-P467] Practice + Reflection = Mastery",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w08-applied-04",
+      "version": 1,
+      "course": "SPX101",
+      "week": 8,
+      "topic": "Grip testing",
+      "learningOutcome": "Apply grip testing to a practical scenario.",
+      "stem": "A partner changes from a neutral cue to loud encouragement halfway through repeated grip testing. What should the student do next time?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Encourage only on the final trial to obtain the highest number"
+        },
+        {
+          "id": "b",
+          "text": "Hide all performance instructions from the participant"
+        },
+        {
+          "id": "c",
+          "text": "Assume encouragement can affect only the timing device"
+        },
+        {
+          "id": "d",
+          "text": "Use the same agreed cue and encouragement on every trial"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Consistent instructions help repeat performances reflect the same test procedure.",
+      "optionFeedback": {
+        "a": "Selective encouragement changes conditions across attempts.",
+        "b": "Participants still need consistent instructions to perform the task.",
+        "c": "Verbal cues can affect voluntary effort."
+      },
+      "sourceRef": "[CANVAS-W08-P468] Practice + Reflection = Mastery",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w08-applied-05",
+      "version": 1,
+      "course": "SPX101",
+      "week": 8,
+      "topic": "Submaximal testing",
+      "learningOutcome": "Apply submaximal testing to a practical scenario.",
+      "stem": "Two participants complete the same stage of a submaximal aerobic test. One takes medication that blunts heart-rate response. What interpretation fits?",
+      "options": [
+        {
+          "id": "a",
+          "text": "An estimate based on the usual heart-rate response may be less applicable to that person"
+        },
+        {
+          "id": "b",
+          "text": "The lower heart rate proves the person has better aerobic fitness"
+        },
+        {
+          "id": "c",
+          "text": "The estimate directly measures maximal oxygen uptake in both people"
+        },
+        {
+          "id": "d",
+          "text": "Repeat the stage until both heart rates match"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Prediction relies on assumptions about heart rate and workload. Factors affecting that relationship can affect the estimate.",
+      "optionFeedback": {
+        "b": "Medication can change heart rate independently of fitness.",
+        "c": "A submaximal heart-rate protocol estimates rather than directly measures maximal uptake.",
+        "d": "Matching heart rates does not remove an altered physiological response."
+      },
+      "sourceRef": "[CANVAS-W08-P466] Practice + Reflection = Mastery",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w08-applied-06",
+      "version": 1,
+      "course": "SPX101",
+      "week": 8,
+      "topic": "Reflection",
+      "learningOutcome": "Apply reflection to a practical scenario.",
+      "stem": "A student writes, ‘My instructions were poor’. Which addition best makes that reflection actionable?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Describe only how confident the student felt"
+        },
+        {
+          "id": "b",
+          "text": "Identify the missing cue, show the moment on video and rehearse a revised instruction"
+        },
+        {
+          "id": "c",
+          "text": "Say the next test will definitely be perfect"
+        },
+        {
+          "id": "d",
+          "text": "Copy the final score without further detail"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "An observed example plus a specific adjustment connects feedback to the next attempt.",
+      "optionFeedback": {
+        "a": "Confidence does not replace evidence of the performance.",
+        "c": "A prediction does not identify a concrete change.",
+        "d": "The score alone does not show which instruction was missing."
+      },
+      "sourceRef": "[CANVAS-W08-P469] Practice + Reflection = Mastery",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w08-applied-07",
+      "version": 1,
+      "course": "SPX101",
+      "week": 8,
+      "topic": "Grip protocol",
+      "learningOutcome": "Apply grip protocol to a practical scenario.",
+      "stem": "A partner records the highest grip trial, while another tester reports the mean of three. What should a comparison document?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Only the device colour"
+        },
+        {
+          "id": "b",
+          "text": "That both final numbers mean exactly the same thing"
+        },
+        {
+          "id": "c",
+          "text": "The scoring rule as well as the trial values"
+        },
+        {
+          "id": "d",
+          "text": "Only the participant's preferred hand"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Recording the method of summarising trials helps others reproduce and interpret the reported score.",
+      "optionFeedback": {
+        "a": "Device colour does not identify how the score was derived.",
+        "b": "A maximum and an average summarise different aspects of repeated trials.",
+        "d": "Hand information does not resolve a difference in scoring rules."
+      },
+      "sourceRef": "[CANVAS-W08-P468] Practice + Reflection = Mastery",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w08-applied-08",
+      "version": 1,
+      "course": "SPX101",
+      "week": 8,
+      "topic": "Practical feedback",
+      "learningOutcome": "Apply practical feedback to a practical scenario.",
+      "stem": "After a peer identifies an error in timing a walk, how can the student check whether their correction worked?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Choose a different test that has no timing requirement"
+        },
+        {
+          "id": "b",
+          "text": "Change the timing rule on every attempt"
+        },
+        {
+          "id": "c",
+          "text": "Wait for a faster participant and compare their score"
+        },
+        {
+          "id": "d",
+          "text": "Repeat the procedure with the revised timing rule and have the peer observe it"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Repeated practice under consistent conditions lets the student assess a targeted change in performance.",
+      "optionFeedback": {
+        "a": "That does not demonstrate improvement in the original skill.",
+        "b": "Repeated changes make the effect difficult to judge.",
+        "c": "A participant difference does not isolate the tester's technique."
+      },
+      "sourceRef": "[CANVAS-W08-P467] Practice + Reflection = Mastery",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w08-practice-010",
+      "version": 1,
+      "course": "SPX101",
+      "week": 8,
+      "topic": "Walking test",
+      "learningOutcome": "Apply walking test to the course content.",
+      "stem": "Two testers mark the walking distance from different starting reference points. Why standardise this before comparing scores?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Changing the timed distance or start changes what the result represents"
+        },
+        {
+          "id": "b",
+          "text": "A metre becomes longer outdoors than indoors"
+        },
+        {
+          "id": "c",
+          "text": "The same total seconds means the same speed at any distance"
+        },
+        {
+          "id": "d",
+          "text": "The tester's preferred start always yields comparable norms"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Distance and starting method are part of the measurement definition.",
+      "sourceRef": "SPX101 Week 8 tutor knowledge base",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "Check which response addresses the situation described. Distance and starting method are part of the measurement definition.",
+        "c": "Check which response addresses the situation described. Distance and starting method are part of the measurement definition.",
+        "d": "That conclusion is too broad for the evidence given. Distance and starting method are part of the measurement definition."
+      }
+    },
+    {
+      "id": "spx101-w08-practice-011",
+      "version": 1,
+      "course": "SPX101",
+      "week": 8,
+      "topic": "Walking test",
+      "learningOutcome": "Apply walking test to the course content.",
+      "stem": "Which note best supports interpreting a repeated walking test?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Only record the person's final speed and discard the protocol"
+        },
+        {
+          "id": "b",
+          "text": "Change from preferred to fastest pace without documenting it"
+        },
+        {
+          "id": "c",
+          "text": "Use a different stopwatch and hide the times"
+        },
+        {
+          "id": "d",
+          "text": "Record the timed distance, instructions, start procedure and any walking aid consistently"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Standardised or documented conditions help explain differences between attempts.",
+      "sourceRef": "SPX101 Week 8 tutor knowledge base",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That approach loses information needed for the decision. Standardised or documented conditions help explain differences between attempts.",
+        "b": "Check which response addresses the situation described. Standardised or documented conditions help explain differences between attempts.",
+        "c": "Check which response addresses the situation described. Standardised or documented conditions help explain differences between attempts."
+      }
+    },
+    {
+      "id": "spx101-w08-practice-012",
+      "version": 1,
+      "course": "SPX101",
+      "week": 8,
+      "topic": "Walking test",
+      "learningOutcome": "Apply walking test to the course content.",
+      "stem": "A person walks four metres in five seconds on one trial. Which calculated value matches the timing?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1.25 metres per second"
+        },
+        {
+          "id": "b",
+          "text": "20 metres per second"
+        },
+        {
+          "id": "c",
+          "text": "0.8 metres per second"
+        },
+        {
+          "id": "d",
+          "text": "1 metre per second"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Speed is measured distance divided by elapsed time. Four divided by five equals 0.8.",
+      "sourceRef": "SPX101 Week 8 tutor knowledge base",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Speed is measured distance divided by elapsed time. Four divided by five equals 0.8.",
+        "b": "Check which response addresses the situation described. Speed is measured distance divided by elapsed time. Four divided by five equals 0.8.",
+        "d": "Check which response addresses the situation described. Speed is measured distance divided by elapsed time. Four divided by five equals 0.8."
+      }
+    },
+    {
+      "id": "spx101-w08-practice-013",
+      "version": 1,
+      "course": "SPX101",
+      "week": 8,
+      "topic": "Grip test",
+      "learningOutcome": "Apply grip test to the course content.",
+      "stem": "Why record the tested hand at each grip session?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Testing side determines the stopwatch's sampling frequency"
+        },
+        {
+          "id": "b",
+          "text": "Results may differ by side, and repeated comparisons should match the intended side"
+        },
+        {
+          "id": "c",
+          "text": "The grip result represents the stronger leg by default"
+        },
+        {
+          "id": "d",
+          "text": "The numerical force units reveal which hand was tested"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Laterality is part of the test protocol and cannot be recovered from the force value alone.",
+      "sourceRef": "SPX101 Week 8 tutor knowledge base",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Laterality is part of the test protocol and cannot be recovered from the force value alone.",
+        "c": "Check which response addresses the situation described. Laterality is part of the test protocol and cannot be recovered from the force value alone.",
+        "d": "Check which response addresses the situation described. Laterality is part of the test protocol and cannot be recovered from the force value alone."
+      }
+    },
+    {
+      "id": "spx101-w08-practice-014",
+      "version": 1,
+      "course": "SPX101",
+      "week": 8,
+      "topic": "Grip test",
+      "learningOutcome": "Apply grip test to the course content.",
+      "stem": "A learner will compare results between partners using two dynamometers. What improves interpretability first?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Report both results without identifying their units"
+        },
+        {
+          "id": "b",
+          "text": "Check that units, handle setup and test conditions are comparable"
+        },
+        {
+          "id": "c",
+          "text": "Use different instructions for each participant"
+        },
+        {
+          "id": "d",
+          "text": "Assume holding a device converts any force value to a common scale"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Instrument settings, units and procedures can affect results even when both tools measure grip.",
+      "sourceRef": "SPX101 Week 8 tutor knowledge base",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Instrument settings, units and procedures can affect results even when both tools measure grip.",
+        "c": "Check which response addresses the situation described. Instrument settings, units and procedures can affect results even when both tools measure grip.",
+        "d": "That approach loses information needed for the decision. Instrument settings, units and procedures can affect results even when both tools measure grip."
+      }
+    },
+    {
+      "id": "spx101-w08-practice-015",
+      "version": 1,
+      "course": "SPX101",
+      "week": 8,
+      "topic": "Grip test",
+      "learningOutcome": "Apply grip test to the course content.",
+      "stem": "One trial ends early because the participant is distracted. What is defensible reporting?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Apply the planned protocol and document why the trial was incomplete or repeated"
+        },
+        {
+          "id": "b",
+          "text": "Discard all low scores without recording a rule"
+        },
+        {
+          "id": "c",
+          "text": "Treat the disruption as proof of declining strength"
+        },
+        {
+          "id": "d",
+          "text": "Choose the value closest to another participant's score"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "An explicit rule for incomplete trials prevents selective reporting and supports replication.",
+      "sourceRef": "SPX101 Week 8 tutor knowledge base",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "That approach loses information needed for the decision. An explicit rule for incomplete trials prevents selective reporting and supports replication.",
+        "c": "Check which response addresses the situation described. An explicit rule for incomplete trials prevents selective reporting and supports replication.",
+        "d": "Check which response addresses the situation described. An explicit rule for incomplete trials prevents selective reporting and supports replication."
+      }
+    },
+    {
+      "id": "spx101-w08-practice-016",
+      "version": 1,
+      "course": "SPX101",
+      "week": 8,
+      "topic": "Submaximal estimation",
+      "learningOutcome": "Apply submaximal estimation to the course content.",
+      "stem": "Why record workload along with heart rate in a submaximal test?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A workload is a substitute for recording all outcomes"
+        },
+        {
+          "id": "b",
+          "text": "Heart rate alone directly measures maximal oxygen uptake"
+        },
+        {
+          "id": "c",
+          "text": "Recording both makes the estimate valid in every condition"
+        },
+        {
+          "id": "d",
+          "text": "The estimate uses the response to a known workload, so both matter"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Prediction depends on the relation between workload, heart rate and the test's assumptions.",
+      "sourceRef": "SPX101 Week 8 tutor knowledge base",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Prediction depends on the relation between workload, heart rate and the test's assumptions.",
+        "b": "That would leave part of the question unanswered. Prediction depends on the relation between workload, heart rate and the test's assumptions.",
+        "c": "That conclusion is too broad for the evidence given. Prediction depends on the relation between workload, heart rate and the test's assumptions."
+      }
+    },
+    {
+      "id": "spx101-w08-practice-017",
+      "version": 1,
+      "course": "SPX101",
+      "week": 8,
+      "topic": "Test assumptions",
+      "learningOutcome": "Apply test assumptions to the course content.",
+      "stem": "Which issue can make a heart-rate-based estimate hard to compare across two test days?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Both days record workload in the same units"
+        },
+        {
+          "id": "b",
+          "text": "Both tests use the same documented protocol"
+        },
+        {
+          "id": "c",
+          "text": "The procedures or conditions alter heart rate for a given workload"
+        },
+        {
+          "id": "d",
+          "text": "The student numbers the attempts consistently"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Changes affecting the heart-rate response can influence the estimate without a true capacity change.",
+      "sourceRef": "SPX101 Week 8 tutor knowledge base",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Changes affecting the heart-rate response can influence the estimate without a true capacity change.",
+        "b": "Check which response addresses the situation described. Changes affecting the heart-rate response can influence the estimate without a true capacity change.",
+        "d": "Check which response addresses the situation described. Changes affecting the heart-rate response can influence the estimate without a true capacity change."
+      }
+    },
+    {
+      "id": "spx101-w08-practice-018",
+      "version": 1,
+      "course": "SPX101",
+      "week": 8,
+      "topic": "Practical mastery",
+      "learningOutcome": "Apply practical mastery to the course content.",
+      "stem": "A student replays a practice video to get better at a test. What evidence should they look for?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Only whether the final score was high"
+        },
+        {
+          "id": "b",
+          "text": "The length of the recording as the sole indicator of competence"
+        },
+        {
+          "id": "c",
+          "text": "A specific task step, how it was done and what should change next time"
+        },
+        {
+          "id": "d",
+          "text": "Only a peer's general compliment without a demonstrated action"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Mastery practice benefits from observing individual behaviours and using feedback to guide another attempt.",
+      "sourceRef": "SPX101 Week 8 tutor knowledge base",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That would leave part of the question unanswered. Mastery practice benefits from observing individual behaviours and using feedback to guide another attempt.",
+        "b": "Check which response addresses the situation described. Mastery practice benefits from observing individual behaviours and using feedback to guide another attempt.",
+        "d": "That would leave part of the question unanswered. Mastery practice benefits from observing individual behaviours and using feedback to guide another attempt."
+      }
+    },
+    {
+      "id": "spx101-w08-practice-019",
+      "version": 1,
+      "course": "SPX101",
+      "week": 8,
+      "topic": "Practical reflection",
+      "learningOutcome": "Apply practical reflection to the course content.",
+      "stem": "Which reflection best supports monitoring progress across subsequent attempts?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A broad promise to do every test better"
+        },
+        {
+          "id": "b",
+          "text": "A factual change to try and a clear way to see whether it worked"
+        },
+        {
+          "id": "c",
+          "text": "A summary of outcomes with no link to technique"
+        },
+        {
+          "id": "d",
+          "text": "A list of unrelated lectures the person has attended"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "A targeted improvement and follow-up evidence make reflection actionable.",
+      "sourceRef": "SPX101 Week 8 tutor knowledge base",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That conclusion is too broad for the evidence given. A targeted improvement and follow-up evidence make reflection actionable.",
+        "c": "Check which response addresses the situation described. A targeted improvement and follow-up evidence make reflection actionable.",
+        "d": "Check which response addresses the situation described. A targeted improvement and follow-up evidence make reflection actionable."
+      }
+    },
+    {
+      "id": "spx101-w08-practice-020",
+      "version": 1,
+      "course": "SPX101",
+      "week": 8,
+      "topic": "Assessment interpretation",
+      "learningOutcome": "Apply assessment interpretation to the course content.",
+      "stem": "A student is more consistent across three practice tests after standardising instructions. Which claim is directly supported?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Those attempts show more consistent results under the revised protocol"
+        },
+        {
+          "id": "b",
+          "text": "The procedure proves a clinical diagnosis for the tested person"
+        },
+        {
+          "id": "c",
+          "text": "This is a guarantee of perfect reliability for all future testers"
+        },
+        {
+          "id": "d",
+          "text": "All previously measured variation must have been physiological"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "The observed comparison supports a limited claim about the recorded attempts.",
+      "sourceRef": "SPX101 Week 8 tutor knowledge base",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "The information in the case supports a limited decision. The observed comparison supports a limited claim about the recorded attempts.",
+        "c": "That conclusion is too broad for the evidence given. The observed comparison supports a limited claim about the recorded attempts.",
+        "d": "Check which response addresses the situation described. The observed comparison supports a limited claim about the recorded attempts."
+      }
+    }
+  ]
+}

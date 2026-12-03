@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>PodiumIQ: The 12-Event Games — SPX101 Sport Science Championship</title>
+  <link rel="icon" type="image/jpeg" href="/assets/art/hero-key-art.jpg" />
+</head>
+<body>
+  <div id="app-root">
+    <!-- Precinct Campaign Hub -->
+    <section id="hub-screen" class="hub-screen">
+      <div class="hub-backdrop" role="img" aria-label="Sunshine Coast Sporting Precinct"></div>
+      <div class="hub-scrim"></div>
+
+      <aside class="hub-sidebar" aria-label="Championship Control Panel">
+        <div class="brand-lockup">
+          <span class="brand-kicker">SUNSHINE COAST PRECINCT · 12 WEEKS</span>
+          <h1 class="brand-title">PODIUM<span>IQ</span></h1>
+          <p class="brand-sub">The 12-Event Sport Science Games</p>
+        </div>
+
+        <div class="course-tabs" role="tablist" aria-label="Course selector">
+          <button type="button" class="course-tab active" role="tab" aria-selected="true" id="tab-spx101">
+            SPX101 <small>Active</small>
+          </button>
+          <button type="button" class="course-tab disabled" role="tab" aria-selected="false" disabled title="SPX100 question banks unlock in Phase 2">
+            SPX100 <small>Phase 2</small>
+          </button>
+        </div>
+
+        <div class="medal-tally" aria-label="Medal tally">
+          <div class="medal-pill gold"><span class="medal-dot"></span><strong id="tally-gold">0</strong><small>Gold</small></div>
+          <div class="medal-pill silver"><span class="medal-dot"></span><strong id="tally-silver">0</strong><small>Silver</small></div>
+          <div class="medal-pill bronze"><span class="medal-dot"></span><strong id="tally-bronze">0</strong><small>Bronze</small></div>
+        </div>
+
+        <div class="total-points-card">
+          <span>TOTAL DODECATHLON SCORE</span>
+          <strong id="tally-total-pts">0 PTS</strong>
+        </div>
+
+        <div class="athlete-summary-pill" id="hub-athlete-card">
+          <div>
+            <span class="mini-label">ATHLETE (NICKNAME ONLY)</span>
+            <strong id="hub-athlete-name">SunCoast · #24</strong>
+          </div>
+          <button type="button" class="btn-secondary small" id="btn-open-locker">Locker &amp; Settings</button>
+        </div>
+
+        <p class="privacy-note">
+          Use a nickname only — never enter your full name, email, or student number. Progress stays local on this browser.
+        </p>
+
+        <div class="hub-quick-launch">
+          <div class="quick-launch-heading">PHASE 1 PLAYABLE EVENTS</div>
+          <button type="button" class="btn-primary launch-btn" id="btn-play-hurdles">
+            <span class="ev-badge">W4</span>
+            <span>
+              <strong>Play 110m Hurdles</strong>
+              <small>Biomechanics · Snap vs Topple</small>
+            </span>
+          </button>
+          <button type="button" class="btn-primary accent launch-btn" id="btn-play-shooting">
+            <span class="ev-badge">W5</span>
+            <span>
+              <strong>Play 10m Air Rifle</strong>
+              <small>Measurement Quality · Sight Wobble</small>
+            </span>
+          </button>
+        </div>
+
+        <div class="hub-footer-actions">
+          <button type="button" class="btn-secondary" id="btn-open-log">Learning Report &amp; Export</button>
+          <button type="button" class="btn-ghost" id="btn-hub-mute">Sound: On</button>
+        </div>
+      </aside>
+
+      <main class="hub-map-stage">
+        <div class="hub-top-banner">
+          <span class="pill-tag">SELECT ANY WEEK PIN (1–12) TO LAUNCH OR PRACTISE THAT TOPIC</span>
+        </div>
+        <div id="hub-pins-layer" class="hub-pins-layer"></div>
+      </main>
+    </section>
+
+    <!-- Live 3D Arena Screen -->
+    <section id="arena-screen" class="arena-screen hidden" aria-live="polite">
+      <div id="canvas-container" class="canvas-container"></div>
+      <canvas id="diopter-overlay" class="diopter-overlay hidden"></canvas>
+
+      <header class="top-broadcast-bar" id="top-broadcast-bar">
+        <div class="top-left">
+          <span class="top-event-title" id="hud-event-title">110M HURDLES</span>
+          <span class="top-week-pill" id="hud-week-pill">W4 · BIOMECHANICS</span>
+        </div>
+        <div class="top-centre">
+          <span class="top-clock" id="hud-clock">00.00s</span>
+        </div>
+        <div class="top-right">
+          <span class="top-pts" id="hud-points">0 PTS</span>
+          <button type="button" class="hud-icon-btn" id="btn-hud-camera" title="Cycle Camera (C)">Cam</button>
+          <button type="button" class="hud-icon-btn" id="btn-hud-mute" title="Toggle Audio">Sound</button>
+          <button type="button" class="hud-icon-btn" id="btn-hud-settings" title="Settings (Esc)">Settings</button>
+          <button type="button" class="hud-icon-btn danger" id="btn-hud-exit">Hub</button>
+        </div>
+      </header>
+
+      <!-- Hurdles Live Race Callouts -->
+      <div id="hurdles-callout" class="hurdles-callout hidden"></div>
+      <div id="verdict-toast" class="verdict-toast hidden"></div>
+
+      <!-- Shooting Right-Third Telemetry Stack -->
+      <aside id="shooting-telemetry-stack" class="shooting-telemetry-stack hidden">
+        <div class="telemetry-card" id="wobble-status-card">
+          <div class="telemetry-label">STABILITY TELEMETRY</div>
+          <div class="wobble-badge" id="wobble-tier-label">FOCUS PHASE</div>
+          <div class="breath-row">
+            <span>BREATH HOLD [SHIFT]</span>
+            <div class="breath-track"><div class="breath-fill" id="breath-fill"></div></div>
+          </div>
+          <div class="aim-timer-row">
+            <span>SHOT CLOCK</span>
+            <strong id="aim-clock-label">10.0s</strong>
+          </div>
+        </div>
+
+        <div class="telemetry-card">
+          <div class="telemetry-label">VALIDITY &amp; RELIABILITY</div>
+          <div id="live-target-svg-wrap" class="live-target-svg-wrap"></div>
+          <div class="shot-totals-row">
+            <div><span>SHOT</span><strong id="shot-count-label">1/5</strong></div>
+            <div><span>SCORE</span><strong id="shot-score-label">0.0</strong></div>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Tactile Controls for Desktop Mouse & Mobile Touch -->
+      <div id="hurdles-touch-bar" class="touch-bar hidden">
+        <div class="cadence-meter" id="cadence-meter">
+          <span>STRIDE RHYTHM</span>
+          <div class="cadence-track">
+            <div class="cadence-sweet-spot"></div>
+            <div class="cadence-cursor" id="cadence-cursor"></div>
+          </div>
+        </div>
+        <button type="button" class="action-trigger-btn" id="btn-hurdles-action">GO / PULSE [SPACE]</button>
+      </div>
+
+      <div id="shooting-touch-bar" class="shooting-touch-bar hidden">
+        <div class="aim-pad" id="shooting-aim-pad" aria-label="Aim Sight Pad">
+          <div class="aim-pad-cross"></div>
+          <div class="aim-pad-knob" id="aim-pad-knob"></div>
+          <span class="aim-pad-hint">DRAG TO TRIM AIM</span>
+        </div>
+        <div class="shooting-buttons">
+          <button type="button" class="action-trigger-btn secondary" id="btn-hold-breath">BREATH [SHIFT]</button>
+          <button type="button" class="action-trigger-btn fire" id="btn-fire-rifle">FIRE [SPACE]</button>
+        </div>
+      </div>
+
+      <!-- Focus Question Overlay Dock (Bottom) -->
+      <div id="focus-question-dock" class="focus-question-dock hidden">
+        <div class="focus-header">
+          <span class="focus-week-badge" id="focus-week-badge">WEEK 4 · BIOMECHANICS</span>
+          <span class="focus-pace-badge" id="focus-pace-badge">Pace 100%</span>
+        </div>
+        <p class="focus-stem" id="focus-stem">Question stem loads here…</p>
+        <div class="focus-timer-row">
+          <span class="focus-timer-label" id="focus-timer-label">READING PERIOD…</span>
+          <div class="focus-timer-track">
+            <div class="focus-timer-fill" id="focus-timer-fill"></div>
+          </div>
+        </div>
+        <div class="focus-options-grid" id="focus-options-grid"></div>
+      </div>
+    </section>
+
+    <!-- Modals -->
+    <div id="modal-backdrop" class="modal-backdrop hidden">
+      <div id="modal-panel" class="modal-panel" role="dialog" aria-modal="true"></div>
+    </div>
+  </div>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

@@ -1,0 +1,2039 @@
+{
+  "packId": "spx101-w02-apss-screening",
+  "packVersion": 2,
+  "title": "SPX101 Week 2: Pre-exercise screening",
+  "course": "SPX101",
+  "description": "52 original formative practice questions based on the published SPX101 teaching material.",
+  "approvedBy": "CourtIQ source check (AI-authored practice)",
+  "approvedAtIso": "2026-12-01T00:00:00.000Z",
+  "questions": [
+    {
+      "id": "spx101-w02-court-001",
+      "version": 1,
+      "course": "SPX101",
+      "week": 2,
+      "topic": "Screening purpose",
+      "learningOutcome": "Explain the purpose and limits of the APSS.",
+      "stem": "A fictional participant feels well and asks to skip screening before a fitness test. What is the purpose of screening here?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Identify known conditions or symptoms that may change the next step"
+        },
+        {
+          "id": "b",
+          "text": "Confirm the participant's diagnosis"
+        },
+        {
+          "id": "c",
+          "text": "Predict the exact heart rate they will reach"
+        },
+        {
+          "id": "d",
+          "text": "Measure how fit the participant is"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Current appearance or enthusiasm cannot reveal every relevant risk.",
+      "optionFeedback": {
+        "b": "Diagnosis requires an appropriate clinical assessment.",
+        "c": "Screening addresses risk and planning, not peak heart rate prediction.",
+        "d": "Fitness testing measures capacity. Screening comes before it."
+      },
+      "sourceRef": "[CANVAS-W02-P432] 2. Week 2 Learning Outcomes",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w02-court-002",
+      "version": 1,
+      "course": "SPX101",
+      "week": 2,
+      "topic": "Professional interviewing",
+      "learningOutcome": "Conduct a respectful, confidential screening interview.",
+      "stem": "A workshop partner is uncomfortable answering health questions in front of the class. What fits the course activity?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Have the class vote on their likely answer"
+        },
+        {
+          "id": "b",
+          "text": "Record the unanswered questions as negative"
+        },
+        {
+          "id": "c",
+          "text": "Offer the fictional case and protect their privacy"
+        },
+        {
+          "id": "d",
+          "text": "Ask them to share only with the loudest group member"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "The case lets the learner practise questioning and decisions without requiring public personal disclosure.",
+      "optionFeedback": {
+        "a": "Class guesses are neither private nor reliable.",
+        "b": "An omitted answer cannot be counted as a negative response.",
+        "d": "Privacy depends on appropriate access and consent."
+      },
+      "sourceRef": "[CANVAS-W02-P430] 2.3 Workshop Activities",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w02-court-003",
+      "version": 1,
+      "course": "SPX101",
+      "week": 2,
+      "topic": "Professional interviewing",
+      "learningOutcome": "Conduct a respectful, confidential screening interview.",
+      "stem": "A participant is unsure what an APSS question means. Which approach preserves the quality of the screen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Suggest the answer that allows the session to proceed"
+        },
+        {
+          "id": "b",
+          "text": "Record the response given by their training partner"
+        },
+        {
+          "id": "c",
+          "text": "Use the coach's fitness estimate as the answer"
+        },
+        {
+          "id": "d",
+          "text": "Clarify its meaning neutrally and let them answer"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Neutral clarification supports an accurate participant response without leading or diagnosing.",
+      "optionFeedback": {
+        "a": "This introduces pressure to under-report risk.",
+        "b": "Another person's guess cannot replace the participant's answer.",
+        "c": "A fitness estimate cannot answer a medical screening question."
+      },
+      "sourceRef": "[CANVAS-W02-P430] 2.3 Workshop Activities",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w02-court-004",
+      "version": 1,
+      "course": "SPX101",
+      "week": 2,
+      "topic": "Stage 1 decisions",
+      "learningOutcome": "Apply the compulsory Stage 1 decision pathway to a fictional case.",
+      "stem": "In a fictional APSS interview, the participant reports unexplained chest discomfort during recent exercise. They feel fine today. What next?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Use question 7 to decide whether to continue"
+        },
+        {
+          "id": "b",
+          "text": "Complete a light trial to see whether discomfort returns"
+        },
+        {
+          "id": "c",
+          "text": "Pause the planned testing and advise appropriate professional guidance"
+        },
+        {
+          "id": "d",
+          "text": "Replace the reported answer with today's symptom status"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "A yes to a Stage 1 medical question triggers the referral pathway before exercise or testing.",
+      "optionFeedback": {
+        "a": "Activity minutes cannot override a positive Stage 1 response.",
+        "b": "A trial is still exercise before the required guidance.",
+        "d": "The question includes previous unexplained discomfort during activity."
+      },
+      "sourceRef": "[CANVAS-W02-P426] 2.1 Pre-recorded Learning Material",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w02-court-005",
+      "version": 1,
+      "course": "SPX101",
+      "week": 2,
+      "topic": "Stage 1 decisions",
+      "learningOutcome": "Apply the compulsory Stage 1 decision pathway to a fictional case.",
+      "stem": "A runner reports a past stroke and currently trains five days per week. Which detail determines the Stage 1 branch?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The five active days"
+        },
+        {
+          "id": "b",
+          "text": "The positive history on the stroke question"
+        },
+        {
+          "id": "c",
+          "text": "The runner's experience level"
+        },
+        {
+          "id": "d",
+          "text": "The planned test duration"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "A positive response to any of questions 1 to 6 takes priority over the volume of current activity.",
+      "optionFeedback": {
+        "a": "Activity frequency is considered in question 7 only after six negative responses.",
+        "c": "Experience does not cancel a positive medical screening response.",
+        "d": "A shorter test does not remove the Stage 1 requirement."
+      },
+      "sourceRef": "[CANVAS-W02-P426] 2.1 Pre-recorded Learning Material",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w02-court-006",
+      "version": 1,
+      "course": "SPX101",
+      "week": 2,
+      "topic": "Stage 1 decisions",
+      "learningOutcome": "Apply the compulsory Stage 1 decision pathway to a fictional case.",
+      "stem": "A fictional participant answers no to all six Stage 1 medical questions. Which step follows in the APSS?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Record their usual activity at each intensity for question 7"
+        },
+        {
+          "id": "b",
+          "text": "Treat the six answers as unlimited exercise clearance"
+        },
+        {
+          "id": "c",
+          "text": "Count Stage 2 risk factors before recording activity"
+        },
+        {
+          "id": "d",
+          "text": "Ask for a personal best in a maximal test"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Question 7 uses the frequency and duration of typical activity to calculate weighted minutes.",
+      "optionFeedback": {
+        "b": "The screen guides decisions and cannot guarantee safety.",
+        "c": "Question 7 completes the Stage 1 activity pathway.",
+        "d": "Screening precedes testing and the next question concerns usual activity."
+      },
+      "sourceRef": "[CANVAS-W02-P426] 2.1 Pre-recorded Learning Material",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w02-court-007",
+      "version": 1,
+      "course": "SPX101",
+      "week": 2,
+      "topic": "Stage 1 decisions",
+      "learningOutcome": "Apply the compulsory Stage 1 decision pathway to a fictional case.",
+      "stem": "Which history directly matches the APSS Stage 1 asthma question?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Usual prescribed inhaler use before a session yesterday"
+        },
+        {
+          "id": "b",
+          "text": "An asthma diagnosis in a parent last year"
+        },
+        {
+          "id": "c",
+          "text": "An asthma attack needing immediate medical attention eight months ago"
+        },
+        {
+          "id": "d",
+          "text": "Hospital treatment for an attack four years ago with none since"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "The item concerns an attack requiring immediate medical attention within the previous 12 months.",
+      "optionFeedback": {
+        "a": "Routine medication use alone does not match this specific item.",
+        "b": "The item asks about the participant's own attacks.",
+        "d": "The stated event falls outside this item's 12-month period."
+      },
+      "sourceRef": "[CANVAS-W02-P426] 2.1 Pre-recorded Learning Material",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w02-court-008",
+      "version": 1,
+      "course": "SPX101",
+      "week": 2,
+      "topic": "Stage 1 decisions",
+      "learningOutcome": "Apply the compulsory Stage 1 decision pathway to a fictional case.",
+      "stem": "A participant with type 2 diabetes is answering the Stage 1 glucose question. Which period does the question address?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Difficulty controlling glucose during the previous three months"
+        },
+        {
+          "id": "b",
+          "text": "Their highest reading at any point in childhood"
+        },
+        {
+          "id": "c",
+          "text": "Activity minutes during the previous seven days"
+        },
+        {
+          "id": "d",
+          "text": "Their family's glucose readings during the previous year"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "The item asks people with diabetes about recent difficulties controlling their blood glucose.",
+      "optionFeedback": {
+        "b": "The item specifies a recent three-month interval.",
+        "c": "Weekly activity is considered separately in question 7.",
+        "d": "The question concerns the participant's own recent control."
+      },
+      "sourceRef": "[CANVAS-W02-P426] 2.1 Pre-recorded Learning Material",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w02-court-009",
+      "version": 1,
+      "course": "SPX101",
+      "week": 2,
+      "topic": "Weighted weekly activity",
+      "learningOutcome": "Calculate and interpret weekly activity using the APSS.",
+      "stem": "A fictional participant reports 20 light, 60 moderate and 25 vigorous minutes in a usual week. All six medical responses are no. What is the weighted total?",
+      "options": [
+        {
+          "id": "a",
+          "text": "105 minutes"
+        },
+        {
+          "id": "b",
+          "text": "190 minutes"
+        },
+        {
+          "id": "c",
+          "text": "110 minutes"
+        },
+        {
+          "id": "d",
+          "text": "130 minutes"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Add 20 + 60 + (2 × 25) to obtain 130 weighted minutes.",
+      "optionFeedback": {
+        "a": "This simply adds all minutes and misses the vigorous weighting.",
+        "b": "Only vigorous or high activity receives double weighting.",
+        "c": "Light activity also contributes to this APSS calculation."
+      },
+      "sourceRef": "[CANVAS-W02-P426] 2.1 Pre-recorded Learning Material",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w02-court-010",
+      "version": 1,
+      "course": "SPX101",
+      "week": 2,
+      "topic": "Weighted weekly activity",
+      "learningOutcome": "Calculate and interpret weekly activity using the APSS.",
+      "stem": "A fictional activity record has two vigorous sessions of 25 minutes each and 40 moderate minutes in a usual week. What is the weighted total?",
+      "options": [
+        {
+          "id": "a",
+          "text": "90 minutes"
+        },
+        {
+          "id": "b",
+          "text": "140 minutes"
+        },
+        {
+          "id": "c",
+          "text": "180 minutes"
+        },
+        {
+          "id": "d",
+          "text": "65 minutes"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "The two sessions give 50 vigorous minutes. Double those 50, then add the 40 moderate minutes.",
+      "optionFeedback": {
+        "a": "This adds the weekly minutes without weighting vigorous activity.",
+        "c": "Moderate minutes count once rather than twice.",
+        "d": "This counts only one vigorous session and omits the weighting."
+      },
+      "sourceRef": "[CANVAS-W02-P426] 2.1 Pre-recorded Learning Material",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w02-court-011",
+      "version": 1,
+      "course": "SPX101",
+      "week": 2,
+      "topic": "Weighted weekly activity",
+      "learningOutcome": "Calculate and interpret weekly activity using the APSS.",
+      "stem": "Six Stage 1 medical responses are no. The weighted activity total is exactly 150 minutes. Which interpretation fits?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Use the below-150 branch because the cutoff must be exceeded"
+        },
+        {
+          "id": "b",
+          "text": "Begin vigorous activity regardless of current intensity"
+        },
+        {
+          "id": "c",
+          "text": "Repeat question 7 until the score changes"
+        },
+        {
+          "id": "d",
+          "text": "Continue current intensity and discuss planned progression with an exercise professional"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Exactly 150 is included in the higher activity category. New intensity or volume still needs appropriate planning.",
+      "optionFeedback": {
+        "a": "The boundary is greater than or equal to 150.",
+        "b": "The branch supports continuing current levels, not a blanket increase.",
+        "c": "A value on the stated boundary is interpretable."
+      },
+      "sourceRef": "[CANVAS-W02-P426] 2.1 Pre-recorded Learning Material",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w02-court-012",
+      "version": 1,
+      "course": "SPX101",
+      "week": 2,
+      "topic": "Weighted weekly activity",
+      "learningOutcome": "Calculate and interpret weekly activity using the APSS.",
+      "stem": "Six medical responses are no and a fictional participant records 80 weighted minutes. Which advice matches the APSS branch?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Begin at high intensity until 150 minutes are accumulated"
+        },
+        {
+          "id": "b",
+          "text": "Start with light to moderate activity and increase gradually"
+        },
+        {
+          "id": "c",
+          "text": "Treat the activity score as a diagnosed condition"
+        },
+        {
+          "id": "d",
+          "text": "Double the number of minutes recorded for all activities"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "The lower activity category supports light to moderate exercise with gradual progression.",
+      "optionFeedback": {
+        "a": "The threshold describes existing activity, not an immediate training dose.",
+        "c": "The score describes exposure to activity and cannot diagnose disease.",
+        "d": "Only vigorous or high minutes are doubled."
+      },
+      "sourceRef": "[CANVAS-W02-P426] 2.1 Pre-recorded Learning Material",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w02-court-013",
+      "version": 1,
+      "course": "SPX101",
+      "week": 2,
+      "topic": "Stage 2 review",
+      "learningOutcome": "Interpret risk-factor information within professional scope.",
+      "stem": "After Stage 1 is completed without a stop response, what is the purpose of Stage 2?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Clear an earlier positive medical response"
+        },
+        {
+          "id": "b",
+          "text": "Diagnose a condition from one risk-factor reading"
+        },
+        {
+          "id": "c",
+          "text": "Review established risk factors with an exercise professional to inform planning"
+        },
+        {
+          "id": "d",
+          "text": "Replace question 7 with a fitness test"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Stage 2 adds context to exercise prescription and professional judgement.",
+      "optionFeedback": {
+        "a": "Stage 2 cannot cancel a Stage 1 stop response.",
+        "b": "Risk-factor screening does not establish a diagnosis.",
+        "d": "The Stage 1 activity calculation and the risk-factor review have different purposes."
+      },
+      "sourceRef": "[CANVAS-W02-P426] 2.1 Pre-recorded Learning Material",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w02-court-014",
+      "version": 1,
+      "course": "SPX101",
+      "week": 2,
+      "topic": "Stage 2 review",
+      "learningOutcome": "Interpret risk-factor information within professional scope.",
+      "stem": "A muscular participant has a high BMI. What is the soundest interpretation in a Stage 2 discussion?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Consider BMI alongside waist measurement and other relevant information"
+        },
+        {
+          "id": "b",
+          "text": "Treat BMI as a direct measurement of body fat percentage"
+        },
+        {
+          "id": "c",
+          "text": "Discard all other risk-factor questions once BMI is known"
+        },
+        {
+          "id": "d",
+          "text": "Assume the BMI proves a specific clinical diagnosis"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "BMI combines height and mass and cannot distinguish muscle from fat or show fat distribution.",
+      "optionFeedback": {
+        "b": "Body-fat percentage is not directly measured by BMI.",
+        "c": "One measure cannot describe the complete risk profile.",
+        "d": "Screening information alone cannot establish a diagnosis."
+      },
+      "sourceRef": "[CANVAS-W02-P426] 2.1 Pre-recorded Learning Material",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w02-court-015",
+      "version": 1,
+      "course": "SPX101",
+      "week": 2,
+      "topic": "Screening purpose",
+      "learningOutcome": "Explain the purpose and limits of the APSS.",
+      "stem": "A student tells a fictional client their Stage 1 responses guarantee a risk-free session. What should the student explain instead?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Risk is determined only by weekly training minutes"
+        },
+        {
+          "id": "b",
+          "text": "Screening guides risk decisions and further guidance when indicated"
+        },
+        {
+          "id": "c",
+          "text": "Stage 2 guarantees safety if every value is typical"
+        },
+        {
+          "id": "d",
+          "text": "A guarantee is appropriate when the participant is young"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "A completed screen supports safer decisions but cannot predict or prevent every adverse event.",
+      "optionFeedback": {
+        "a": "Medical responses and other information matter independently.",
+        "c": "Even a reassuring review cannot guarantee a risk-free session.",
+        "d": "Age alone does not eliminate all exercise-related risk."
+      },
+      "sourceRef": "[CANVAS-W02-P432] 2. Week 2 Learning Outcomes",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w02-court-016",
+      "version": 1,
+      "course": "SPX101",
+      "week": 2,
+      "topic": "Stage 2 review",
+      "learningOutcome": "Interpret risk-factor information within professional scope.",
+      "stem": "In a fictional Stage 2 review, a person says they quit weekly smoking four months ago. How should the assessor handle it?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ignore it because they did not smoke today"
+        },
+        {
+          "id": "b",
+          "text": "Count it only if they previously smoked daily"
+        },
+        {
+          "id": "c",
+          "text": "Record it as relevant recent smoking history"
+        },
+        {
+          "id": "d",
+          "text": "Treat it as a positive answer to the stroke question"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "The Stage 2 prompt includes quitting within the previous six months.",
+      "optionFeedback": {
+        "a": "The screening question includes recent as well as current smoking.",
+        "b": "The prompt also includes weekly smoking.",
+        "d": "Smoking history and a medical history of stroke are separate items."
+      },
+      "sourceRef": "[CANVAS-W02-P426] 2.1 Pre-recorded Learning Material",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w02-court-017",
+      "version": 1,
+      "course": "SPX101",
+      "week": 2,
+      "topic": "Stage 2 review",
+      "learningOutcome": "Interpret risk-factor information within professional scope.",
+      "stem": "A student gets one elevated blood-pressure reading in a fictional Stage 2 review. What is within scope?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Record the reading and seek appropriate professional interpretation"
+        },
+        {
+          "id": "b",
+          "text": "Diagnose hypertension from that reading alone"
+        },
+        {
+          "id": "c",
+          "text": "Dismiss it because the participant has no symptoms"
+        },
+        {
+          "id": "d",
+          "text": "Edit the value to match the participant's usual result"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "A screening reading can flag a risk factor. It cannot by itself diagnose a chronic condition.",
+      "optionFeedback": {
+        "b": "One screening value does not establish a clinical diagnosis.",
+        "c": "Absence of symptoms does not establish that a reading is unimportant.",
+        "d": "The assessor must accurately record the information obtained."
+      },
+      "sourceRef": "[CANVAS-W02-P426] 2.1 Pre-recorded Learning Material",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w02-court-018",
+      "version": 1,
+      "course": "SPX101",
+      "week": 2,
+      "topic": "Professional interviewing",
+      "learningOutcome": "Conduct a respectful, confidential screening interview.",
+      "stem": "A participant answers yes to a Stage 1 medical question and wants to know what it means. Which explanation is best?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The answer identifies the exact cause of their symptoms"
+        },
+        {
+          "id": "b",
+          "text": "A yes means all future exercise is prohibited"
+        },
+        {
+          "id": "c",
+          "text": "A waiver is sufficient to continue the planned test today"
+        },
+        {
+          "id": "d",
+          "text": "The response identifies a possible risk and calls for guidance before testing"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "The student can explain the screening decision without diagnosing the underlying reason.",
+      "optionFeedback": {
+        "a": "The APSS cannot establish an underlying diagnosis.",
+        "b": "The decision is to obtain appropriate guidance before proceeding.",
+        "c": "Signing a waiver cannot replace following the screening pathway."
+      },
+      "sourceRef": "[CANVAS-W02-P430] 2.3 Workshop Activities",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w02-court-019",
+      "version": 1,
+      "course": "SPX101",
+      "week": 2,
+      "topic": "Weighted weekly activity",
+      "learningOutcome": "Calculate and interpret weekly activity using the APSS.",
+      "stem": "A fictional participant describes activity that feels moderately hard and still permits uninterrupted conversation. Which APSS intensity category best fits?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Light because any speech rules out moderate work"
+        },
+        {
+          "id": "b",
+          "text": "Moderate"
+        },
+        {
+          "id": "c",
+          "text": "Vigorous because exertion is perceptible"
+        },
+        {
+          "id": "d",
+          "text": "High because classification depends on duration alone"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "The ability to maintain a conversation is a course cue for moderate intensity.",
+      "optionFeedback": {
+        "a": "People can generally sustain conversation during moderate work.",
+        "c": "Vigorous effort generally interrupts continuous conversation.",
+        "d": "The rating and talk cue are relevant alongside duration."
+      },
+      "sourceRef": "[CANVAS-W02-P426] 2.1 Pre-recorded Learning Material",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w02-court-020",
+      "version": 1,
+      "course": "SPX101",
+      "week": 2,
+      "topic": "Stage 2 review",
+      "learningOutcome": "Interpret risk-factor information within professional scope.",
+      "stem": "A participant discloses taking prescribed medication during the Stage 2 review. Which follow-up suits the screening purpose?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Advise skipping the dose before a fitness test"
+        },
+        {
+          "id": "b",
+          "text": "Infer the diagnosis from the medication name alone"
+        },
+        {
+          "id": "c",
+          "text": "Leave it off the form when the participant looks well"
+        },
+        {
+          "id": "d",
+          "text": "Record its reported purpose and refer medication-specific decisions appropriately"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Medication information can inform planning within scope and indicate a need for professional guidance.",
+      "optionFeedback": {
+        "a": "A student should not make medication changes.",
+        "b": "Medications can have multiple uses. Clarify rather than guessing.",
+        "c": "Appearance does not establish that medication is irrelevant to exercise."
+      },
+      "sourceRef": "[CANVAS-W02-P426] 2.1 Pre-recorded Learning Material",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w02-practice-021",
+      "version": 1,
+      "course": "SPX101",
+      "week": 2,
+      "topic": "Screening sequence",
+      "learningOutcome": "Apply screening sequence to the course content.",
+      "stem": "A venue has set up a maximal cycling test before collecting screening information. Which action puts the decisions in the right order?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Collect screening information during the maximal effort"
+        },
+        {
+          "id": "b",
+          "text": "Use the test result to decide whether screening was needed"
+        },
+        {
+          "id": "c",
+          "text": "Complete the relevant screening before doing the test"
+        },
+        {
+          "id": "d",
+          "text": "Ask only for a recent cycling time and proceed"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "The purpose of screening is to inform the decision about whether and how to test, so it comes first.",
+      "sourceRef": "SPX101 Week 2 tutor knowledge base and Adult Pre-Exercise Screening System (APSS V2)",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. The purpose of screening is to inform the decision about whether and how to test, so it comes first.",
+        "b": "Check which response addresses the situation described. The purpose of screening is to inform the decision about whether and how to test, so it comes first.",
+        "d": "That would leave part of the question unanswered. The purpose of screening is to inform the decision about whether and how to test, so it comes first."
+      }
+    },
+    {
+      "id": "spx101-w02-practice-022",
+      "version": 1,
+      "course": "SPX101",
+      "week": 2,
+      "topic": "Screening judgement",
+      "learningOutcome": "Apply screening judgement to the course content.",
+      "stem": "Why is a negative APSS Stage 1 screen an incomplete description of a person's exercise risk?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It tells the assessor what every later blood test will show"
+        },
+        {
+          "id": "b",
+          "text": "It describes the responses to a defined set of items and the relevant activity branch"
+        },
+        {
+          "id": "c",
+          "text": "It identifies the exact cause of any possible symptom"
+        },
+        {
+          "id": "d",
+          "text": "It establishes how the client will respond to every possible load"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "The screen is one structured source of information. New health changes and other relevant findings can affect the decision.",
+      "sourceRef": "SPX101 Week 2 tutor knowledge base and Adult Pre-Exercise Screening System (APSS V2)",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That conclusion is too broad for the evidence given. The screen is one structured source of information. New health changes and other relevant findings can affect the decision.",
+        "c": "Check which response addresses the situation described. The screen is one structured source of information. New health changes and other relevant findings can affect the decision.",
+        "d": "That conclusion is too broad for the evidence given. The screen is one structured source of information. New health changes and other relevant findings can affect the decision."
+      }
+    },
+    {
+      "id": "spx101-w02-practice-023",
+      "version": 1,
+      "course": "SPX101",
+      "week": 2,
+      "topic": "Information handling",
+      "learningOutcome": "Apply information handling to the course content.",
+      "stem": "An assessor is writing a note after a fictional participant declined to answer a medical screening item. How should the response appear?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Declined or unanswered, with the resulting uncertainty documented"
+        },
+        {
+          "id": "b",
+          "text": "No, because that keeps the form complete"
+        },
+        {
+          "id": "c",
+          "text": "Yes, with an inferred diagnosis entered beside it"
+        },
+        {
+          "id": "d",
+          "text": "Omitted, along with a statement of full clearance"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Missing information remains unknown. A defensible record explains how the gap was handled.",
+      "sourceRef": "SPX101 Week 2 tutor knowledge base and Adult Pre-Exercise Screening System (APSS V2)",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "Check which response addresses the situation described. Missing information remains unknown. A defensible record explains how the gap was handled.",
+        "c": "The information in the case supports a limited decision. Missing information remains unknown. A defensible record explains how the gap was handled.",
+        "d": "Check which response addresses the situation described. Missing information remains unknown. A defensible record explains how the gap was handled."
+      }
+    },
+    {
+      "id": "spx101-w02-practice-024",
+      "version": 1,
+      "course": "SPX101",
+      "week": 2,
+      "topic": "Consent and privacy",
+      "learningOutcome": "Apply consent and privacy to the course content.",
+      "stem": "A pair will practise the interview at a table close to another group. Which arrangement best supports confidentiality?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Read any real health answers aloud for better feedback"
+        },
+        {
+          "id": "b",
+          "text": "Write a friend's full details on the shared whiteboard"
+        },
+        {
+          "id": "c",
+          "text": "Mark unshared answers as no to avoid explaining the change"
+        },
+        {
+          "id": "d",
+          "text": "Offer a more private space or use the supplied fictional case"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "The teaching activity can use a case. Personal screening information needs appropriate privacy.",
+      "sourceRef": "SPX101 Week 2 tutor knowledge base and Adult Pre-Exercise Screening System (APSS V2)",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. The teaching activity can use a case. Personal screening information needs appropriate privacy.",
+        "b": "Check which response addresses the situation described. The teaching activity can use a case. Personal screening information needs appropriate privacy.",
+        "c": "Check which response addresses the situation described. The teaching activity can use a case. Personal screening information needs appropriate privacy."
+      }
+    },
+    {
+      "id": "spx101-w02-practice-025",
+      "version": 1,
+      "course": "SPX101",
+      "week": 2,
+      "topic": "Professional language",
+      "learningOutcome": "Apply professional language to the course content.",
+      "stem": "Which opening statement helps a participant choose whether to share information during the practical?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Say that the practitioner can decide based on appearance first"
+        },
+        {
+          "id": "b",
+          "text": "Give the form without any opportunity to ask questions"
+        },
+        {
+          "id": "c",
+          "text": "Say that declining an item means they fail the practical"
+        },
+        {
+          "id": "d",
+          "text": "Explain why the screen is done, how answers are handled and that a fictional case is available"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Plain explanation supports informed choice, privacy and a meaningful screening conversation.",
+      "sourceRef": "SPX101 Week 2 tutor knowledge base and Adult Pre-Exercise Screening System (APSS V2)",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Plain explanation supports informed choice, privacy and a meaningful screening conversation.",
+        "b": "Check which response addresses the situation described. Plain explanation supports informed choice, privacy and a meaningful screening conversation.",
+        "c": "Check which response addresses the situation described. Plain explanation supports informed choice, privacy and a meaningful screening conversation."
+      }
+    },
+    {
+      "id": "spx101-w02-practice-026",
+      "version": 1,
+      "course": "SPX101",
+      "week": 2,
+      "topic": "Scope",
+      "learningOutcome": "Apply scope to the course content.",
+      "stem": "A fictional participant asks whether a screening answer means they have a specific heart diagnosis. What response is within scope?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Confirm a diagnosis from the checkbox"
+        },
+        {
+          "id": "b",
+          "text": "Tell them they are medically cleared if they feel well now"
+        },
+        {
+          "id": "c",
+          "text": "Explain that the reported answer affects the screening decision and refer for appropriate guidance"
+        },
+        {
+          "id": "d",
+          "text": "Change the answer so the conversation can end"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "A screen flags the need for a next step. It does not diagnose the reason for the response.",
+      "sourceRef": "SPX101 Week 2 tutor knowledge base and Adult Pre-Exercise Screening System (APSS V2)",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "The information in the case supports a limited decision. A screen flags the need for a next step. It does not diagnose the reason for the response.",
+        "b": "Check which response addresses the situation described. A screen flags the need for a next step. It does not diagnose the reason for the response.",
+        "d": "Check which response addresses the situation described. A screen flags the need for a next step. It does not diagnose the reason for the response."
+      }
+    },
+    {
+      "id": "spx101-w02-practice-027",
+      "version": 1,
+      "course": "SPX101",
+      "week": 2,
+      "topic": "Stage 1 history",
+      "learningOutcome": "Apply stage 1 history to the course content.",
+      "stem": "A fictional client is unsure whether an old heart procedure belongs in the screening history. What should be recorded first?",
+      "options": [
+        {
+          "id": "a",
+          "text": "No by default because the procedure was a long time ago"
+        },
+        {
+          "id": "b",
+          "text": "Their actual reported history and any uncertainty, then clarify the relevant response"
+        },
+        {
+          "id": "c",
+          "text": "Their projected test score in place of the history"
+        },
+        {
+          "id": "d",
+          "text": "Only what another participant thinks happened"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Accurate reporting and clarification come before interpreting the applicable Stage 1 question.",
+      "sourceRef": "SPX101 Week 2 tutor knowledge base and Adult Pre-Exercise Screening System (APSS V2)",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Accurate reporting and clarification come before interpreting the applicable Stage 1 question.",
+        "c": "Check which response addresses the situation described. Accurate reporting and clarification come before interpreting the applicable Stage 1 question.",
+        "d": "That would leave part of the question unanswered. Accurate reporting and clarification come before interpreting the applicable Stage 1 question."
+      }
+    },
+    {
+      "id": "spx101-w02-practice-028",
+      "version": 1,
+      "course": "SPX101",
+      "week": 2,
+      "topic": "Stage 1 history",
+      "learningOutcome": "Apply stage 1 history to the course content.",
+      "stem": "A fictional client says they sometimes get unexplained chest discomfort while resting. Which fact matters for the Stage 1 item?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The item includes unexplained discomfort at rest as well as during activity"
+        },
+        {
+          "id": "b",
+          "text": "Only discomfort during competition is relevant"
+        },
+        {
+          "id": "c",
+          "text": "Discomfort at rest goes straight into the weekly minutes calculation"
+        },
+        {
+          "id": "d",
+          "text": "It is a negative response unless the assessor can diagnose it"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Stage 1 asks about reported symptoms, including the relevant chest discomfort at rest. The assessor does not diagnose it.",
+      "sourceRef": "SPX101 Week 2 tutor knowledge base and Adult Pre-Exercise Screening System (APSS V2)",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "That would leave part of the question unanswered. Stage 1 asks about reported symptoms, including the relevant chest discomfort at rest. The assessor does not diagnose it.",
+        "c": "Check which response addresses the situation described. Stage 1 asks about reported symptoms, including the relevant chest discomfort at rest. The assessor does not diagnose it.",
+        "d": "The information in the case supports a limited decision. Stage 1 asks about reported symptoms, including the relevant chest discomfort at rest. The assessor does not diagnose it."
+      }
+    },
+    {
+      "id": "spx101-w02-practice-029",
+      "version": 1,
+      "course": "SPX101",
+      "week": 2,
+      "topic": "Stage 1 history",
+      "learningOutcome": "Apply stage 1 history to the course content.",
+      "stem": "During the interview a case participant reports repeated dizziness during exertion. What is the correct branch if this is a Stage 1 yes?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pause testing and seek appropriate guidance before exercise"
+        },
+        {
+          "id": "b",
+          "text": "Start with a strenuous task to see whether it recurs"
+        },
+        {
+          "id": "c",
+          "text": "Move to Stage 2 and treat the yes as a risk score only"
+        },
+        {
+          "id": "d",
+          "text": "Count training experience as a substitute for the response"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "One applicable positive response among the first six items is sufficient to use the guidance pathway.",
+      "sourceRef": "SPX101 Week 2 tutor knowledge base and Adult Pre-Exercise Screening System (APSS V2)",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "Check which response addresses the situation described. One applicable positive response among the first six items is sufficient to use the guidance pathway.",
+        "c": "That would leave part of the question unanswered. One applicable positive response among the first six items is sufficient to use the guidance pathway.",
+        "d": "Check which response addresses the situation described. One applicable positive response among the first six items is sufficient to use the guidance pathway."
+      }
+    },
+    {
+      "id": "spx101-w02-practice-030",
+      "version": 1,
+      "course": "SPX101",
+      "week": 2,
+      "topic": "Stage 1 history",
+      "learningOutcome": "Apply stage 1 history to the course content.",
+      "stem": "A fictional participant mentions a recent injury that requires special consideration for planned exercise. Which screening item is the logical place to clarify it?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The number of moderate minutes in Question 7"
+        },
+        {
+          "id": "b",
+          "text": "The previous week's sprint distance"
+        },
+        {
+          "id": "c",
+          "text": "An unrelated blood lipid value"
+        },
+        {
+          "id": "d",
+          "text": "Stage 1's other conditions question"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "The other-conditions item is designed to surface exercise-relevant concerns outside the earlier named examples.",
+      "sourceRef": "SPX101 Week 2 tutor knowledge base and Adult Pre-Exercise Screening System (APSS V2)",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. The other-conditions item is designed to surface exercise-relevant concerns outside the earlier named examples.",
+        "b": "Check which response addresses the situation described. The other-conditions item is designed to surface exercise-relevant concerns outside the earlier named examples.",
+        "c": "Check which response addresses the situation described. The other-conditions item is designed to surface exercise-relevant concerns outside the earlier named examples."
+      }
+    },
+    {
+      "id": "spx101-w02-practice-031",
+      "version": 1,
+      "course": "SPX101",
+      "week": 2,
+      "topic": "Stage 1 interpretation",
+      "learningOutcome": "Apply stage 1 interpretation to the course content.",
+      "stem": "Four participants have one medically relevant yes response each, but on different questions among the first six. What is common to their next step?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Only the person with the first question ticked should pause"
+        },
+        {
+          "id": "b",
+          "text": "Each puts their weekly exercise duration ahead of the positive answer"
+        },
+        {
+          "id": "c",
+          "text": "Each uses the pathway to obtain appropriate guidance before exercise"
+        },
+        {
+          "id": "d",
+          "text": "All progress to fitness testing after one minute of rest"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "The same branch applies to any relevant yes among the first six medical items.",
+      "sourceRef": "SPX101 Week 2 tutor knowledge base and Adult Pre-Exercise Screening System (APSS V2)",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That would leave part of the question unanswered. The same branch applies to any relevant yes among the first six medical items.",
+        "b": "Check which response addresses the situation described. The same branch applies to any relevant yes among the first six medical items.",
+        "d": "Check which response addresses the situation described. The same branch applies to any relevant yes among the first six medical items."
+      }
+    },
+    {
+      "id": "spx101-w02-practice-032",
+      "version": 1,
+      "course": "SPX101",
+      "week": 2,
+      "topic": "Stage 1 documentation",
+      "learningOutcome": "Apply stage 1 documentation to the course content.",
+      "stem": "Someone reports they have never been diagnosed with diabetes. What distinction matters when discussing the glucose-control screening item?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It independently diagnoses diabetes in every person"
+        },
+        {
+          "id": "b",
+          "text": "Its specified recent control history applies to people with diabetes"
+        },
+        {
+          "id": "c",
+          "text": "It estimates weekly activity when testing glucose is unavailable"
+        },
+        {
+          "id": "d",
+          "text": "The item applies solely on the basis of the person's age"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "The Stage 1 glucose-control question is framed for people with diabetes and does not establish diagnosis.",
+      "sourceRef": "SPX101 Week 2 tutor knowledge base and Adult Pre-Exercise Screening System (APSS V2)",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "The information in the case supports a limited decision. The Stage 1 glucose-control question is framed for people with diabetes and does not establish diagnosis.",
+        "c": "Check which response addresses the situation described. The Stage 1 glucose-control question is framed for people with diabetes and does not establish diagnosis.",
+        "d": "That would leave part of the question unanswered. The Stage 1 glucose-control question is framed for people with diabetes and does not establish diagnosis."
+      }
+    },
+    {
+      "id": "spx101-w02-practice-033",
+      "version": 1,
+      "course": "SPX101",
+      "week": 2,
+      "topic": "Stage 1 documentation",
+      "learningOutcome": "Apply stage 1 documentation to the course content.",
+      "stem": "A participant reports an asthma episode managed with their usual self-administered medicine and no urgent medical visit. What should the interviewer clarify for the specified asthma item?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Whether they stored the medicine in a particular bag"
+        },
+        {
+          "id": "b",
+          "text": "Whether an attack required immediate medical attention in the relevant 12-month period"
+        },
+        {
+          "id": "c",
+          "text": "Whether every use of a prescribed medicine is a hospital admission"
+        },
+        {
+          "id": "d",
+          "text": "How many minutes of vigorous walking occurred last week"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "The wording looks for an asthma attack requiring immediate medical attention within a specified interval. Clarify the facts without giving clearance.",
+      "sourceRef": "SPX101 Week 2 tutor knowledge base and Adult Pre-Exercise Screening System (APSS V2)",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. The wording looks for an asthma attack requiring immediate medical attention within a specified interval. Clarify the facts without giving clearance.",
+        "c": "That conclusion is too broad for the evidence given. The wording looks for an asthma attack requiring immediate medical attention within a specified interval. Clarify the facts without giving clearance.",
+        "d": "Check which response addresses the situation described. The wording looks for an asthma attack requiring immediate medical attention within a specified interval. Clarify the facts without giving clearance."
+      }
+    },
+    {
+      "id": "spx101-w02-practice-034",
+      "version": 1,
+      "course": "SPX101",
+      "week": 2,
+      "topic": "Stage 1 referral",
+      "learningOutcome": "Apply stage 1 referral to the course content.",
+      "stem": "A case client is going to seek guidance after a Stage 1 yes. What makes a referral useful to the receiving clinician?",
+      "options": [
+        {
+          "id": "a",
+          "text": "State the reported concern, the proposed activity and the guidance requested"
+        },
+        {
+          "id": "b",
+          "text": "Provide a guessed diagnosis and no history"
+        },
+        {
+          "id": "c",
+          "text": "Give only an unweighted exercise total"
+        },
+        {
+          "id": "d",
+          "text": "List private information unrelated to the decision"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Referral communicates relevant information with appropriate consent so the receiving professional understands the question.",
+      "sourceRef": "SPX101 Week 2 tutor knowledge base and Adult Pre-Exercise Screening System (APSS V2)",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "The information in the case supports a limited decision. Referral communicates relevant information with appropriate consent so the receiving professional understands the question.",
+        "c": "That would leave part of the question unanswered. Referral communicates relevant information with appropriate consent so the receiving professional understands the question.",
+        "d": "Check which response addresses the situation described. Referral communicates relevant information with appropriate consent so the receiving professional understands the question."
+      }
+    },
+    {
+      "id": "spx101-w02-practice-035",
+      "version": 1,
+      "course": "SPX101",
+      "week": 2,
+      "topic": "Stage 1 workflow",
+      "learningOutcome": "Apply stage 1 workflow to the course content.",
+      "stem": "A student wants to complete Question 7 even though one of the six earlier responses is missing. What should be verified first?",
+      "options": [
+        {
+          "id": "a",
+          "text": "That the participant has attended the gym once this year"
+        },
+        {
+          "id": "b",
+          "text": "That their pulse is below their watch's average"
+        },
+        {
+          "id": "c",
+          "text": "That there is enough time left for a maximal test"
+        },
+        {
+          "id": "d",
+          "text": "That all six earlier relevant answers are available and no"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Question 7 follows the all-no pathway. Unanswered items cannot establish that branch.",
+      "sourceRef": "SPX101 Week 2 tutor knowledge base and Adult Pre-Exercise Screening System (APSS V2)",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Question 7 follows the all-no pathway. Unanswered items cannot establish that branch.",
+        "b": "Check which response addresses the situation described. Question 7 follows the all-no pathway. Unanswered items cannot establish that branch.",
+        "c": "Check which response addresses the situation described. Question 7 follows the all-no pathway. Unanswered items cannot establish that branch."
+      }
+    },
+    {
+      "id": "spx101-w02-practice-036",
+      "version": 1,
+      "course": "SPX101",
+      "week": 2,
+      "topic": "Activity history",
+      "learningOutcome": "Apply activity history to the course content.",
+      "stem": "Which question helps a participant supply the information needed for Q7 rather than just a vague activity label?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Are you the sporty type?"
+        },
+        {
+          "id": "b",
+          "text": "What is the longest walk you have ever done?"
+        },
+        {
+          "id": "c",
+          "text": "In a typical week, how many minutes do you spend at each intensity?"
+        },
+        {
+          "id": "d",
+          "text": "Which exercise brand do you prefer?"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Q7 depends on usual weekly duration by intensity, which should be clarified with concrete examples where useful.",
+      "sourceRef": "SPX101 Week 2 tutor knowledge base and Adult Pre-Exercise Screening System (APSS V2)",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Q7 depends on usual weekly duration by intensity, which should be clarified with concrete examples where useful.",
+        "b": "Check which response addresses the situation described. Q7 depends on usual weekly duration by intensity, which should be clarified with concrete examples where useful.",
+        "d": "Check which response addresses the situation described. Q7 depends on usual weekly duration by intensity, which should be clarified with concrete examples where useful."
+      }
+    },
+    {
+      "id": "spx101-w02-practice-037",
+      "version": 1,
+      "course": "SPX101",
+      "week": 2,
+      "topic": "Weighted weekly activity",
+      "learningOutcome": "Apply weighted weekly activity to the course content.",
+      "stem": "A cyclist reports 30 minutes of light, 45 moderate and 30 vigorous activity. Which pair correctly distinguishes elapsed and APSS-weighted minutes?",
+      "options": [
+        {
+          "id": "a",
+          "text": "135 elapsed and 105 weighted"
+        },
+        {
+          "id": "b",
+          "text": "105 elapsed and 105 weighted"
+        },
+        {
+          "id": "c",
+          "text": "105 elapsed and 135 weighted"
+        },
+        {
+          "id": "d",
+          "text": "135 elapsed and 180 weighted"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Elapsed time sums all minutes once. The Q7 measure adds a second 30 minutes for the vigorous contribution.",
+      "sourceRef": "SPX101 Week 2 tutor knowledge base and Adult Pre-Exercise Screening System (APSS V2)",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Elapsed time sums all minutes once. The Q7 measure adds a second 30 minutes for the vigorous contribution.",
+        "b": "Check which response addresses the situation described. Elapsed time sums all minutes once. The Q7 measure adds a second 30 minutes for the vigorous contribution.",
+        "d": "Check which response addresses the situation described. Elapsed time sums all minutes once. The Q7 measure adds a second 30 minutes for the vigorous contribution."
+      }
+    },
+    {
+      "id": "spx101-w02-practice-038",
+      "version": 1,
+      "course": "SPX101",
+      "week": 2,
+      "topic": "Weighted weekly activity",
+      "learningOutcome": "Apply weighted weekly activity to the course content.",
+      "stem": "A client has six medical no responses and reports 50 minutes of light movement with 50 vigorous minutes. Which branch does 150 weighted minutes meet?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The below-150 branch because 150 is excluded"
+        },
+        {
+          "id": "b",
+          "text": "The at-least-150 branch, based on current intensity patterns"
+        },
+        {
+          "id": "c",
+          "text": "Automatic permission to start more vigorous training than usual"
+        },
+        {
+          "id": "d",
+          "text": "The Stage 1 positive-medical-answer pathway"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Fifty light minutes plus twice fifty vigorous minutes equals 150, and the threshold includes 150.",
+      "sourceRef": "SPX101 Week 2 tutor knowledge base and Adult Pre-Exercise Screening System (APSS V2)",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Fifty light minutes plus twice fifty vigorous minutes equals 150, and the threshold includes 150.",
+        "c": "Check which response addresses the situation described. Fifty light minutes plus twice fifty vigorous minutes equals 150, and the threshold includes 150.",
+        "d": "Check which response addresses the situation described. Fifty light minutes plus twice fifty vigorous minutes equals 150, and the threshold includes 150."
+      }
+    },
+    {
+      "id": "spx101-w02-practice-039",
+      "version": 1,
+      "course": "SPX101",
+      "week": 2,
+      "topic": "Weighted weekly activity",
+      "learningOutcome": "Apply weighted weekly activity to the course content.",
+      "stem": "A case spends 30 minutes moderate and 10 minutes vigorous one day, and 35 minutes light on another. What does each vigorous minute contribute to Q7?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Two weighted minutes"
+        },
+        {
+          "id": "b",
+          "text": "One weighted minute for every other day"
+        },
+        {
+          "id": "c",
+          "text": "Zero unless it lasts a full hour"
+        },
+        {
+          "id": "d",
+          "text": "The exact same total as any number of light minutes"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Vigorous or high-intensity minutes are weighted twice. Light and moderate count once.",
+      "sourceRef": "SPX101 Week 2 tutor knowledge base and Adult Pre-Exercise Screening System (APSS V2)",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "That conclusion is too broad for the evidence given. Vigorous or high-intensity minutes are weighted twice. Light and moderate count once.",
+        "c": "Check which response addresses the situation described. Vigorous or high-intensity minutes are weighted twice. Light and moderate count once.",
+        "d": "Check which response addresses the situation described. Vigorous or high-intensity minutes are weighted twice. Light and moderate count once."
+      }
+    },
+    {
+      "id": "spx101-w02-practice-040",
+      "version": 1,
+      "course": "SPX101",
+      "week": 2,
+      "topic": "Weighted weekly activity",
+      "learningOutcome": "Apply weighted weekly activity to the course content.",
+      "stem": "An assistant multiplies vigorous session count by two and then adds it to the light minutes. What should be corrected?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Convert the light minutes into session count only"
+        },
+        {
+          "id": "b",
+          "text": "Apply the factor twice for each vigorous session"
+        },
+        {
+          "id": "c",
+          "text": "Double all categories regardless of their intensity"
+        },
+        {
+          "id": "d",
+          "text": "Convert vigorous sessions to weekly minutes before applying the factor"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "The arithmetic requires durations in minutes within each category, with vigorous minutes doubled once.",
+      "sourceRef": "SPX101 Week 2 tutor knowledge base and Adult Pre-Exercise Screening System (APSS V2)",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "That would leave part of the question unanswered. The arithmetic requires durations in minutes within each category, with vigorous minutes doubled once.",
+        "b": "Check which response addresses the situation described. The arithmetic requires durations in minutes within each category, with vigorous minutes doubled once.",
+        "c": "Check which response addresses the situation described. The arithmetic requires durations in minutes within each category, with vigorous minutes doubled once."
+      }
+    },
+    {
+      "id": "spx101-w02-practice-041",
+      "version": 1,
+      "course": "SPX101",
+      "week": 2,
+      "topic": "Intensity interpretation",
+      "learningOutcome": "Apply intensity interpretation to the course content.",
+      "stem": "A fictional test instruction uses the talk test. The person can say some words but cannot comfortably sustain a conversation during a hard bout. Which classification fits best?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Very light effort"
+        },
+        {
+          "id": "b",
+          "text": "Inactivity because speech was possible"
+        },
+        {
+          "id": "c",
+          "text": "A precise diagnosis from pulse alone"
+        },
+        {
+          "id": "d",
+          "text": "Vigorous effort"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "The course's talk-test examples use ability to continue conversation as a cue for relative intensity.",
+      "sourceRef": "SPX101 Week 2 tutor knowledge base and Adult Pre-Exercise Screening System (APSS V2)",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. The course's talk-test examples use ability to continue conversation as a cue for relative intensity.",
+        "b": "Check which response addresses the situation described. The course's talk-test examples use ability to continue conversation as a cue for relative intensity.",
+        "c": "The information in the case supports a limited decision. The course's talk-test examples use ability to continue conversation as a cue for relative intensity."
+      }
+    },
+    {
+      "id": "spx101-w02-practice-042",
+      "version": 1,
+      "course": "SPX101",
+      "week": 2,
+      "topic": "Intensity interpretation",
+      "learningOutcome": "Apply intensity interpretation to the course content.",
+      "stem": "An assessor estimates a client's maximum heart rate from their age. How should it be recorded?",
+      "options": [
+        {
+          "id": "a",
+          "text": "As the person's directly measured maximum"
+        },
+        {
+          "id": "b",
+          "text": "As a diagnosis if actual heart rate differs"
+        },
+        {
+          "id": "c",
+          "text": "As an estimate that can support interpretation alongside other information"
+        },
+        {
+          "id": "d",
+          "text": "As a substitute for the Stage 1 questions"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "An age-based formula provides an estimate, not a measurement of the person or an override of the screening pathway.",
+      "sourceRef": "SPX101 Week 2 tutor knowledge base and Adult Pre-Exercise Screening System (APSS V2)",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. An age-based formula provides an estimate, not a measurement of the person or an override of the screening pathway.",
+        "b": "The information in the case supports a limited decision. An age-based formula provides an estimate, not a measurement of the person or an override of the screening pathway.",
+        "d": "Check which response addresses the situation described. An age-based formula provides an estimate, not a measurement of the person or an override of the screening pathway."
+      }
+    },
+    {
+      "id": "spx101-w02-practice-043",
+      "version": 1,
+      "course": "SPX101",
+      "week": 2,
+      "topic": "Stage 2 workflow",
+      "learningOutcome": "Apply stage 2 workflow to the course content.",
+      "stem": "A case participant completed Stage 1 with no positive medical responses. Why would an exercise professional still discuss Stage 2?",
+      "options": [
+        {
+          "id": "a",
+          "text": "To diagnose every flagged factor from the questionnaire"
+        },
+        {
+          "id": "b",
+          "text": "To identify additional risk factors that may affect exercise decisions"
+        },
+        {
+          "id": "c",
+          "text": "To retroactively remove the requirement for Stage 1"
+        },
+        {
+          "id": "d",
+          "text": "To calculate one exact training response for every person"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Stage 2 can refine decisions about prescription and suitability with professional judgement.",
+      "sourceRef": "SPX101 Week 2 tutor knowledge base and Adult Pre-Exercise Screening System (APSS V2)",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "The information in the case supports a limited decision. Stage 2 can refine decisions about prescription and suitability with professional judgement.",
+        "c": "Check which response addresses the situation described. Stage 2 can refine decisions about prescription and suitability with professional judgement.",
+        "d": "That conclusion is too broad for the evidence given. Stage 2 can refine decisions about prescription and suitability with professional judgement."
+      }
+    },
+    {
+      "id": "spx101-w02-practice-044",
+      "version": 1,
+      "course": "SPX101",
+      "week": 2,
+      "topic": "Stage 2 family history",
+      "learningOutcome": "Apply stage 2 family history to the course content.",
+      "stem": "The case notes list an event in a relative but do not give the relative's age at that event. Which fact is needed to interpret that item?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The relationship and age at the event"
+        },
+        {
+          "id": "b",
+          "text": "The tester's own family history"
+        },
+        {
+          "id": "c",
+          "text": "The participant's preferred running pace"
+        },
+        {
+          "id": "d",
+          "text": "The season in which the screening takes place"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "The APSS family-history item has a relationship and age context. Clarify missing facts rather than assume.",
+      "sourceRef": "SPX101 Week 2 tutor knowledge base and Adult Pre-Exercise Screening System (APSS V2)",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "Check which response addresses the situation described. The APSS family-history item has a relationship and age context. Clarify missing facts rather than assume.",
+        "c": "Check which response addresses the situation described. The APSS family-history item has a relationship and age context. Clarify missing facts rather than assume.",
+        "d": "Check which response addresses the situation described. The APSS family-history item has a relationship and age context. Clarify missing facts rather than assume."
+      }
+    },
+    {
+      "id": "spx101-w02-practice-045",
+      "version": 1,
+      "course": "SPX101",
+      "week": 2,
+      "topic": "Stage 2 body measures",
+      "learningOutcome": "Apply stage 2 body measures to the course content.",
+      "stem": "Why might a student record waist circumference alongside BMI in a Stage 2 discussion?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They describe different information about body size and distribution"
+        },
+        {
+          "id": "b",
+          "text": "Both provide exactly the same measure by definition"
+        },
+        {
+          "id": "c",
+          "text": "Both directly diagnose cardiovascular disease"
+        },
+        {
+          "id": "d",
+          "text": "Waist measurement replaces all other risk assessment items"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "BMI uses mass and height. Waist circumference adds information about central size that BMI alone cannot provide.",
+      "sourceRef": "SPX101 Week 2 tutor knowledge base and Adult Pre-Exercise Screening System (APSS V2)",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "Check which response addresses the situation described. BMI uses mass and height. Waist circumference adds information about central size that BMI alone cannot provide.",
+        "c": "The information in the case supports a limited decision. BMI uses mass and height. Waist circumference adds information about central size that BMI alone cannot provide.",
+        "d": "Check which response addresses the situation described. BMI uses mass and height. Waist circumference adds information about central size that BMI alone cannot provide."
+      }
+    },
+    {
+      "id": "spx101-w02-practice-046",
+      "version": 1,
+      "course": "SPX101",
+      "week": 2,
+      "topic": "Stage 2 records",
+      "learningOutcome": "Apply stage 2 records to the course content.",
+      "stem": "A participant says a blood test was high but has no records and is unsure which result was abnormal. What should the assessor document?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A precise lab result estimated from appearance"
+        },
+        {
+          "id": "b",
+          "text": "A negative finding because no paperwork is available"
+        },
+        {
+          "id": "c",
+          "text": "A diagnosis based on a single vague statement"
+        },
+        {
+          "id": "d",
+          "text": "The report and uncertainty, with appropriate follow-up to clarify the result"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Document what is known and seek clarification. Neither a numerical value nor a negative screen can be inferred from the partial report.",
+      "sourceRef": "SPX101 Week 2 tutor knowledge base and Adult Pre-Exercise Screening System (APSS V2)",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Document what is known and seek clarification. Neither a numerical value nor a negative screen can be inferred from the partial report.",
+        "b": "Check which response addresses the situation described. Document what is known and seek clarification. Neither a numerical value nor a negative screen can be inferred from the partial report.",
+        "c": "The information in the case supports a limited decision. Document what is known and seek clarification. Neither a numerical value nor a negative screen can be inferred from the partial report."
+      }
+    },
+    {
+      "id": "spx101-w02-practice-047",
+      "version": 1,
+      "course": "SPX101",
+      "week": 2,
+      "topic": "Stage 2 records",
+      "learningOutcome": "Apply stage 2 records to the course content.",
+      "stem": "During a case review, a student notices the person takes medicine for blood pressure. What useful information should the note include?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A change to the prescription decided by the student"
+        },
+        {
+          "id": "b",
+          "text": "Only the product colour, as the indication does not matter"
+        },
+        {
+          "id": "c",
+          "text": "Reported medication use and the context of any measurements or further guidance"
+        },
+        {
+          "id": "d",
+          "text": "A claim that medication removes every risk factor"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Medication status and the screening context help interpret findings. Changing a prescription is beyond the exercise student's scope.",
+      "sourceRef": "SPX101 Week 2 tutor knowledge base and Adult Pre-Exercise Screening System (APSS V2)",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. Medication status and the screening context help interpret findings. Changing a prescription is beyond the exercise student's scope.",
+        "b": "That would leave part of the question unanswered. Medication status and the screening context help interpret findings. Changing a prescription is beyond the exercise student's scope.",
+        "d": "That conclusion is too broad for the evidence given. Medication status and the screening context help interpret findings. Changing a prescription is beyond the exercise student's scope."
+      }
+    },
+    {
+      "id": "spx101-w02-practice-048",
+      "version": 1,
+      "course": "SPX101",
+      "week": 2,
+      "topic": "Stage 2 hospital history",
+      "learningOutcome": "Apply stage 2 hospital history to the course content.",
+      "stem": "A person says they were discharged the same day after a hospital procedure. What should be clarified for the admission-history item?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Whether they purchased meals during the stay"
+        },
+        {
+          "id": "b",
+          "text": "Whether it was a relevant admission and when it occurred"
+        },
+        {
+          "id": "c",
+          "text": "Whether their session goal was vigorous that month"
+        },
+        {
+          "id": "d",
+          "text": "Whether they were away overnight on an unrelated trip"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "The Stage 2 history includes relevant day admissions. Clarify timing and context rather than infer no admission from no overnight stay.",
+      "sourceRef": "SPX101 Week 2 tutor knowledge base and Adult Pre-Exercise Screening System (APSS V2)",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. The Stage 2 history includes relevant day admissions. Clarify timing and context rather than infer no admission from no overnight stay.",
+        "c": "Check which response addresses the situation described. The Stage 2 history includes relevant day admissions. Clarify timing and context rather than infer no admission from no overnight stay.",
+        "d": "Check which response addresses the situation described. The Stage 2 history includes relevant day admissions. Clarify timing and context rather than infer no admission from no overnight stay."
+      }
+    },
+    {
+      "id": "spx101-w02-practice-049",
+      "version": 1,
+      "course": "SPX101",
+      "week": 2,
+      "topic": "Stage 2 professional judgement",
+      "learningOutcome": "Apply stage 2 professional judgement to the course content.",
+      "stem": "A case has several additional risk factors after the initial screen. Which decision process fits Stage 2?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Treat every Stage 2 item as the same automatic diagnosis"
+        },
+        {
+          "id": "b",
+          "text": "Consider how the factors combine and whether further appropriate guidance is needed"
+        },
+        {
+          "id": "c",
+          "text": "Discard the results because the first six answers were no"
+        },
+        {
+          "id": "d",
+          "text": "Start the most demanding mode so the next test is informative"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Stage 2 informs exercise prescription and the decision about additional guidance through professional judgement.",
+      "sourceRef": "SPX101 Week 2 tutor knowledge base and Adult Pre-Exercise Screening System (APSS V2)",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "The information in the case supports a limited decision. Stage 2 informs exercise prescription and the decision about additional guidance through professional judgement.",
+        "c": "That approach loses information needed for the decision. Stage 2 informs exercise prescription and the decision about additional guidance through professional judgement.",
+        "d": "Check which response addresses the situation described. Stage 2 informs exercise prescription and the decision about additional guidance through professional judgement."
+      }
+    },
+    {
+      "id": "spx101-w02-practice-050",
+      "version": 1,
+      "course": "SPX101",
+      "week": 2,
+      "topic": "Reassessment",
+      "learningOutcome": "Apply reassessment to the course content.",
+      "stem": "A previously screened fictional client returns after a long absence and reports a material change in health. What should happen before restarting the old plan?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Update the relevant screening information and act on the changed facts"
+        },
+        {
+          "id": "b",
+          "text": "Assume the old questionnaire remains sufficient forever"
+        },
+        {
+          "id": "c",
+          "text": "Put the new report in unrelated notes and begin as planned"
+        },
+        {
+          "id": "d",
+          "text": "Use their past exercise total to override the change"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "A screening decision is based on current relevant information. Changed circumstances can justify reassessment.",
+      "sourceRef": "SPX101 Week 2 tutor knowledge base and Adult Pre-Exercise Screening System (APSS V2)",
+      "difficulty": "advanced",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "b": "That approach loses information needed for the decision. A screening decision is based on current relevant information. Changed circumstances can justify reassessment.",
+        "c": "Check which response addresses the situation described. A screening decision is based on current relevant information. Changed circumstances can justify reassessment.",
+        "d": "Check which response addresses the situation described. A screening decision is based on current relevant information. Changed circumstances can justify reassessment."
+      }
+    },
+    {
+      "id": "spx101-w02-practice-051",
+      "version": 1,
+      "course": "SPX101",
+      "week": 2,
+      "topic": "Professional feedback",
+      "learningOutcome": "Apply professional feedback to the course content.",
+      "stem": "A peer completed the APSS items accurately but gave the case participant a confusing next step. What should feedback target?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Repeat the whole script without explaining any decision"
+        },
+        {
+          "id": "b",
+          "text": "Record the peer's test results as evidence of communication"
+        },
+        {
+          "id": "c",
+          "text": "Ask the participant to infer the branch from the form unassisted"
+        },
+        {
+          "id": "d",
+          "text": "Practice a concise explanation linking the responses to the next action"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "The teaching objective includes explaining the action and rationale in language the person can understand.",
+      "sourceRef": "SPX101 Week 2 tutor knowledge base and Adult Pre-Exercise Screening System (APSS V2)",
+      "difficulty": "beginner",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. The teaching objective includes explaining the action and rationale in language the person can understand.",
+        "b": "Check which response addresses the situation described. The teaching objective includes explaining the action and rationale in language the person can understand.",
+        "c": "That approach loses information needed for the decision. The teaching objective includes explaining the action and rationale in language the person can understand."
+      }
+    },
+    {
+      "id": "spx101-w02-practice-052",
+      "version": 1,
+      "course": "SPX101",
+      "week": 2,
+      "topic": "Decision record",
+      "learningOutcome": "Apply decision record to the course content.",
+      "stem": "What is the most defensible final line in a case assessment note?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Record that future exercise is guaranteed to be safe"
+        },
+        {
+          "id": "b",
+          "text": "Copy another person's notes because the outcome was similar"
+        },
+        {
+          "id": "c",
+          "text": "Summarise the decision, the reason and the agreed next action"
+        },
+        {
+          "id": "d",
+          "text": "Use the score to diagnose an illness despite missing details"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "A factual decision record supports continuity and respects the limits of screening.",
+      "sourceRef": "SPX101 Week 2 tutor knowledge base and Adult Pre-Exercise Screening System (APSS V2)",
+      "difficulty": "intermediate",
+      "readingMs": 3500,
+      "answerWindowMs": 16000,
+      "status": "approved",
+      "optionFeedback": {
+        "a": "Check which response addresses the situation described. A factual decision record supports continuity and respects the limits of screening.",
+        "b": "Check which response addresses the situation described. A factual decision record supports continuity and respects the limits of screening.",
+        "d": "The information in the case supports a limited decision. A factual decision record supports continuity and respects the limits of screening."
+      }
+    }
+  ]
+}

@@ -1,0 +1,1091 @@
+{
+  "packId": "spx101-w05-measurement-quality",
+  "packVersion": 1,
+  "title": "SPX101 Week 5: Measurement Quality (Validity, Reliability & Error)",
+  "course": "SPX101",
+  "description": "40 teacher-approved questions on true score vs error, random vs systematic error, face/content/construct/criterion validity, Bland-Altman plots, intra/inter-rater reliability, sampling rate, and hysteresis.",
+  "approvedBy": "SPX101 Teaching Team (Static Course Snapshot v1.1.0)",
+  "approvedAtIso": "2026-10-12T00:00:00Z",
+  "questions": [
+    {
+      "id": "spx101-w05-001",
+      "version": 1,
+      "course": "SPX101",
+      "week": 5,
+      "topic": "Core Measurement Model",
+      "learningOutcome": "Use the core model: observed score equals true score plus error",
+      "stem": "According to the foundational measurement model in SPX101 Week 5, how is any observed test score related to the athlete's true score?",
+      "options": [
+        { "id": "trueplus", "text": "Observed score equals the true physiological score plus measurement error" },
+        { "id": "exact", "text": "Observed score is always identical to the true score on digital devices" },
+        { "id": "mult", "text": "Observed score equals the true score multiplied by the sample size" },
+        { "id": "zero", "text": "True score is only present when a test is performed inside a laboratory" }
+      ],
+      "correctOptionId": "trueplus",
+      "explanation": "Every measurement is an estimate filtered through an imperfect process: Observed Score = True Score + Error.",
+      "optionFeedback": {
+        "exact": "Digital output still contains measurement error; more decimal places do not make a reading identical to the true score.",
+        "mult": "Sample size is not a multiplier in the measurement model. The observed score combines the true score and error.",
+        "zero": "A true physiological score is the underlying quantity being estimated in any setting, not only in a laboratory."
+      },
+      "sourceRef": "[CANVAS-W05-P450] Week 5 Part 1: Core Measurement Model",
+      "difficulty": "beginner",
+      "readingMs": 2000,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w05-002",
+      "version": 1,
+      "course": "SPX101",
+      "week": 5,
+      "topic": "Validity vs Reliability Relationship",
+      "learningOutcome": "Explain why reliability is essential for validity but does not guarantee correctness by itself",
+      "stem": "Which statement accurately describes the relationship between reliability and validity in sport and clinical measurement?",
+      "options": [
+        { "id": "relval", "text": "A test can be reliable without being valid, but cannot be valid without being reliable" },
+        { "id": "valrel", "text": "A test can be valid even when its results vary wildly and randomly every trial" },
+        { "id": "same", "text": "Any test that produces consistent numbers is automatically valid for every purpose" },
+        { "id": "indep", "text": "Reliability and validity have no mathematical or practical connection" }
+      ],
+      "correctOptionId": "relval",
+      "explanation": "Using the archery bullseye analogy, arrows clustered tightly off-target are reliable (consistent) but not valid; however, you cannot consistently hit the bullseye (valid) without consistency (reliability).",
+      "optionFeedback": {
+        "valrel": "Wildly varying results do not provide the consistency needed to measure the intended target dependably.",
+        "same": "Consistent results can still be consistently off-target. Reliability alone does not establish validity for the intended purpose.",
+        "indep": "The two concepts are connected: consistency supports validity, while validity also requires measuring the intended target."
+      },
+      "sourceRef": "[CANVAS-W05-P450] Week 5 Part 3: Reliability and Validity",
+      "difficulty": "beginner",
+      "readingMs": 2000,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w05-003",
+      "version": 1,
+      "course": "SPX101",
+      "week": 5,
+      "topic": "Types of Validity",
+      "learningOutcome": "Define validity and distinguish face, content, construct, and criterion validity in applied testing",
+      "stem": "When a test simply 'looks like' it measures what it is supposed to measure to an observer or athlete, which form of validity is being described?",
+      "options": [
+        { "id": "face", "text": "Face validity" },
+        { "id": "crit", "text": "Criterion validity" },
+        { "id": "const", "text": "Construct validity" },
+        { "id": "inter", "text": "Inter-rater reliability" }
+      ],
+      "correctOptionId": "face",
+      "explanation": "Face validity refers to whether a test superficially appears to measure the intended target, which is a starting point rather than proof of accuracy.",
+      "optionFeedback": {
+        "crit": "Criterion validity requires comparison with a reference measure; simply looking appropriate is not that comparison.",
+        "const": "Construct validity concerns evidence about the intended construct, rather than appearance alone.",
+        "inter": "Inter-rater reliability concerns agreement between assessors, not whether a test looks appropriate."
+      },
+      "sourceRef": "[CANVAS-W05-P450] Week 5 Part 2: Types of Validity",
+      "difficulty": "beginner",
+      "readingMs": 2000,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w05-004",
+      "version": 1,
+      "course": "SPX101",
+      "week": 5,
+      "topic": "Content Validity",
+      "learningOutcome": "Define validity and distinguish face, content, construct, and criterion validity in applied testing",
+      "stem": "Why does the Timed Up and Go (TUG) test demonstrate strong content validity for assessing functional mobility in patients with Parkinson's disease?",
+      "options": [
+        { "id": "turn", "text": "It includes standing, walking, and a 180-degree turn that commonly triggers gait freezing" },
+        { "id": "sprint", "text": "It requires a 100-metre maximal sprint over hurdles on an outdoor track" },
+        { "id": "camera", "text": "It compares a laser sensor against a twelve-camera 3D motion capture lab" },
+        { "id": "blood", "text": "It directly measures dopamine neurotransmitter concentrations in the brain" }
+      ],
+      "correctOptionId": "turn",
+      "explanation": "Content validity asks whether a test covers all relevant dimensions of the task; for Parkinson's patients, the TUG captures rising, walking, sitting, and the critical turning component.",
+      "optionFeedback": {
+        "sprint": "A maximal hurdles sprint does not describe the TUG or the everyday mobility tasks relevant to this question.",
+        "camera": "Comparison with a reference system concerns criterion validity; this question asks which relevant mobility tasks the TUG includes.",
+        "blood": "The TUG assesses functional movement, not dopamine concentrations. Its relevant content includes standing, walking and turning."
+      },
+      "sourceRef": "[CANVAS-W05-P450] Week 5 Part 2: Content Validity",
+      "difficulty": "intermediate",
+      "readingMs": 2200,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w05-005",
+      "version": 1,
+      "course": "SPX101",
+      "week": 5,
+      "topic": "Criterion Validity",
+      "learningOutcome": "Define validity and distinguish face, content, construct, and criterion validity in applied testing",
+      "stem": "How do researchers establish criterion validity when evaluating a newly developed wearable or optical sensor?",
+      "options": [
+        { "id": "gold", "text": "By comparing the new tool's outputs directly against an established gold-standard measure" },
+        { "id": "survey", "text": "By asking undergraduate students whether the sensor casing looks modern" },
+        { "id": "repeat", "text": "By testing the new sensor twice without comparing it to any reference device" },
+        { "id": "price", "text": "By pricing the sensor higher than competing devices on the commercial market" }
+      ],
+      "correctOptionId": "gold",
+      "explanation": "Criterion validity tests how closely a new measurement tool agrees with an established gold-standard (criterion) reference.",
+      "optionFeedback": {
+        "survey": "Opinions about the casing describe appearance, not agreement with a criterion measurement.",
+        "repeat": "Repeating the sensor can assess consistency, but without a reference it does not establish criterion validity.",
+        "price": "A higher commercial price is not measurement evidence. Criterion validity requires comparison with a reference."
+      },
+      "sourceRef": "[CANVAS-W05-P450] Week 5 Part 2: Criterion Validity",
+      "difficulty": "beginner",
+      "readingMs": 2000,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w05-006",
+      "version": 1,
+      "course": "SPX101",
+      "week": 5,
+      "topic": "Correlation vs Equivalence",
+      "learningOutcome": "Explain why strong correlation alone does not prove measurement equivalence",
+      "stem": "Why can two measurement devices show a very high correlation (or ICC) and yet NOT be interchangeable in practice?",
+      "options": [
+        { "id": "bias", "text": "One device may have a consistent systematic offset (bias) higher or lower than the other" },
+        { "id": "zero", "text": "A correlation near 1.00 means the two devices have zero linear relationship" },
+        { "id": "sample", "text": "High correlation only occurs when both devices are turned off during testing" },
+        { "id": "random", "text": "Correlation measures battery life rather than whether scores rise and fall together" }
+      ],
+      "correctOptionId": "bias",
+      "explanation": "Correlation tracks whether scores rise and fall together; if Device B always reads 0.3 m/s faster than Device A, correlation is perfect (1.0) despite a systematic bias shown on a Bland-Altman plot.",
+      "optionFeedback": {
+        "zero": "A correlation near 1 indicates a strong positive linear relationship, rather than no relationship.",
+        "sample": "High correlation describes how recorded scores vary together; it is not a consequence of switching devices off.",
+        "random": "Correlation concerns relationships between scores, not battery life. A consistent offset can remain despite high correlation."
+      },
+      "sourceRef": "[CANVAS-W05-P450] Week 5 Part 2: Beyond Correlation & Bland-Altman Plots",
+      "difficulty": "intermediate",
+      "readingMs": 2200,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w05-007",
+      "version": 1,
+      "course": "SPX101",
+      "week": 5,
+      "topic": "Mean Absolute Error (MAE)",
+      "learningOutcome": "Interpret criterion-validation outputs including ICC/correlation, mean absolute error, and Bland-Altman patterns",
+      "stem": "If a gold-standard 3D camera records a walking speed of 1.10 m/s and a LiDAR sensor records 1.20 m/s on that trial, what is the absolute error?",
+      "options": [
+        { "id": "010", "text": "0.10 m/s (the magnitude of difference between the two devices)" },
+        { "id": "115", "text": "1.15 m/s (the average speed across the two devices)" },
+        { "id": "230", "text": "2.30 m/s (the sum of the two recorded speeds)" },
+        { "id": "000", "text": "0.00 m/s because both devices measured forward walking" }
+      ],
+      "correctOptionId": "010",
+      "explanation": "Absolute error on a trial is the magnitude of difference between the new tool and the criterion reference: |1.20 - 1.10| = 0.10 m/s.",
+      "optionFeedback": {
+        "115": "1.15 m/s is the average of the readings. Absolute error is the magnitude of their difference: 0.10 m/s.",
+        "230": "Adding the speeds gives 2.30 m/s, but error requires subtracting the criterion value and taking the absolute difference.",
+        "000": "Measuring the same task does not make the readings agree. The readings differ by 0.10 m/s."
+      },
+      "sourceRef": "[CANVAS-W05-P450] Week 5 Part 2: Mean Absolute Error",
+      "difficulty": "beginner",
+      "readingMs": 2000,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w05-008",
+      "version": 1,
+      "course": "SPX101",
+      "week": 5,
+      "topic": "Measurement Interval & Error",
+      "learningOutcome": "Apply context-based validity reasoning across different tasks, speeds, and measurement intervals",
+      "stem": "In the LiDAR validation study, why did the 3-metre timing interval outperform the 0.5-metre flying-run interval?",
+      "options": [
+        { "id": "short", "text": "Over very short, high-speed intervals, small timing or position errors are heavily magnified" },
+        { "id": "laser", "text": "Laser beams cannot travel less than three metres through indoor laboratory air" },
+        { "id": "slow", "text": "Participants walked backward during all three-metre trials in the study" },
+        { "id": "cam", "text": "The 3D motion-capture cameras were switched off during the 0.5-metre trials" }
+      ],
+      "correctOptionId": "short",
+      "explanation": "Over a 0.5 m flying sprint, total transit time is tiny, so any small boundary noise creates a much larger percentage error (worse signal-to-noise ratio) than over a 3 m interval.",
+      "optionFeedback": {
+        "laser": "The explanation concerns error relative to the short transit time, not a minimum distance that laser light can travel.",
+        "slow": "Walking backwards is not the reason given in the study. Short, fast intervals magnify small timing errors.",
+        "cam": "Switching off the reference cameras is not the explanation. The shorter interval has a poorer signal-to-noise ratio."
+      },
+      "sourceRef": "[CANVAS-W05-P450] Week 5 Part 2 & Part 4: Signal-to-Noise and Interval Length",
+      "difficulty": "intermediate",
+      "readingMs": 2200,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w05-009",
+      "version": 1,
+      "course": "SPX101",
+      "week": 5,
+      "topic": "Population Specificity of Validation",
+      "learningOutcome": "Evaluate whether a tool measures the intended construct rather than only appearing plausible",
+      "stem": "What serious clinical risk can arise from applying a submaximal VO2max prediction equation validated on young adults to an older cardiac rehabilitation patient?",
+      "options": [
+        { "id": "over", "text": "It may overestimate true aerobic capacity and clear the patient for unsafe exercise intensity" },
+        { "id": "under", "text": "It converts heart rate into bone density units that cannot be read by cardiologists" },
+        { "id": "none", "text": "Prediction equations work identically across all ages, diseases, and medications" },
+        { "id": "ecg", "text": "Submaximal equations physically interfere with hospital pacemaker batteries" }
+      ],
+      "correctOptionId": "over",
+      "explanation": "Validity is population-specific; using a young-adult equation on an older cardiac patient can overestimate VO2max (e.g., by 8 mL/kg/min) and lead to unsafe exercise prescription.",
+      "optionFeedback": {
+        "under": "The concern is an inaccurate estimate of aerobic capacity, not conversion of heart rate into bone-density units.",
+        "none": "Validity depends on the population and conditions in which an equation is used; it is not automatically transferable.",
+        "ecg": "The risk comes from an unsuitable prediction and exercise prescription, not physical interference with pacemaker batteries."
+      },
+      "sourceRef": "[CANVAS-W05-P450] Week 5 Part 1: Clinical Consequences of Invalid Tools",
+      "difficulty": "intermediate",
+      "readingMs": 2200,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w05-010",
+      "version": 1,
+      "course": "SPX101",
+      "week": 5,
+      "topic": "Forms of Reliability",
+      "learningOutcome": "Distinguish test-retest, intra-rater, inter-rater, and inter-device reliability",
+      "stem": "When two different physiotherapists independently score the same patient's gait video and their scores are compared, which reliability type is being evaluated?",
+      "options": [
+        { "id": "inter", "text": "Inter-rater reliability" },
+        { "id": "intra", "text": "Intra-rater reliability" },
+        { "id": "device", "text": "Inter-device reliability" },
+        { "id": "face", "text": "Face validity" }
+      ],
+      "correctOptionId": "inter",
+      "explanation": "Inter-rater reliability measures consistency between two or more different assessors scoring the same performance.",
+      "optionFeedback": {
+        "intra": "Intra-rater means repeated scoring by the same assessor. This example compares two different physiotherapists.",
+        "device": "The comparison is between assessors, not two measurement devices.",
+        "face": "Face validity concerns whether a test appears appropriate, rather than agreement between assessors."
+      },
+      "sourceRef": "[CANVAS-W05-P450] Week 5 Part 3: Forms of Reliability",
+      "difficulty": "beginner",
+      "readingMs": 2000,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w05-011",
+      "version": 1,
+      "course": "SPX101",
+      "week": 5,
+      "topic": "Intra-Rater vs Test-Retest Reliability",
+      "learningOutcome": "Distinguish test-retest, intra-rater, inter-rater, and inter-device reliability",
+      "stem": "What distinguishes intra-rater reliability from inter-rater reliability in movement screening?",
+      "options": [
+        { "id": "same", "text": "Intra-rater examines whether the same assessor gives consistent scores across repeated scorings" },
+        { "id": "thirty", "text": "Intra-rater requires at least thirty different clinicians from separate hospitals" },
+        { "id": "brand", "text": "Intra-rater compares two different brands of force platforms under mechanical load" },
+        { "id": "gold", "text": "Intra-rater compares a stopwatch against a 3D motion-capture camera system" }
+      ],
+      "correctOptionId": "same",
+      "explanation": "Intra-rater reliability evaluates consistency within a single assessor across repeated scorings, whereas inter-rater evaluates agreement across different assessors.",
+      "optionFeedback": {
+        "thirty": "The defining feature is repeated scoring by one assessor, not a requirement for many different clinicians.",
+        "brand": "Comparing different force-platform brands concerns devices, not consistency within one assessor.",
+        "gold": "Comparing a stopwatch with a reference system concerns criterion validity, not repeated scoring by one assessor."
+      },
+      "sourceRef": "[CANVAS-W05-P450] Week 5 Part 3: Intra-Rater vs Inter-Rater",
+      "difficulty": "beginner",
+      "readingMs": 2000,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w05-012",
+      "version": 1,
+      "course": "SPX101",
+      "week": 5,
+      "topic": "False Precision in Rating Scales",
+      "learningOutcome": "Evaluate common inter-rater challenges in subjective coaching and clinical scoring",
+      "stem": "Why did collapsing the clinical gait impairment scale from five categories (0–4) into a binary classification (impaired vs unimpaired) improve accuracy and agreement?",
+      "options": [
+        { "id": "falsep", "text": "Overly fine scales can introduce 'false precision' and greater disagreement between raters" },
+        { "id": "math", "text": "Computers cannot store numbers larger than one in machine-learning models" },
+        { "id": "healthy", "text": "All participants with acquired brain injury suddenly recovered during the study" },
+        { "id": "camera", "text": "Binary scales double the frame rate of standard smartphone video cameras" }
+      ],
+      "correctOptionId": "falsep",
+      "explanation": "Granular subjective scales (like 0–100 or 0–4 with subtle boundaries) often create false precision and rater disagreement, whereas well-defined simpler categories improve reliability.",
+      "optionFeedback": {
+        "math": "The issue is ambiguity between subtle rating categories, not a computer limitation on storing numbers.",
+        "healthy": "Simplifying a classification can improve agreement; it does not mean participants recovered clinically.",
+        "camera": "Changing rating categories does not change the camera frame rate. Clearer categories reduce rater disagreement."
+      },
+      "sourceRef": "[CANVAS-W05-P450] Week 5 Part 3: False Precision and Category Collapsing",
+      "difficulty": "intermediate",
+      "readingMs": 2200,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w05-013",
+      "version": 1,
+      "course": "SPX101",
+      "week": 5,
+      "topic": "Weighted Kappa & Chance Agreement",
+      "learningOutcome": "Use the gait machine-learning case example to discuss reducing assessor variability",
+      "stem": "Why do reliability researchers use statistics like weighted kappa when evaluating agreement between clinical raters?",
+      "options": [
+        { "id": "chance", "text": "It quantifies agreement between raters beyond what would be expected by random chance alone" },
+        { "id": "mass", "text": "It adjusts the patient's walking speed for the weight of their shoes and clothing" },
+        { "id": "temp", "text": "It corrects load-cell voltage drift caused by warm summer laboratory temperatures" },
+        { "id": "hertz", "text": "It converts a 10 Hz sampling rate into an 80 Hz sampling rate automatically" }
+      ],
+      "correctOptionId": "chance",
+      "explanation": "Even random guessing produces some coincidental agreement; weighted kappa measures inter-rater agreement above and beyond chance.",
+      "optionFeedback": {
+        "mass": "Weighted kappa concerns agreement between raters, not the physical mass of shoes or clothing.",
+        "temp": "Thermal drift is an instrument-error issue; kappa evaluates rater agreement beyond chance.",
+        "hertz": "Kappa does not change sampling frequency. It quantifies agreement after accounting for chance."
+      },
+      "sourceRef": "[CANVAS-W05-P450] Week 5 Part 3: Judging Consistency with Weighted Kappa",
+      "difficulty": "advanced",
+      "readingMs": 2200,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w05-014",
+      "version": 1,
+      "course": "SPX101",
+      "week": 5,
+      "topic": "Random vs Systematic Error",
+      "learningOutcome": "Differentiate random and systematic error and describe how each affects interpretation",
+      "stem": "How does systematic measurement error differ from random measurement error?",
+      "options": [
+        { "id": "sys", "text": "Systematic error pushes measurements consistently in one direction; random error fluctuates unpredictably" },
+        { "id": "rand", "text": "Systematic error changes direction every millisecond; random error is a fixed constant offset" },
+        { "id": "zero", "text": "Random error only occurs on broken devices, whereas systematic error cannot be measured" },
+        { "id": "same", "text": "Systematic error and random error are two names for the exact same phenomenon" }
+      ],
+      "correctOptionId": "sys",
+      "explanation": "Random error is unpredictable noise oscillating around the signal, whereas systematic error is a consistent directional bias or offset (e.g., always reading faster or heavier).",
+      "optionFeedback": {
+        "rand": "This reverses the definitions: a consistent directional offset is systematic; unpredictable fluctuations are random.",
+        "zero": "Random noise can occur in functioning measurements, and a systematic offset can be investigated against a reference.",
+        "same": "The terms identify different patterns of error: directional bias versus unpredictable variation."
+      },
+      "sourceRef": "[CANVAS-W05-P450] Week 5 Part 4: Random vs Systematic Error",
+      "difficulty": "beginner",
+      "readingMs": 2000,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w05-015",
+      "version": 1,
+      "course": "SPX101",
+      "week": 5,
+      "topic": "Hysteresis in Force Sensors",
+      "learningOutcome": "Identify common error sources across instrument, procedural, biological, and sampling factors",
+      "stem": "In the context of load cells and force platforms, what is hysteresis?",
+      "options": [
+        { "id": "base", "text": "Failure of the sensor reading to return immediately to the same baseline after load is removed" },
+        { "id": "angle", "text": "The maximum knee flexion angle achieved during a counter-movement vertical jump" },
+        { "id": "wifi", "text": "Loss of wireless Bluetooth packets when a participant walks behind a brick wall" },
+        { "id": "rater", "text": "Disagreement between two coaches rating the same athlete's shooting technique" }
+      ],
+      "correctOptionId": "base",
+      "explanation": "Hysteresis occurs when a sensor's output differs during loading versus unloading (or fails to return cleanly to zero baseline after a load is applied and removed).",
+      "optionFeedback": {
+        "angle": "Knee angle is a movement outcome. Hysteresis describes the sensor response during loading and unloading.",
+        "wifi": "Lost wireless packets describe communication failure, not the sensor returning differently after loading.",
+        "rater": "Assessor disagreement concerns reliability between raters; hysteresis concerns the instrument response to load history."
+      },
+      "sourceRef": "[CANVAS-W05-P450] Week 5 Part 4: Hysteresis and Instrument Error",
+      "difficulty": "intermediate",
+      "readingMs": 2200,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w05-016",
+      "version": 1,
+      "course": "SPX101",
+      "week": 5,
+      "topic": "Sensor Non-Linearity",
+      "learningOutcome": "Identify common error sources across instrument, procedural, biological, and sampling factors",
+      "stem": "A scale reads 10 kg when a 10 kg mass is placed on it, 20 kg for 20 kg, but only 25 kg when 30 kg is applied. Which instrument error is present?",
+      "options": [
+        { "id": "nonlin", "text": "Non-linearity across the measurement range" },
+        { "id": "inter", "text": "Inter-rater subjective scoring bias" },
+        { "id": "circ", "text": "Circadian biological rhythm variability" },
+        { "id": "face", "text": "Lack of superficial face validity" }
+      ],
+      "correctOptionId": "nonlin",
+      "explanation": "Linearity requires equal increments of mechanical load to produce proportional increments in sensor output across the full operating range.",
+      "optionFeedback": {
+        "inter": "The example compares known loads with instrument output, not subjective scores from different raters.",
+        "circ": "Circadian variation concerns biological changes over time; this pattern is a non-proportional instrument response across loads.",
+        "face": "The evidence is numerical across the operating range, rather than the superficial appearance of the test."
+      },
+      "sourceRef": "[CANVAS-W05-P450] Week 5 Part 4: Non-Linearity in Force Testing",
+      "difficulty": "intermediate",
+      "readingMs": 2000,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w05-017",
+      "version": 1,
+      "course": "SPX101",
+      "week": 5,
+      "topic": "Sampling Rate & Dynamic Tasks",
+      "learningOutcome": "Explain how task speed and sampling rate influence error in dynamic measurements",
+      "stem": "Why did the modified bathroom scales show slightly greater error during rapid sit-to-stand tasks than during slow weight shifts at their default 10 Hz setting?",
+      "options": [
+        { "id": "hz", "text": "Sampling only 10 times per second can miss rapid force peaks during fast movements" },
+        { "id": "break", "text": "Standing up quickly shuts off the electrical battery inside digital scales" },
+        { "id": "heavy", "text": "Human body mass permanently doubles whenever a person performs a sit-to-stand" },
+        { "id": "gold", "text": "Laboratory force plates cannot record vertical force during sitting movements" }
+      ],
+      "correctOptionId": "hz",
+      "explanation": "A 10 Hz sampling rate (10 samples/s) is sufficient for static or slow weight shifts, but fast dynamic tasks require higher sampling (e.g., 80 Hz) to capture rapid force changes accurately.",
+      "optionFeedback": {
+        "break": "The explanation is insufficient sampling of rapid force changes, not the battery shutting off.",
+        "heavy": "Rapid movement can change measured force, but it does not permanently double the person’s body mass.",
+        "gold": "The problem described is the modified scale’s sampling rate, not an inability of the reference force plate to record vertical force."
+      },
+      "sourceRef": "[CANVAS-W05-P450] Week 5 Part 4: Sampling Rate and Movement Speed",
+      "difficulty": "intermediate",
+      "readingMs": 2200,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w05-018",
+      "version": 1,
+      "course": "SPX101",
+      "week": 5,
+      "topic": "Signal-to-Noise Ratio",
+      "learningOutcome": "Interpret practical error indicators such as mean absolute error and signal-to-noise behaviour",
+      "stem": "In the bathroom scale validation study, why did observers notice small weight additions sooner on the modified scale trace than on the lab force plate trace?",
+      "options": [
+        { "id": "snr", "text": "The modified scales had lower baseline signal noise, making subtle force changes easier to see" },
+        { "id": "color", "text": "The laboratory force plate trace was invisible on the projector screen" },
+        { "id": "fake", "text": "The observers were told in advance which trace belonged to the bathroom scale" },
+        { "id": "zero", "text": "The laboratory force plate was disconnected from its amplifier during the test" }
+      ],
+      "correctOptionId": "snr",
+      "explanation": "High-capacity lab impact plates had more baseline oscillation (noise), whereas the modified bathroom scales had a cleaner baseline (higher signal-to-noise ratio for small loads).",
+      "optionFeedback": {
+        "color": "The explanation concerns lower baseline noise on the modified scale trace, not an invisible reference trace.",
+        "fake": "Advance identification of the traces is not the stated explanation. The relevant difference is signal noise.",
+        "zero": "A disconnected reference would not explain the observed comparison of signal traces. Baseline noise affected small-change visibility."
+      },
+      "sourceRef": "[CANVAS-W05-P450] Week 5 Part 4: Signal Noise in Force Traces",
+      "difficulty": "intermediate",
+      "readingMs": 2200,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w05-019",
+      "version": 1,
+      "course": "SPX101",
+      "week": 5,
+      "topic": "Environmental & Instrument Drift",
+      "learningOutcome": "Identify common error sources across instrument, procedural, biological, and sampling factors",
+      "stem": "How can testing athletes in winter and re-testing them in a hot summer gym with temperature-sensitive load cells distort research conclusions?",
+      "options": [
+        { "id": "temp", "text": "Thermal drift in the sensor can create an artificial score change mistaken for a training effect" },
+        { "id": "gravity", "text": "Earth's gravitational pull is twenty percent stronger during summer months" },
+        { "id": "valid", "text": "Heat automatically increases the criterion validity of uncalibrated strain gauges" },
+        { "id": "none", "text": "Temperature only affects wooden rulers and never affects electronic load cells" }
+      ],
+      "correctOptionId": "temp",
+      "explanation": "Heat and electrical warm-up can cause load-cell calibration drift, inflating or distorting observed effect sizes if attributed to the athlete rather than the instrument.",
+      "optionFeedback": {
+        "gravity": "A large seasonal change in gravity is not the mechanism described; temperature-related sensor drift can alter readings.",
+        "valid": "Heat does not automatically validate an uncalibrated sensor. It can introduce calibration drift and bias the comparison.",
+        "none": "Electronic load cells can be temperature-sensitive; the effect is not limited to wooden rulers."
+      },
+      "sourceRef": "[CANVAS-W05-P450] Week 5 Part 1: Flawed Research and Instrument Error",
+      "difficulty": "intermediate",
+      "readingMs": 2000,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w05-020",
+      "version": 1,
+      "course": "SPX101",
+      "week": 5,
+      "topic": "Biological Sources of Error",
+      "learningOutcome": "Apply protocol controls to improve repeatability across sessions",
+      "stem": "Why do sport scientists standardize the time of day, hydration status, and prior exercise before repeating a performance test?",
+      "options": [
+        { "id": "bio", "text": "To minimize biological variability such as circadian rhythm and acute fatigue" },
+        { "id": "hyst", "text": "To eliminate electronic hysteresis inside the plastic timing gate reflectors" },
+        { "id": "inter", "text": "To change an intra-rater study into a criterion validity study" },
+        { "id": "digit", "text": "To prevent analog-to-digital integer rounding inside the computer processor" }
+      ],
+      "correctOptionId": "bio",
+      "explanation": "Circadian rhythm, hydration, and residual fatigue are biological error sources that vary from day to day; standardizing test conditions improves test-retest reliability.",
+      "optionFeedback": {
+        "hyst": "Standardising participant conditions addresses biological variation, not electronic sensor hysteresis.",
+        "inter": "Controlling test conditions does not change a study into a comparison with a criterion reference.",
+        "digit": "Time of day, hydration and prior exercise affect the participant, rather than computer integer rounding."
+      },
+      "sourceRef": "[CANVAS-W05-P450] Week 5 Part 1: Biological Factors in Measurement Error",
+      "difficulty": "beginner",
+      "readingMs": 2000,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w05-021",
+      "version": 1,
+      "course": "SPX101",
+      "week": 5,
+      "topic": "GPS Error in Load Management",
+      "learningOutcome": "Connect measurement quality to load monitoring, triage, and progression decisions",
+      "stem": "An athlete runs 100 km in a week. A valid GPS unit (±2% error) reads 98–102 km, whereas a poor unit (±15% error) reads 85–115 km. What is the practical risk of the poor unit?",
+      "options": [
+        { "id": "load", "text": "It can mask overload or falsely suggest fatigue, leading to under-recovery or suboptimal training" },
+        { "id": "sat", "text": "A 15% GPS error makes the athlete physically run 15 km backwards during matches" },
+        { "id": "hr", "text": "Distance error has no effect on how coaches plan weekly training volume" },
+        { "id": "none", "text": "Both units are equally fit for fine-tuning elite weekly running prescriptions" }
+      ],
+      "correctOptionId": "load",
+      "explanation": "A ±15% distance error (30 km uncertainty band on 100 km) can cause staff to push an already overloaded athlete into injury or hold back an athlete who needs stimulus.",
+      "optionFeedback": {
+        "sat": "GPS error changes the recorded distance, not the physical direction or distance the athlete actually ran.",
+        "hr": "Coaches use distance to manage load, so large distance error can mislead the training decision.",
+        "none": "A much wider uncertainty band can hide meaningful differences, making the units unequal for fine adjustments to training."
+      },
+      "sourceRef": "[CANVAS-W05-P450] Week 5 Part 1: GPS Tracking Error Example",
+      "difficulty": "beginner",
+      "readingMs": 2200,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w05-022",
+      "version": 1,
+      "course": "SPX101",
+      "week": 5,
+      "topic": "NBA Combine Vertical Jump Error",
+      "learningOutcome": "Use error-aware reasoning when deciding if change is meaningful",
+      "stem": "What does the Week 5 NBA Draft Combine vertical jump interactive demonstrate about traditional reach-and-slap jump measurement?",
+      "options": [
+        { "id": "rank", "text": "Measurement error in standing reach and jump vanes can substantially reorder athlete rankings" },
+        { "id": "perf", "text": "Mechanical slap-vane devices have zero measurement error to the nearest micrometre" },
+        { "id": "wings", "text": "Vertical jump height depends only on shoe colour and never on lower-body impulse" },
+        { "id": "draft", "text": "NBA teams never record vertical jump scores during pre-draft evaluations" }
+      ],
+      "correctOptionId": "rank",
+      "explanation": "Traditional combine jump testing contains enough measurement error (including standing-reach manipulation and vane spacing) to scramble athlete rankings when small differences separate players.",
+      "optionFeedback": {
+        "perf": "Reach-and-slap measurements contain error; displaying a score does not establish micrometre-level accuracy.",
+        "wings": "Shoe colour is not the explanation for the ranking changes. The interactive highlights measurement error in reach and vane readings.",
+        "draft": "The interactive examines how recorded jump scores can mis-rank athletes, rather than claiming that scores are never recorded."
+      },
+      "sourceRef": "[CANVAS-W05-P451] Week 5.2 Knowledge Interactive: NBA Draft Jump Error",
+      "difficulty": "beginner",
+      "readingMs": 2000,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w05-023",
+      "version": 1,
+      "course": "SPX101",
+      "week": 5,
+      "topic": "Fit-for-Purpose Judgment",
+      "learningOutcome": "Make fit-for-purpose decisions by judging whether uncertainty is acceptable for the use case",
+      "stem": "Since no measurement instrument has zero error, what is the central question a practitioner must ask before using a tool?",
+      "options": [
+        { "id": "fit", "text": "Is the level of measurement uncertainty small enough for the specific decision I need to make?" },
+        { "id": "zero", "text": "Can I wait until an instrument with absolute zero error is invented before testing?" },
+        { "id": "brand", "text": "Is this tool the most expensive model listed in the laboratory catalogue?" },
+        { "id": "ignore", "text": "Can I ignore measurement error as long as I report numbers to four decimal places?" }
+      ],
+      "correctOptionId": "fit",
+      "explanation": "Because every tool contains some error, professional judgment rests on whether the tool is 'fit for purpose'—meaning its error is smaller than the change or threshold that matters.",
+      "optionFeedback": {
+        "zero": "Waiting for a zero-error instrument avoids the real decision: whether the available uncertainty is acceptable for this purpose.",
+        "brand": "Price does not establish that error is small enough for the decision. Fitness for purpose depends on measurement performance.",
+        "ignore": "Extra decimal places do not remove uncertainty. Error still has to be compared with the meaningful change or threshold."
+      },
+      "sourceRef": "[CANVAS-W05-P450] Week 5 Part 4: Fit-for-Purpose Decisions",
+      "difficulty": "beginner",
+      "readingMs": 2000,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w05-024",
+      "version": 1,
+      "course": "SPX101",
+      "week": 5,
+      "topic": "Associated Reaction in Clinical Gait",
+      "learningOutcome": "Use the gait machine-learning case example to discuss reducing assessor variability",
+      "stem": "In the Week 5 clinical gait study of participants with acquired brain injury, what caused the involuntary elbow flexion ('associated reaction') during walking?",
+      "options": [
+        { "id": "overflow", "text": "Motor overflow during the effort of walking stimulated involuntary biceps contraction" },
+        { "id": "weight", "text": "Participants were instructed to carry a heavy dumbbell in their left hand" },
+        { "id": "cold", "text": "The laboratory temperature was kept below freezing to induce shivering" },
+        { "id": "balance", "text": "Clinicians tied the participant's arm in a sling before recording video" }
+      ],
+      "correctOptionId": "overflow",
+      "explanation": "In patients with acquired brain injury, relatively high-effort tasks like walking can trigger motor overflow (an associated reaction) that stimulates involuntary upper-limb flexion.",
+      "optionFeedback": {
+        "weight": "The flexion described was involuntary motor overflow during walking, not a deliberately loaded dumbbell task.",
+        "cold": "Shivering in a freezing room is not the mechanism described in the gait study.",
+        "balance": "Restraining the arm in a sling is not the cause described; the associated reaction arose during the effort of walking."
+      },
+      "sourceRef": "[CANVAS-W05-P450] Week 5 Part 3: Machine Learning and Clinical Gait Scoring",
+      "difficulty": "intermediate",
+      "readingMs": 2200,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w05-025",
+      "version": 1,
+      "course": "SPX101",
+      "week": 5,
+      "topic": "Machine Learning & Inter-Rater Reliability",
+      "learningOutcome": "Use the gait machine-learning case example to discuss reducing assessor variability",
+      "stem": "What was the main clinical benefit of training a pose-tracking machine-learning model on ratings from three expert physiotherapists?",
+      "options": [
+        { "id": "pocket", "text": "It provided consistent expert-level scoring across clinics without individual rater drift" },
+        { "id": "surgery", "text": "It cured acquired brain injuries without requiring physical rehabilitation" },
+        { "id": "replace", "text": "It proved that human clinicians always agree 100% of the time on 5-point scales" },
+        { "id": "force", "text": "It measured ground reaction force in newtons without needing any camera" }
+      ],
+      "correctOptionId": "pocket",
+      "explanation": "Because even expert clinicians show only moderate inter-rater agreement, an automated pose-tracking model acts like a consistent 'expert in your pocket' across hospitals and regional clinics.",
+      "optionFeedback": {
+        "surgery": "Consistent scoring is an assessment benefit; it is not evidence that a model cures brain injury or replaces rehabilitation.",
+        "replace": "The motivation was inconsistency between raters, rather than proof that clinicians already agree perfectly.",
+        "force": "This example concerns pose-based movement ratings, not direct ground-reaction-force measurement without a camera."
+      },
+      "sourceRef": "[CANVAS-W05-P450] Week 5 Part 3: Machine Learning Case Study Findings",
+      "difficulty": "intermediate",
+      "readingMs": 2000,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w05-026",
+      "version": 1,
+      "course": "SPX101",
+      "week": 5,
+      "topic": "Improving Human Rater Reliability",
+      "learningOutcome": "Apply protocol controls to improve repeatability across sessions",
+      "stem": "When human observation is required for movement screening or technique scoring, which strategy best improves inter-rater reliability?",
+      "options": [
+        { "id": "clear", "text": "Use clearly defined scoring criteria, rater training, and simpler category boundaries" },
+        { "id": "scale100", "text": "Expand the rating scale from five points to one hundred unanchored points" },
+        { "id": "secret", "text": "Let each coach invent their own private criteria during the testing session" },
+        { "id": "memory", "text": "Wait three weeks after the session to score the athlete from memory" }
+      ],
+      "correctOptionId": "clear",
+      "explanation": "Clear operational criteria, standardized rater training, and avoiding overly granular scales reduce subjective interpretation differences between raters.",
+      "optionFeedback": {
+        "scale100": "More unanchored categories can create additional ambiguity instead of improving agreement.",
+        "secret": "Private, changing criteria make assessors less comparable; shared operational definitions support agreement.",
+        "memory": "Delayed scoring from memory adds uncertainty rather than standardising how the movement is rated."
+      },
+      "sourceRef": "[CANVAS-W05-P450] Week 5 Part 3: Reducing Variation in Reliability",
+      "difficulty": "beginner",
+      "readingMs": 2000,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w05-027",
+      "version": 1,
+      "course": "SPX101",
+      "week": 5,
+      "topic": "Bland-Altman Analysis",
+      "learningOutcome": "Interpret criterion-validation outputs including ICC/correlation, mean absolute error, and Bland-Altman patterns",
+      "stem": "On a Bland-Altman plot comparing two speed sensors, what does a mean difference line sitting close to 0.00 indicate?",
+      "options": [
+        { "id": "lowbias", "text": "Minimal systematic bias on average between the two measurement systems" },
+        { "id": "zeroic", "text": "Zero correlation between the speeds recorded by the two systems" },
+        { "id": "broken", "text": "Both sensors recorded a speed of 0.00 m/s for every participant" },
+        { "id": "inf", "text": "Infinite random error across all walking and running velocities" }
+      ],
+      "correctOptionId": "lowbias",
+      "explanation": "In a Bland-Altman plot, the central horizontal line represents the mean difference (bias) between devices; a mean near zero indicates little systematic offset between them.",
+      "optionFeedback": {
+        "zeroic": "The central line represents the average difference between devices, not their correlation.",
+        "broken": "A mean difference near zero means average readings agree; it does not mean all recorded speeds were zero.",
+        "inf": "Average bias and the spread of differences are different features. A near-zero mean alone does not imply infinite random error."
+      },
+      "sourceRef": "[CANVAS-W05-P450] Week 5 Part 2: Bland-Altman Plots",
+      "difficulty": "intermediate",
+      "readingMs": 2000,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w05-028",
+      "version": 1,
+      "course": "SPX101",
+      "week": 5,
+      "topic": "Stopwatch Human Reaction Error",
+      "learningOutcome": "Identify common error sources across instrument, procedural, biological, and sampling factors",
+      "stem": "Why is manual stopwatch timing particularly unreliable for short sprints or 4-metre clinical walk tests?",
+      "options": [
+        { "id": "react", "text": "Human thumb reaction time at start and finish is large relative to the short total duration" },
+        { "id": "quartz", "text": "Digital smartphone crystals lose several minutes over a four-second period" },
+        { "id": "light", "text": "Light travels too slowly across a four-metre room for human vision" },
+        { "id": "batt", "text": "Stopwatches only function outdoors when connected to GPS satellites" }
+      ],
+      "correctOptionId": "react",
+      "explanation": "Human visual judgment and thumb reaction time at both the start line and finish line introduce substantial error relative to a short 3–4 second test window.",
+      "optionFeedback": {
+        "quartz": "The stated problem is start/finish reaction and visual judgement, not minutes of clock drift within a short test.",
+        "light": "The relevant delay is human reaction and judgement, not light travelling across the room.",
+        "batt": "The timing error discussed does not depend on a GPS connection or outdoor use."
+      },
+      "sourceRef": "[CANVAS-W05-P450] Week 5 Part 2: Stopwatch Error in Short Tests",
+      "difficulty": "beginner",
+      "readingMs": 2000,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w05-029",
+      "version": 1,
+      "course": "SPX101",
+      "week": 5,
+      "topic": "Inter-Device Reliability",
+      "learningOutcome": "Distinguish test-retest, intra-rater, inter-rater, and inter-device reliability",
+      "stem": "In the Bunnings bathroom scale study, testing two units of the $10 model and two units of the $30 model under identical loads evaluated which property?",
+      "options": [
+        { "id": "interdev", "text": "Inter-device consistency across units and models" },
+        { "id": "intrarat", "text": "Intra-rater subjective video scoring consistency" },
+        { "id": "faceval", "text": "Superficial face validity of aerobic endurance" },
+        { "id": "circad", "text": "Circadian variation in human core temperature" }
+      ],
+      "correctOptionId": "interdev",
+      "explanation": "Comparing multiple physical units and models under the same mechanical loads tests inter-device reliability (consistency across equipment units).",
+      "optionFeedback": {
+        "intrarat": "The comparison is between equipment units under matched loads, not repeated video ratings by one assessor.",
+        "faceval": "This is a comparison of force-measurement consistency, not the appearance of an endurance test.",
+        "circad": "Identical applied loads compare devices; human daily temperature rhythms are not the property being tested."
+      },
+      "sourceRef": "[CANVAS-W05-P450] Week 5 Part 4: Inter-Device Consistency",
+      "difficulty": "beginner",
+      "readingMs": 2000,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w05-030",
+      "version": 1,
+      "course": "SPX101",
+      "week": 5,
+      "topic": "Construct Validity",
+      "learningOutcome": "Define validity and distinguish face, content, construct, and criterion validity in applied testing",
+      "stem": "What does construct validity evaluate when developing a physical performance or clinical assessment?",
+      "options": [
+        { "id": "theo", "text": "Whether the test score statistically reflects the underlying theoretical trait or capacity" },
+        { "id": "build", "text": "Whether the testing frame is constructed from stainless steel rather than aluminium" },
+        { "id": "look", "text": "Whether a casual observer thinks the test looks impressive at first glance" },
+        { "id": "same", "text": "Whether the same assessor gets the same score when re-watching a video clip" }
+      ],
+      "correctOptionId": "theo",
+      "explanation": "Construct validity assesses whether a test genuinely reflects the underlying theoretical construct (e.g., functional physical capacity or agility) it is intended to represent.",
+      "optionFeedback": {
+        "build": "Construct refers to the theoretical trait being assessed, not the material used to build the apparatus.",
+        "look": "An impressive appearance concerns face validity; construct validity needs evidence about the intended trait.",
+        "same": "Repeated agreement by the same assessor concerns intra-rater reliability, rather than whether the score reflects the intended construct."
+      },
+      "sourceRef": "[CANVAS-W05-P450] Week 5 Part 2: Construct Validity",
+      "difficulty": "intermediate",
+      "readingMs": 2000,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w05-031",
+      "version": 1,
+      "course": "SPX101",
+      "week": 5,
+      "topic": "Averaging Multiple Trials",
+      "learningOutcome": "Apply protocol controls to improve repeatability across sessions",
+      "stem": "Why do testing protocols often record three or more trials on the same day and average them when a measure has modest trial-to-trial random error?",
+      "options": [
+        { "id": "cancel", "text": "Averaging repeated trials helps cancel out random positive and negative fluctuations" },
+        { "id": "sys", "text": "Averaging ten trials automatically fixes a miscalibrated scale with a +5 kg offset" },
+        { "id": "fat", "text": "Performing multiple trials eliminates the need to calibrate the instrument" },
+        { "id": "val", "text": "Averaging turns a cycling test into a valid test of basketball shooting skill" }
+      ],
+      "correctOptionId": "cancel",
+      "explanation": "Because random error fluctuates up and down around the true score, averaging multiple trials reduces random noise (though it does not remove systematic bias).",
+      "optionFeedback": {
+        "sys": "A fixed +5 kg offset remains in the average. Repetition can reduce random noise but does not automatically correct bias.",
+        "fat": "Repeated trials do not replace calibration; systematic instrument errors can remain in every trial.",
+        "val": "Averaging improves precision for the existing measure; it does not make an unrelated task valid for basketball shooting."
+      },
+      "sourceRef": "[CANVAS-W05-P450] Week 5 Part 3 & Week 9.3: Multiple Trials and Random Error",
+      "difficulty": "intermediate",
+      "readingMs": 2000,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w05-032",
+      "version": 1,
+      "course": "SPX101",
+      "week": 5,
+      "topic": "Asymmetry & Measurement Error",
+      "learningOutcome": "Use error-aware reasoning when deciding if change is meaningful",
+      "stem": "If a strength device has high random measurement error, what risk arises when comparing an athlete's left leg against their right leg?",
+      "options": [
+        { "id": "falsea", "text": "Random noise between the two tests may be misread as a real limb strength asymmetry" },
+        { "id": "sym", "text": "High random error guarantees both limbs will record the exact same newton value" },
+        { "id": "dom", "text": "The device will only measure the dominant leg and refuse to test the other side" },
+        { "id": "cure", "text": "High measurement error accelerates tendon healing in the weaker limb" }
+      ],
+      "correctOptionId": "falsea",
+      "explanation": "Testing the left limb and then the right limb with a noisy instrument can produce different numbers purely from measurement error, creating a false impression of asymmetry.",
+      "optionFeedback": {
+        "sym": "Random error can make the two recorded limb scores differ even without a real difference; identical values are not guaranteed.",
+        "dom": "The issue is noisy readings, not the device refusing to measure a particular limb.",
+        "cure": "Measurement error affects interpretation of strength, not the biological healing of a tendon."
+      },
+      "sourceRef": "[CANVAS-W05-P450] Week 5 Part 4: Why Measurement Error Matters for Asymmetry",
+      "difficulty": "intermediate",
+      "readingMs": 2000,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w05-033",
+      "version": 1,
+      "course": "SPX101",
+      "week": 5,
+      "topic": "Sampling Rate in GPS Agile Movement",
+      "learningOutcome": "Explain how task speed and sampling rate influence error in dynamic measurements",
+      "stem": "Why can a low-frequency GPS unit fail to capture the true peak speed of an athlete performing rapid, sharp agility cuts?",
+      "options": [
+        { "id": "cut", "text": "Brief velocity peaks and direction changes occur between samples and get smoothed out" },
+        { "id": "roof", "text": "Agility cones block radio waves from reaching the athlete's GPS vest" },
+        { "id": "slow", "text": "Athletes move slower than 0.1 m/s whenever they change direction on grass" },
+        { "id": "weight", "text": "Low sampling rate makes the GPS vest physically heavier on the athlete's back" }
+      ],
+      "correctOptionId": "cut",
+      "explanation": "During rapid acceleration and sharp cuts, if sampling frequency is too low relative to movement speed, brief peak velocities and path curvature between sample points are missed.",
+      "optionFeedback": {
+        "roof": "The sampling limitation concerns movement between recorded samples, not the agility cones blocking the signal.",
+        "slow": "Direction changes can include brief speed peaks; the question does not say athletes become nearly stationary.",
+        "weight": "Sampling frequency affects the recorded signal, not the physical mass of the vest."
+      },
+      "sourceRef": "[CANVAS-W05-P450] Week 5 Part 1 & Part 4: Sampling Factors in Dynamic Movement",
+      "difficulty": "intermediate",
+      "readingMs": 2000,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w05-034",
+      "version": 1,
+      "course": "SPX101",
+      "week": 5,
+      "topic": "Analog-to-Digital Resolution Error",
+      "learningOutcome": "Identify common error sources across instrument, procedural, biological, and sampling factors",
+      "stem": "How does converting a continuous physical signal into whole numbers (integers) inside a digital device introduce measurement error?",
+      "options": [
+        { "id": "quant", "text": "Rounding continuous values to discrete digital steps introduces quantization/rounding error" },
+        { "id": "virus", "text": "Digital numbers always drift upward by ten percent every hour" },
+        { "id": "human", "text": "Integer conversion depends on the assessor's subjective coaching bias" },
+        { "id": "none", "text": "Rounding to whole numbers increases precision to infinite decimal places" }
+      ],
+      "correctOptionId": "quant",
+      "explanation": "Hardware digitization rounds continuous physical quantities into discrete steps or integers, introducing small hardware resolution error.",
+      "optionFeedback": {
+        "virus": "Quantisation means discrete rounding steps, not a guaranteed upward drift over time.",
+        "human": "Digitisation is an instrument-resolution issue, rather than the assessor’s subjective rating.",
+        "none": "Rounding removes resolution by grouping continuous values into steps; it cannot create infinite precision."
+      },
+      "sourceRef": "[CANVAS-W05-P450] Week 5 Part 1: Hardware Limitations and Digitization",
+      "difficulty": "advanced",
+      "readingMs": 2200,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w05-035",
+      "version": 1,
+      "course": "SPX101",
+      "week": 5,
+      "topic": "Rehabilitation Demotivation from Error",
+      "learningOutcome": "Recognise the practical consequences of poor measurement, including misclassification and inappropriate decisions",
+      "stem": "How can using an insensitive or high-error test harm a patient who has genuinely improved during a six-week rehabilitation program?",
+      "options": [
+        { "id": "demot", "text": "The noisy tool may show no gain or a worse score, discouraging the patient from continuing" },
+        { "id": "over", "text": "Insensitive tools always double the patient's recorded strength on re-testing" },
+        { "id": "pain", "text": "Measurement error directly causes acute ligament inflammation during rest" },
+        { "id": "none", "text": "Patients never care about their test results during clinical rehabilitation" }
+      ],
+      "correctOptionId": "demot",
+      "explanation": "If a tool has excessive error or poor sensitivity, a patient who worked hard for six weeks may appear unchanged or worse, causing frustration and drop-out.",
+      "optionFeedback": {
+        "over": "Error does not guarantee a fixed doubling of strength; it can obscure or misrepresent the true change.",
+        "pain": "The harm described is a misleading assessment and resulting discouragement, not direct inflammation caused by an error value.",
+        "none": "Patients can use test results to judge progress, so misleading results can affect motivation and adherence."
+      },
+      "sourceRef": "[CANVAS-W05-P450] Week 5 Part 1: Rehabilitation Milestones and Error",
+      "difficulty": "beginner",
+      "readingMs": 2000,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w05-036",
+      "version": 1,
+      "course": "SPX101",
+      "week": 5,
+      "topic": "Capture Volume & Validation Scope",
+      "learningOutcome": "Apply context-based validity reasoning across different tasks, speeds, and measurement intervals",
+      "stem": "Why did the authors of the 3-metre laboratory LiDAR study caution against immediately assuming the sensor was validated for 40-metre outdoor sprints?",
+      "options": [
+        { "id": "scope", "text": "Validation evidence only covers the tested capture volume (3 m) and population until tested further" },
+        { "id": "sun", "text": "Lasers travel at different speeds when sprints are longer than ten metres" },
+        { "id": "rules", "text": "Outdoor sprinting uses different mathematical equations for velocity than indoor running" },
+        { "id": "cam", "text": "40-metre sprints do not involve acceleration or maximal running velocity" }
+      ],
+      "correctOptionId": "scope",
+      "explanation": "Validity is bounded by the conditions tested: validating a sensor over a 3 m laboratory capture volume in healthy adults does not automatically prove accuracy at 40 m or in clinical groups without dedicated testing.",
+      "optionFeedback": {
+        "sun": "The limitation is untested measurement conditions and capture range, not a change in laser speed after ten metres.",
+        "rules": "Velocity is not defined by a different equation outdoors; measurement validity still needs testing in the new setting.",
+        "cam": "Longer sprint tasks can involve acceleration and fast running; a short laboratory validation does not automatically cover them."
+      },
+      "sourceRef": "[CANVAS-W05-P450] Week 5 Part 2: Study Limitations and Validation Scope",
+      "difficulty": "intermediate",
+      "readingMs": 2200,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w05-037",
+      "version": 1,
+      "course": "SPX101",
+      "week": 5,
+      "topic": "Test-Retest Reliability Across Staff",
+      "learningOutcome": "Evaluate common inter-rater challenges in subjective coaching and clinical scoring",
+      "stem": "A patient is scored on a subjective movement screen by Clinician A in Week 1 and by Clinician B in Week 6. Why is interpreting the change difficult?",
+      "options": [
+        { "id": "conf", "text": "True patient change is confounded with inter-rater scoring differences between the two clinicians" },
+        { "id": "intra", "text": "Having two clinicians eliminates all random and systematic measurement error" },
+        { "id": "time", "text": "Movement screens cannot be repeated more than once per calendar year" },
+        { "id": "gold", "text": "Clinician B always scores higher than Clinician A on objective force plates" }
+      ],
+      "correctOptionId": "conf",
+      "explanation": "When different assessors score pre- and post-intervention on a subjective scale with modest inter-rater reliability, an apparent improvement or decline may simply reflect assessor differences.",
+      "optionFeedback": {
+        "intra": "Changing assessors can add inter-rater differences; it does not eliminate measurement error.",
+        "time": "The problem is comparability of ratings, not a rule preventing repeated screens within a year.",
+        "gold": "The example gives no universal direction of assessor bias. An apparent change may reflect either assessor differences or patient change."
+      },
+      "sourceRef": "[CANVAS-W05-P450] Week 5 Part 3: Real-World Inter-Rater Challenges",
+      "difficulty": "intermediate",
+      "readingMs": 2000,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w05-038",
+      "version": 1,
+      "course": "SPX101",
+      "week": 5,
+      "topic": "Static vs Dynamic Force Validation",
+      "learningOutcome": "Interpret practical error indicators such as mean absolute error and signal-to-noise behaviour",
+      "stem": "Why was it necessary to test the modified bathroom scales under both calibrated static weights AND dynamic sit-to-stand movements?",
+      "options": [
+        { "id": "dyn", "text": "A scale accurate for steady static mass may still lag or lose accuracy during dynamic force changes" },
+        { "id": "stat", "text": "Static weights only test sampling rate, whereas sit-to-stands only test battery life" },
+        { "id": "none", "text": "Bathroom scales are never used with human participants standing on them" },
+        { "id": "same", "text": "Static accuracy mathematically guarantees 1000 Hz dynamic impact accuracy" }
+      ],
+      "correctOptionId": "dyn",
+      "explanation": "Consumer scales are built to measure steady static weight; clinical rehab tasks like weight-shifting and sit-to-stands involve time-varying forces, requiring dedicated dynamic validation.",
+      "optionFeedback": {
+        "stat": "Static loading tests the response to steady loads; dynamic tasks test changing forces, not only battery life.",
+        "none": "The question concerns validating scales for human rehabilitation tasks, rather than excluding people from scale use.",
+        "same": "Good steady-load accuracy does not establish performance during rapid force changes or at a different sampling rate."
+      },
+      "sourceRef": "[CANVAS-W05-P450] Week 5 Part 4: Static vs Dynamic Validation",
+      "difficulty": "intermediate",
+      "readingMs": 2000,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w05-039",
+      "version": 1,
+      "course": "SPX101",
+      "week": 5,
+      "topic": "Three Pre-Measurement Questions",
+      "learningOutcome": "Apply three core checks before trusting data: validity, reliability, and acceptable error",
+      "stem": "Before trusting any measurement tool in sport or clinical practice, which three foundational checks does Week 5 Part 1 require?",
+      "options": [
+        { "id": "vre", "text": "Is the tool valid, is it reliable, and is the measurement error small enough for the decision?" },
+        { "id": "cpb", "text": "Is the tool wireless, does it have a colour screen, and is it endorsed by an athlete?" },
+        { "id": "lmn", "text": "Was it built in a lab, does it use lasers, and does it export PDF reports?" },
+        { "id": "xyz", "text": "Does it measure heart rate, does it measure jump height, and is it waterproof?" }
+      ],
+      "correctOptionId": "vre",
+      "explanation": "The three pillars of measurement quality are validity (measuring the right thing), reliability (reproducible under consistent conditions), and acceptable error for the intended decision.",
+      "optionFeedback": {
+        "cpb": "Wireless features, screens and endorsements do not establish validity, reliability or acceptable error.",
+        "lmn": "A laboratory origin, lasers and report export are features; the measurement properties still need evidence.",
+        "xyz": "The outputs and waterproofing do not establish that the tool measures them validly and reliably with acceptable error."
+      },
+      "sourceRef": "[CANVAS-W05-P450] Week 5 Part 1: Three Core Checks",
+      "difficulty": "beginner",
+      "readingMs": 2000,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w05-040",
+      "version": 1,
+      "course": "SPX101",
+      "week": 5,
+      "topic": "Procedural Error Controls",
+      "learningOutcome": "Identify common error sources across instrument, procedural, biological, and sampling factors",
+      "stem": "Which of the following is an example of a procedural error source rather than an instrument hardware error?",
+      "options": [
+        { "id": "proc", "text": "Inconsistent tester instructions or changing floor surface and footwear between sessions" },
+        { "id": "hyst", "text": "Thermal hysteresis in a strain-gauge amplifier after two hours of electrical warm-up" },
+        { "id": "quant", "text": "Analog-to-digital integer quantization inside a microcontroller chip" },
+        { "id": "nonl", "text": "Mechanical non-linearity of a spring transducer above 500 newtons" }
+      ],
+      "correctOptionId": "proc",
+      "explanation": "Procedural error arises from how the test is administered—such as inconsistent instructions, tester technique, footwear, or surface conditions—and is controlled through strict protocol adherence.",
+      "optionFeedback": {
+        "hyst": "A strain-gauge response to temperature and load history is an instrument issue, rather than how the tester administers the task.",
+        "quant": "Digitisation occurs within the device; inconsistent instructions and test conditions are procedural sources.",
+        "nonl": "A non-proportional transducer response across loads is a hardware characteristic, not a testing-procedure inconsistency."
+      },
+      "sourceRef": "[CANVAS-W05-P450] Week 5 Part 1: Procedural Sources of Error",
+      "difficulty": "beginner",
+      "readingMs": 2000,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    }
+  ]
+}

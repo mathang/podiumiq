@@ -1,0 +1,1226 @@
+{
+  "packId": "spx101-w09-performance-analysis",
+  "packVersion": 1,
+  "title": "SPX101 Week 9: Performance Analysis & Applied Testing",
+  "course": "SPX101",
+  "description": "45 teacher-approved questions on performance analysis workflows, specificity, measurement quality, upper-body power monitoring, clinical home rehab, sarcopenia screening, and the 4m gait speed protocol.",
+  "approvedBy": "SPX101 Teaching Team (Static Course Snapshot v1.1.0)",
+  "approvedAtIso": "2026-10-12T00:00:00Z",
+  "questions": [
+    {
+      "id": "spx101-w09-001",
+      "version": 1,
+      "course": "SPX101",
+      "week": 9,
+      "topic": "Measurement Error & Sensitivity",
+      "learningOutcome": "Apply quality checks that improve confidence in observed changes over time",
+      "stem": "An athlete improves their test result slightly. What should you consider before concluding that performance genuinely improved?",
+      "options": [
+        { "id": "error", "text": "Whether the change exceeds the test's typical measurement error" },
+        { "id": "brand", "text": "Whether the equipment brand is popular among professional clubs" },
+        { "id": "order", "text": "Whether the athlete was listed first on the team testing sheet" },
+        { "id": "pref", "text": "Whether the athlete personally prefers this exercise over others" }
+      ],
+      "correctOptionId": "error",
+      "explanation": "A small observed change may lie within the test's measurement error (minimum detectable difference) rather than reflecting genuine physiological improvement.",
+      "optionFeedback": {
+        "brand": "Brand popularity does not tell you whether this athlete’s change is larger than measurement noise.",
+        "order": "Position on a testing sheet does not establish that a small change exceeds the test’s uncertainty.",
+        "pref": "Preference may affect engagement, but it does not establish that an observed difference exceeds measurement error."
+      },
+      "sourceRef": "[CANVAS-W09-P470] Week 9 Part 1: Intro to Performance Analysis",
+      "difficulty": "beginner",
+      "readingMs": 2000,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w09-002",
+      "version": 1,
+      "course": "SPX101",
+      "week": 9,
+      "topic": "Performance Analysis Workflow",
+      "learningOutcome": "Structure a repeatable testing workflow from planning through interpretation",
+      "stem": "Which sequence best represents the four linked stages of applied performance analysis taught in Week 9?",
+      "options": [
+        { "id": "omia", "text": "Observation, measurement, interpretation, and application" },
+        { "id": "miao", "text": "Measurement, publication, ranking, and athlete replacement" },
+        { "id": "aiom", "text": "Purchase equipment, collect big data, store files, and archive" },
+        { "id": "ioam", "text": "Intuition, isolated testing, raw score reporting, and billing" }
+      ],
+      "correctOptionId": "omia",
+      "explanation": "Performance analysis links four stages: observing movement/workload, measuring data, interpreting what the data mean in context, and applying findings to guide decisions.",
+      "optionFeedback": {
+        "miao": "This omits contextual interpretation and practical application; publication and replacement are not the four linked stages taught.",
+        "aiom": "Buying and storing data are activities, but the process also requires interpreting observations and applying findings.",
+        "ioam": "Intuition and raw reporting do not replace the linked observation, measurement, interpretation and application stages."
+      },
+      "sourceRef": "[CANVAS-W09-P470] Week 9 Part 1: Four-Step Process",
+      "difficulty": "beginner",
+      "readingMs": 2000,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w09-003",
+      "version": 1,
+      "course": "SPX101",
+      "week": 9,
+      "topic": "Purpose-Driven Testing",
+      "learningOutcome": "Identify how test purpose changes metric choice, protocol design, and communication strategy",
+      "stem": "What should always be established before selecting and administering a performance or clinical test?",
+      "options": [
+        { "id": "question", "text": "A clear sport, clinical, or rehabilitation question to answer" },
+        { "id": "expensive", "text": "Access to the most expensive laboratory sensor system available" },
+        { "id": "norm", "text": "Confirmation that every other team in the league runs the test" },
+        { "id": "volume", "text": "A target for collecting the largest possible spreadsheet of numbers" }
+      ],
+      "correctOptionId": "question",
+      "explanation": "Testing should never be done merely because a tool is available; it must begin with a meaningful question whose answer will inform a practical decision.",
+      "optionFeedback": {
+        "expensive": "Equipment cost does not define the decision the test must inform. Begin with the practical question.",
+        "norm": "Other teams’ habits do not establish why this athlete or patient needs the test.",
+        "volume": "A large dataset is not itself a useful objective; the test should answer a meaningful practical question."
+      },
+      "sourceRef": "[CANVAS-W09-P470] Week 9 Part 1: Purpose First",
+      "difficulty": "beginner",
+      "readingMs": 2000,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w09-004",
+      "version": 1,
+      "course": "SPX101",
+      "week": 9,
+      "topic": "Principle of Specificity",
+      "learningOutcome": "Apply the principle of specificity when deciding whether a test is useful",
+      "stem": "Why is a submaximal cycling test of limited practical value for evaluating a competitive basketball player's court fitness?",
+      "options": [
+        { "id": "spec", "text": "It lacks movement and task specificity for basketball court demands" },
+        { "id": "hr", "text": "Cycling makes it impossible to record heart rate during exercise" },
+        { "id": "indoor", "text": "Cycle ergometers cannot be operated inside an indoor sports hall" },
+        { "id": "rules", "text": "Basketball players are prohibited from using stationary ergometers" }
+      ],
+      "correctOptionId": "spec",
+      "explanation": "While a cycling test gives a general indicator of aerobic fitness, it does not reflect the intermittent running, jumping, and directional demands of basketball.",
+      "optionFeedback": {
+        "hr": "The stated limitation is specificity to court demands, not an inability to record heart rate during cycling.",
+        "indoor": "The issue is the movement task represented by the test, not whether an ergometer can be used indoors.",
+        "rules": "A prohibition on ergometer use is not the reason. Cycling omits important basketball movement demands."
+      },
+      "sourceRef": "[CANVAS-W09-P470] Week 9 Part 1: Specificity Matters",
+      "difficulty": "beginner",
+      "readingMs": 2000,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w09-005",
+      "version": 1,
+      "course": "SPX101",
+      "week": 9,
+      "topic": "Principle of Specificity",
+      "learningOutcome": "Apply the principle of specificity when deciding whether a test is useful",
+      "stem": "For a rugby league prop forward, why is a 15-metre sprint assessment typically more informative than a 100-metre sprint test?",
+      "options": [
+        { "id": "role", "text": "Props rarely sprint 100 m in matches, whereas short acceleration matters" },
+        { "id": "timing", "text": "Timing gates cannot measure distances longer than 20 metres accurately" },
+        { "id": "fatigue", "text": "A 15-metre sprint measures maximal aerobic capacity better than 100 m" },
+        { "id": "rules", "text": "Rugby league pitches are only 15 metres long from try-line to try-line" }
+      ],
+      "correctOptionId": "role",
+      "explanation": "Specificity requires matching the test to the actual positional role demands: props rely on short-range acceleration and contact tolerance rather than 100-metre sprinting.",
+      "optionFeedback": {
+        "timing": "The question concerns relevance to a prop’s match demands, not a universal distance limit of timing gates.",
+        "fatigue": "The informative feature is short-range acceleration, rather than claiming this sprint best measures maximal aerobic capacity.",
+        "rules": "The rationale is the player’s positional demands, not a claim that the entire pitch is fifteen metres long."
+      },
+      "sourceRef": "[CANVAS-W09-P470] Week 9 Part 1: Specificity Matters",
+      "difficulty": "beginner",
+      "readingMs": 2000,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w09-006",
+      "version": 1,
+      "course": "SPX101",
+      "week": 9,
+      "topic": "Specificity & Talent Prediction",
+      "learningOutcome": "Recognise why test results should be interpreted in context",
+      "stem": "What lesson does Kevin Durant's inability to complete the NBA Combine bench press test illustrate about athlete testing?",
+      "options": [
+        { "id": "context", "text": "A poor score on a non-specific test may not limit actual sport success" },
+        { "id": "avoid", "text": "Upper-body strength testing is always harmful for basketball players" },
+        { "id": "combine", "text": "Basketball performance depends entirely on maximal bench press load" },
+        { "id": "outlier", "text": "Physical testing alone guarantees which draftees will become stars" }
+      ],
+      "correctOptionId": "context",
+      "explanation": "Not every isolated test weakness needs fixing if the test lacks specificity to how the athlete actually succeeds in their sporting role.",
+      "optionFeedback": {
+        "avoid": "One non-specific test does not show that all upper-body strength testing is harmful. Its relevance depends on the sporting task.",
+        "combine": "Bench-press capacity alone does not determine basketball success; the example highlights the limits of a non-specific measure.",
+        "outlier": "Physical testing alone cannot guarantee future sporting success or identify every future star."
+      },
+      "sourceRef": "[CANVAS-W09-P470] Week 9 Part 1: Specificity and Individual Profiles",
+      "difficulty": "beginner",
+      "readingMs": 2000,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w09-007",
+      "version": 1,
+      "course": "SPX101",
+      "week": 9,
+      "topic": "Measurement Quality",
+      "learningOutcome": "Use validity, reliability, sensitivity, feasibility, and ecological validity to judge test quality",
+      "stem": "In the context of evaluating an athlete test, what core question does validity ask?",
+      "options": [
+        { "id": "claim", "text": "Does the test actually measure the quality it claims to measure?" },
+        { "id": "repeat", "text": "Does the test give identical numbers when repeated ten minutes later?" },
+        { "id": "cheap", "text": "Can the test be purchased without a recurring software subscription?" },
+        { "id": "fast", "text": "Can an entire squad complete the test in less than fifteen minutes?" }
+      ],
+      "correctOptionId": "claim",
+      "explanation": "Validity asks whether a test genuinely measures what it claims to measure for the target population and context.",
+      "optionFeedback": {
+        "repeat": "Repeatability concerns reliability. Validity asks whether the intended quality is actually being measured.",
+        "cheap": "Subscription costs concern feasibility and sustainability, rather than whether the test measures the intended quality.",
+        "fast": "Squad testing time concerns feasibility; a quick test still needs evidence of validity."
+      },
+      "sourceRef": "[CANVAS-W09-P470] Week 9 Part 1: Measurement Quality",
+      "difficulty": "beginner",
+      "readingMs": 2000,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w09-008",
+      "version": 1,
+      "course": "SPX101",
+      "week": 9,
+      "topic": "Sensitivity & Minimum Detectable Difference",
+      "learningOutcome": "Apply quality checks that improve confidence in observed changes over time",
+      "stem": "A patient walks at 1.00 m/s on a gait test with a minimum detectable difference of 0.10 m/s. Next month they record 1.05 m/s. How should you interpret this?",
+      "options": [
+        { "id": "noise", "text": "We cannot be confident of real improvement as 0.05 m/s is within error" },
+        { "id": "certain", "text": "The patient has definitively improved walking speed by five percent" },
+        { "id": "broken", "text": "The timing equipment must have malfunctioned during the second trial" },
+        { "id": "discharge", "text": "The patient should immediately stop rehabilitation as goals are met" }
+      ],
+      "correctOptionId": "noise",
+      "explanation": "Because the 0.05 m/s change is smaller than the 0.10 m/s minimum detectable difference (measurement error), we cannot distinguish the change from noise.",
+      "optionFeedback": {
+        "certain": "The numerical gain is smaller than the stated detectable difference, so this result alone cannot establish real improvement.",
+        "broken": "A result within expected measurement uncertainty does not prove the equipment malfunctioned.",
+        "discharge": "A small change within error does not establish that rehabilitation goals have been met or justify immediate discharge."
+      },
+      "sourceRef": "[CANVAS-W09-P470] Week 9 Part 1: Sensitivity and Measurement Error",
+      "difficulty": "intermediate",
+      "readingMs": 2200,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w09-009",
+      "version": 1,
+      "course": "SPX101",
+      "week": 9,
+      "topic": "Feasibility & Data Continuity",
+      "learningOutcome": "Use validity, reliability, sensitivity, feasibility, and ecological validity to judge test quality",
+      "stem": "Why should hospitals and sports clubs evaluate vendor lock-in and cloud database reliance when assessing test feasibility?",
+      "options": [
+        { "id": "access", "text": "Policy changes or company failure can render historical data inaccessible" },
+        { "id": "weight", "text": "Cloud databases physically increase the weight of force plate sensors" },
+        { "id": "valid", "text": "Digital uploads automatically invalidate criterion validity statistics" },
+        { "id": "calib", "text": "Subscription software prevents load cells from ever needing calibration" }
+      ],
+      "correctOptionId": "access",
+      "explanation": "Feasibility includes long-term sustainability: if a third-party cloud vendor shuts down or hospital IT blocks external database access, the tool and past data can be lost.",
+      "optionFeedback": {
+        "weight": "The concern is ongoing access to software and historical data, not a change in the sensor’s physical mass.",
+        "valid": "Uploading data does not automatically invalidate a comparison; cloud reliance raises access and sustainability questions.",
+        "calib": "A software subscription does not remove the need to calibrate measurement hardware."
+      },
+      "sourceRef": "[CANVAS-W09-P470] Week 9 Part 1: Feasibility in Real-World Settings",
+      "difficulty": "intermediate",
+      "readingMs": 2000,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w09-010",
+      "version": 1,
+      "course": "SPX101",
+      "week": 9,
+      "topic": "Monitoring Frequency vs Precision",
+      "learningOutcome": "Distinguish meaningful signals from normal variation in sport environments",
+      "stem": "Why can a simple, feasible field test repeated weekly often be more useful for athlete management than a highly precise lab test done twice a year?",
+      "options": [
+        { "id": "trend", "text": "Frequent longitudinal data support timely, actionable training adjustments" },
+        { "id": "zero", "text": "Simple field tests have zero random or systematic measurement error" },
+        { "id": "lab", "text": "Laboratory metabolic carts cannot measure oxygen consumption accurately" },
+        { "id": "rules", "text": "Twice-yearly testing is prohibited under professional sports regulations" }
+      ],
+      "correctOptionId": "trend",
+      "explanation": "More accurate does not always mean more useful; regular weekly monitoring captures trends over time that practitioners can actually act upon during a season.",
+      "optionFeedback": {
+        "zero": "Feasible field tests still contain error. Their advantage here is frequent, useful monitoring rather than perfect measurement.",
+        "lab": "The example does not establish that laboratory carts are inaccurate; it compares how often useful data can inform decisions.",
+        "rules": "The issue is timely information for management, not a prohibition on twice-yearly testing."
+      },
+      "sourceRef": "[CANVAS-W09-P470] Week 9 Part 1: Ease of Implementation vs Accuracy",
+      "difficulty": "intermediate",
+      "readingMs": 2000,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w09-011",
+      "version": 1,
+      "course": "SPX101",
+      "week": 9,
+      "topic": "Sensitivity to Change in Gym Testing",
+      "learningOutcome": "Apply quality checks that improve confidence in observed changes over time",
+      "stem": "An athlete's single-leg hamstring curl 1RM is 20 kg, and the next pin increment on the machine is 22.5 kg. Why is this a sensitivity problem?",
+      "options": [
+        { "id": "inc", "text": "A 12.5% strength gain is required before the score can change at all" },
+        { "id": "ecc", "text": "Cable weight stacks only measure eccentric force rather than concentric" },
+        { "id": "bilat", "text": "Single-leg tests cannot be performed safely on pin-loaded gym machines" },
+        { "id": "vel", "text": "Weight stacks automatically adjust resistance to keep velocity constant" }
+      ],
+      "correctOptionId": "inc",
+      "explanation": "Jumping from 20 kg to 22.5 kg requires a 12.5% improvement; smaller but meaningful strength gains will be missed completely, which can demotivate the athlete or patient.",
+      "optionFeedback": {
+        "ecc": "The stated sensitivity limit is the large change needed to reach the next weight increment, not restriction to eccentric force.",
+        "bilat": "The question does not establish that single-leg testing is unsafe. It asks whether small gains can change the recorded score.",
+        "vel": "Coarse fixed weight increments do not automatically regulate movement velocity; the problem is the smallest detectable load change."
+      },
+      "sourceRef": "[CANVAS-W09-P470] Week 9 Part 1: Sensitivity to Change in Training",
+      "difficulty": "intermediate",
+      "readingMs": 2200,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w09-012",
+      "version": 1,
+      "course": "SPX101",
+      "week": 9,
+      "topic": "Improving Test Sensitivity",
+      "learningOutcome": "Apply the idea of practical alternatives when specialised equipment is not available",
+      "stem": "When a pin-loaded machine has coarse weight increments (e.g., 2.5 kg jumps), which strategy can improve sensitivity to detect progress?",
+      "options": [
+        { "id": "imu", "text": "Measure lever-arm velocity with an IMU, use a load cell, or add micro-plates" },
+        { "id": "guess", "text": "Estimate the athlete's improvement visually without recording numbers" },
+        { "id": "skip", "text": "Wait two years between tests so the strength gain exceeds 50 percent" },
+        { "id": "round", "text": "Round every recorded lift up to the nearest 10-kilogram increment" }
+      ],
+      "correctOptionId": "imu",
+      "explanation": "Adding fractional 500 g plates, inline load cells, or measuring peak angular velocity of the lever arm with a phone IMU detects power/strength gains at the same load.",
+      "optionFeedback": {
+        "guess": "An unrecorded visual guess does not solve the problem of consistently detecting smaller performance changes.",
+        "skip": "Waiting much longer misses timely information; the goal is to detect smaller meaningful changes sooner.",
+        "round": "Rounding to even larger increments discards more information and worsens sensitivity."
+      },
+      "sourceRef": "[CANVAS-W09-P470] Week 9 Part 1: Sensitivity Solutions",
+      "difficulty": "intermediate",
+      "readingMs": 2000,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w09-013",
+      "version": 1,
+      "course": "SPX101",
+      "week": 9,
+      "topic": "Ecological Validity",
+      "learningOutcome": "Use validity, reliability, sensitivity, feasibility, and ecological validity to judge test quality",
+      "stem": "What does ecological validity refer to when comparing a laboratory test with a field-based sports assessment?",
+      "options": [
+        { "id": "real", "text": "How well the test environment and task reflect real-world competition demands" },
+        { "id": "green", "text": "Whether the testing equipment is manufactured from recyclable materials" },
+        { "id": "battery", "text": "How long the wireless sensor batteries last during outdoor sessions" },
+        { "id": "temp", "text": "Whether the laboratory air conditioning stays at an exact temperature" }
+      ],
+      "correctOptionId": "real",
+      "explanation": "Ecological validity describes how closely a test reflects what actually happens in the person's real-world sporting or daily environment.",
+      "optionFeedback": {
+        "green": "Ecological validity concerns correspondence with real-world tasks and settings, rather than environmental manufacturing credentials.",
+        "battery": "Battery duration is a practical feasibility issue, not the meaning of ecological validity.",
+        "temp": "Temperature standardisation can support consistent testing, but ecological validity asks how well the task represents real-world demands."
+      },
+      "sourceRef": "[CANVAS-W09-P470] Week 9 Part 1: Field vs Laboratory Tests",
+      "difficulty": "beginner",
+      "readingMs": 2000,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w09-014",
+      "version": 1,
+      "course": "SPX101",
+      "week": 9,
+      "topic": "Injury Risk Communication",
+      "learningOutcome": "Communicate findings with appropriate caution, limitations, and action-focused recommendations",
+      "stem": "A player's monitoring battery indicates elevated fatigue and asymmetry. How should a sports scientist communicate this to the head coach?",
+      "options": [
+        { "id": "risk", "text": "Explain that indicators suggest higher injury risk and discuss load options" },
+        { "id": "cert", "text": "Guarantee that the player will tear a muscle if they play this weekend" },
+        { "id": "hide", "text": "Withhold the data because fatigue tests have zero relationship to injury" },
+        { "id": "order", "text": "Unilaterally bench the player and override the coaching and medical staff" }
+      ],
+      "correctOptionId": "risk",
+      "explanation": "Testing identifies risk indicators rather than certainties; practitioners should communicate elevated risk and recovery options clearly so coaches can make informed decisions.",
+      "optionFeedback": {
+        "cert": "Elevated indicators suggest increased risk; they do not establish that a specific injury is certain to occur.",
+        "hide": "Withholding potentially useful indicators prevents an informed load discussion. The lesson is to communicate risk and uncertainty.",
+        "order": "The stated role is to explain the evidence and discuss options with the team, rather than unilaterally override coaching and medical decisions."
+      },
+      "sourceRef": "[CANVAS-W09-P470] Week 9 Part 1: Injury Prevention and Management",
+      "difficulty": "intermediate",
+      "readingMs": 2000,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w09-015",
+      "version": 1,
+      "course": "SPX101",
+      "week": 9,
+      "topic": "Return-to-Sport Progression",
+      "learningOutcome": "Interpret monitoring data in relation to training load, readiness, and adaptation goals",
+      "stem": "How has modern evidence-based return-to-sport practice improved upon traditional fixed-time recovery rules (e.g., 'wait six weeks')?",
+      "options": [
+        { "id": "bench", "text": "Progression is guided by meeting functional and strength benchmarks" },
+        { "id": "calendar", "text": "All athletes now return in exactly half the calendar time regardless of pain" },
+        { "id": "mri", "text": "Players only return once they achieve a personal best 100 m sprint time" },
+        { "id": "rest", "text": "Injured athletes avoid all physical movement until match day arrives" }
+      ],
+      "correctOptionId": "bench",
+      "explanation": "Modern return-to-sport uses objective functional thresholds, strength restoration, and symptom-free sport-specific progression rather than arbitrary calendar timelines alone.",
+      "optionFeedback": {
+        "calendar": "A fixed faster timetable regardless of pain repeats the problem; progression should reflect functional recovery and relevant benchmarks.",
+        "mri": "A universal personal-best sprint requirement is not the criterion-based approach described; benchmarks must suit the athlete and task.",
+        "rest": "Avoiding every movement until match day omits progressive restoration and sport-specific preparation."
+      },
+      "sourceRef": "[CANVAS-W09-P470] Week 9 Part 1: Return to Sport Benchmarks",
+      "difficulty": "beginner",
+      "readingMs": 2000,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w09-016",
+      "version": 1,
+      "course": "SPX101",
+      "week": 9,
+      "topic": "Load Monitoring",
+      "learningOutcome": "Interpret monitoring data in relation to training load, readiness, and adaptation goals",
+      "stem": "Why do sports scientists combine internal load (e.g., heart rate), external load (e.g., GPS distance/impacts), and performance tests when monitoring fatigue?",
+      "options": [
+        { "id": "multi", "text": "No single metric captures fatigue completely without broader context" },
+        { "id": "replace", "text": "External GPS load measures heart rate variability more directly than ECG" },
+        { "id": "bill", "text": "Combining three metrics eliminates the need to speak with the athlete" },
+        { "id": "rule", "text": "Internal load only changes when an athlete is completely dehydrated" }
+      ],
+      "correctOptionId": "multi",
+      "explanation": "As highlighted by Halson's monitoring framework, no single measure perfectly captures fatigue; combining internal load, external load, and performance context prevents misinterpretation.",
+      "optionFeedback": {
+        "replace": "GPS measures external movement/load; it does not directly replace ECG measurement of heart-rate variability.",
+        "bill": "Combining metrics adds context, but it does not eliminate the need to understand the athlete’s experience.",
+        "rule": "Internal load is not limited to complete dehydration. Multiple measures are used because fatigue is not captured by one signal."
+      },
+      "sourceRef": "[CANVAS-W09-P470] Week 9 Part 1: Monitoring Fatigue and Adaptation",
+      "difficulty": "intermediate",
+      "readingMs": 2000,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w09-017",
+      "version": 1,
+      "course": "SPX101",
+      "week": 9,
+      "topic": "Turning Data into Decisions",
+      "learningOutcome": "Use monitoring outputs to support practical training decisions rather than data overload",
+      "stem": "Which three core questions must an effective practitioner be able to answer clearly about any test they run?",
+      "options": [
+        { "id": "three", "text": "What do we measure, what does it mean, and what do we do about it?" },
+        { "id": "cost", "text": "Who built the sensor, what is the patent number, and how much did it cost?" },
+        { "id": "code", "text": "Which algorithm was used, how many lines of code, and what is the R-squared?" },
+        { "id": "rank", "text": "Who came first, who came last, and how can we punish the slowest player?" }
+      ],
+      "correctOptionId": "three",
+      "explanation": "Complex algorithms are useless if they cannot guide action; a practitioner must clearly explain what is measured, what it means, and what practical action follows.",
+      "optionFeedback": {
+        "cost": "Those details may matter operationally, but they do not explain the measured quality, its meaning and the action that follows.",
+        "code": "Algorithm details alone do not establish the practical meaning of a result or what should be done about it.",
+        "rank": "Rankings and punishment omit interpretation and a useful evidence-based response to the findings."
+      },
+      "sourceRef": "[CANVAS-W09-P470] Week 9 Part 1: Turning Data into Decisions",
+      "difficulty": "beginner",
+      "readingMs": 2000,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w09-018",
+      "version": 1,
+      "course": "SPX101",
+      "week": 9,
+      "topic": "Upper-Body Power & Biomechanics",
+      "learningOutcome": "Explain why a common strength test, such as the bench press 1RM, may not fully capture sport-specific power demands",
+      "stem": "In a standard heavy bench press, where in the range of motion is peak force typically produced, and why does this limit specificity for grappling/palming off?",
+      "options": [
+        { "id": "chest", "text": "Near the chest early in the lift, whereas sport demands high force near extension" },
+        { "id": "lock", "text": "At full elbow lockout, whereas sport only requires force at the chest" },
+        { "id": "mid", "text": "Force is identical at every millimetre, so velocity never changes in sport" },
+        { "id": "ecc", "text": "Only during the pause on the chest, where tendons cannot store energy" }
+      ],
+      "correctOptionId": "chest",
+      "explanation": "In a traditional bench press, peak force occurs early right after the chest counter-movement and drops to ~50% near terminal extension, whereas fending/grappling requires high force and power toward extended elbow positions.",
+      "optionFeedback": {
+        "lock": "This reverses the course example’s force profile and the sport-specific extended-arm demand.",
+        "mid": "The course example describes force changing through the lift, rather than remaining identical throughout the range.",
+        "ecc": "The explanation concerns the early-lift force profile and extension demands, not force occurring only during a motionless pause."
+      },
+      "sourceRef": "[CANVAS-W09-P470] Week 9 Part 2: Sports Performance Monitoring and Upper-Body Power",
+      "difficulty": "advanced",
+      "readingMs": 2500,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w09-019",
+      "version": 1,
+      "course": "SPX101",
+      "week": 9,
+      "topic": "Bench Throw vs Bench Press",
+      "learningOutcome": "Describe how force, velocity, range of motion, and movement specificity influence power testing",
+      "stem": "Why is a ballistic bench throw used instead of a standard bench press when assessing explosive upper-body power?",
+      "options": [
+        { "id": "accel", "text": "It allows continuous acceleration throughout the range rather than decelerating" },
+        { "id": "heavy", "text": "It allows the athlete to lift a heavier 1RM load than a standard bench press" },
+        { "id": "spot", "text": "It eliminates the need for any safety equipment or braking mechanism" },
+        { "id": "slow", "text": "It forces the barbell to move at a slow, constant isometric velocity" }
+      ],
+      "correctOptionId": "accel",
+      "explanation": "In a standard bench press, the lifter must decelerate the bar to stop at full elbow extension; a bench throw propels the bar to emphasize velocity and power right through terminal extension.",
+      "optionFeedback": {
+        "heavy": "The rationale is continuous acceleration and terminal velocity, not the ability to lift a heavier maximal load.",
+        "spot": "Explosive release does not remove the need to manage the descending bar and other safety risks.",
+        "slow": "A ballistic throw emphasises acceleration and release velocity, not slow constant-speed or isometric performance."
+      },
+      "sourceRef": "[CANVAS-W09-P470] Week 9 Part 2: Bench Throw Power",
+      "difficulty": "intermediate",
+      "readingMs": 2200,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w09-020",
+      "version": 1,
+      "course": "SPX101",
+      "week": 9,
+      "topic": "Testing Safety & Braking Systems",
+      "learningOutcome": "Recognise why safety and impact reduction are essential when designing explosive testing and training tasks",
+      "stem": "What is the primary purpose of an electromagnetic brake on a Smith machine during heavy bench throws or jump squats?",
+      "options": [
+        { "id": "descent", "text": "To control or arrest the descending barbell and reduce catching impact risk" },
+        { "id": "push", "text": "To push the barbell upward so the athlete achieves a higher jump score" },
+        { "id": "measure", "text": "To measure blood lactate concentration directly through the barbell grip" },
+        { "id": "lock", "text": "To lock the barbell before the athlete begins the upward concentric push" }
+      ],
+      "correctOptionId": "descent",
+      "explanation": "Safety is paramount in explosive testing; an electromagnetic brake slows or stops the descending load so athletes are not injured trying to catch heavy falling loads.",
+      "optionFeedback": {
+        "push": "The brake’s stated role is managing the falling load, not assisting the upward movement to inflate the score.",
+        "measure": "The brake does not directly measure blood lactate through the grip; it controls the descending bar.",
+        "lock": "Locking the bar before the push would prevent the intended throw. The safety role concerns descent after release."
+      },
+      "sourceRef": "[CANVAS-W09-P470] Week 9 Part 2: Safety and Braking Systems",
+      "difficulty": "beginner",
+      "readingMs": 2000,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w09-021",
+      "version": 1,
+      "course": "SPX101",
+      "week": 9,
+      "topic": "Linear Transducer & Force Plate Instrumentation",
+      "learningOutcome": "Describe how force, velocity, range of motion, and movement specificity influence power testing",
+      "stem": "In the Week 9 Smith-machine bench throw setup, how were power and range-of-motion data calculated?",
+      "options": [
+        { "id": "comb", "text": "Combining force from a plate under the bench with displacement/velocity from a linear transducer" },
+        { "id": "watch", "text": "Timing the lift with a handheld stopwatch and multiplying by body mass" },
+        { "id": "emg", "text": "Recording surface EMG voltage alone and converting millivolts directly into watts" },
+        { "id": "hr", "text": "Measuring peak heart rate after the throw and dividing by barbell weight" }
+      ],
+      "correctOptionId": "comb",
+      "explanation": "A force plate under the bench directly measured force while a linear position transducer (string potentiometer) sampled barbell displacement over time to derive velocity and power.",
+      "optionFeedback": {
+        "watch": "Elapsed time and body mass alone do not provide the force and barbell-velocity measurements used in this setup.",
+        "emg": "EMG voltage alone is not a direct watt measurement; the setup combined measured force with movement data.",
+        "hr": "Peak heart rate divided by barbell mass is not the mechanical power calculation described."
+      },
+      "sourceRef": "[CANVAS-W09-P470] Week 9 Part 2: Force Plate and Linear Transducer",
+      "difficulty": "intermediate",
+      "readingMs": 2200,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w09-022",
+      "version": 1,
+      "course": "SPX101",
+      "week": 9,
+      "topic": "Static Start vs Counter-Movement Power",
+      "learningOutcome": "Compare static-start and counter-movement bench throw approaches for assessing explosive upper-body power",
+      "stem": "Why does a half-range counter-movement bench throw typically produce greater throw height and force than a static-start throw from the same midpoint?",
+      "options": [
+        { "id": "elastic", "text": "Muscles and tendons store and recoil elastic energy during the counter-movement" },
+        { "id": "rom", "text": "The barbell travels zero vertical distance during a counter-movement throw" },
+        { "id": "gravity", "text": "Gravity is temporarily eliminated when the linear transducer beeps" },
+        { "id": "mass", "text": "The electromagnetic brake reduces barbell mass during the upward push" }
+      ],
+      "correctOptionId": "elastic",
+      "explanation": "The dynamic counter-movement utilizes the stretch-shortening cycle, storing elastic energy in tendons and muscles to generate higher force and throw height than a static start.",
+      "optionFeedback": {
+        "rom": "A counter-movement throw includes vertical displacement; zero travel does not explain its greater throw height.",
+        "gravity": "Gravity is not removed by the transducer. The course explanation involves the stretch-shortening cycle.",
+        "mass": "The barbell’s mass is not reduced during the push; the difference concerns elastic storage and recoil."
+      },
+      "sourceRef": "[CANVAS-W09-P470] Week 9 Part 2: Static vs Counter-Movement Throws",
+      "difficulty": "intermediate",
+      "readingMs": 2000,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w09-023",
+      "version": 1,
+      "course": "SPX101",
+      "week": 9,
+      "topic": "Practical Impact-Reduction Alternatives",
+      "learningOutcome": "Apply the idea of practical alternatives when specialised equipment is not available",
+      "stem": "When an electromagnetic brake is unavailable, how can a coach assess or train explosive lower-body power while minimizing landing joint impact?",
+      "options": [
+        { "id": "box", "text": "Jump onto an elevated bench/box or perform a single-leg press to a double-leg catch" },
+        { "id": "depth", "text": "Perform maximal depth jumps onto concrete while holding heavy dumbbells" },
+        { "id": "lock", "text": "Land with fully locked knees and hips to absorb force through bone alone" },
+        { "id": "blind", "text": "Have athletes jump blindfolded so they do not tense before ground contact" }
+      ],
+      "correctOptionId": "box",
+      "explanation": "Jumping onto a bench reduces vertical drop distance and landing velocity, while a single-leg press with a two-leg catch distributes landing force across both limbs to reduce knee impact.",
+      "optionFeedback": {
+        "depth": "A loaded drop onto concrete does not match the goal of reducing landing drop distance and impact.",
+        "lock": "Rigidly locking the joints is not the impact-reduction strategy described in the course.",
+        "blind": "Removing visual preparation is not the proposed way to reduce landing impact; the examples alter landing height or distribute load."
+      },
+      "sourceRef": "[CANVAS-W09-P470] Week 9 Part 2: Practical Alternatives and Impact Reduction",
+      "difficulty": "beginner",
+      "readingMs": 2000,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w09-024",
+      "version": 1,
+      "course": "SPX101",
+      "week": 9,
+      "topic": "Clinical Home-Based Rehabilitation",
+      "learningOutcome": "Explain how performance monitoring can be applied to clinical populations and home-based rehabilitation",
+      "stem": "In the 2024 Singapore total knee arthroplasty (TKA) home-rehab study, why were Bluetooth and wall-mounted LiDAR used instead of Wi-Fi video cameras?",
+      "options": [
+        { "id": "priv", "text": "To protect in-home patient privacy and security while passively tracking gait speed" },
+        { "id": "cost", "text": "Because video cameras cannot record human walking indoors under artificial light" },
+        { "id": "wifi", "text": "Because Singapore hospitals had not yet invented wireless internet routers" },
+        { "id": "xray", "text": "Because wall-mounted LiDAR takes daily X-rays of the metallic knee implant" }
+      ],
+      "correctOptionId": "priv",
+      "explanation": "Patient privacy, cybersecurity concerns, and multilingual usability ruled out in-home cloud video cameras and complex text prompts; Bluetooth sensors and wall-mounted LiDAR provided passive, private daily monitoring.",
+      "optionFeedback": {
+        "cost": "The stated concerns were patient privacy, security and usability, not an inability of cameras to record indoor walking.",
+        "wifi": "The decision was not based on a lack of wireless routers. It addressed privacy and practical home monitoring.",
+        "xray": "The described LiDAR system monitored gait; it was not a daily implant X-ray system."
+      },
+      "sourceRef": "[CANVAS-W09-P470] Week 9 Part 3: Clinical Performance Monitoring",
+      "difficulty": "intermediate",
+      "readingMs": 2200,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w09-025",
+      "version": 1,
+      "course": "SPX101",
+      "week": 9,
+      "topic": "Clinical Home Monitoring Metrics",
+      "learningOutcome": "Describe how technologies such as LIDAR, digital goniometers, and modified bathroom scales can support practical clinical assessment",
+      "stem": "In the TKA home rehabilitation system, what clinical issue did the wireless modified bathroom scales specifically monitor and help retrain during sit-to-stands?",
+      "options": [
+        { "id": "asym", "text": "Limb weight-bearing asymmetry as patients avoided loading the operated leg" },
+        { "id": "vo2", "text": "Maximal oxygen uptake during high-intensity treadmill running intervals" },
+        { "id": "grip", "text": "Hand grip strength asymmetry following upper-limb shoulder surgery" },
+        { "id": "bone", "text": "Femoral bone mineral density changes measured via X-ray attenuation" }
+      ],
+      "correctOptionId": "asym",
+      "explanation": "After total knee replacement, patients naturally offload the operated leg; dual wireless bathroom scales acting as force plates tracked left-right weight asymmetry and guided progressive symmetrical loading.",
+      "optionFeedback": {
+        "vo2": "The scales measured left-right loading during sit-to-stand tasks, not maximal oxygen uptake.",
+        "grip": "This was lower-limb loading after knee replacement, rather than hand-grip testing after shoulder surgery.",
+        "bone": "The system tracked weight-bearing forces, not bone density through X-ray attenuation."
+      },
+      "sourceRef": "[CANVAS-W09-P470] Week 9 Part 3: Modified Bathroom Scales in Home Rehab",
+      "difficulty": "beginner",
+      "readingMs": 2000,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w09-026",
+      "version": 1,
+      "course": "SPX101",
+      "week": 9,
+      "topic": "Co-Design & Accessibility in Clinical Tech",
+      "learningOutcome": "Recognise why co-design with clinicians, patients, athletes, and end users is essential for real-world implementation",
+      "stem": "Why did the TKA home-rehab interface use blue-and-yellow visual demonstrations and large squishy goniometer handles?",
+      "options": [
+        { "id": "codesign", "text": "Co-design addressed colour-vision accessibility, language barriers, and grip limitations" },
+        { "id": "fashion", "text": "Blue and yellow were required by the equipment manufacturer's trademark law" },
+        { "id": "battery", "text": "Blue pixels consume zero tablet battery power during Bluetooth transmission" },
+        { "id": "speed", "text": "Squishy handles make the digital goniometer sample joint angles ten times faster" }
+      ],
+      "correctOptionId": "codesign",
+      "explanation": "Co-designing with clinicians and patients led to easy-grip handles for older hands, visual/video guidance across languages, and a blue-yellow palette optimal for colour-blind accessibility.",
+      "optionFeedback": {
+        "fashion": "The design choices addressed user needs, not a manufacturer’s compulsory colour trademark.",
+        "battery": "The stated reason for the palette was visual accessibility, not zero energy use by blue pixels.",
+        "speed": "Handle softness supports grip and usability; it does not establish a tenfold increase in angle-sampling rate."
+      },
+      "sourceRef": "[CANVAS-W09-P470] Week 9 Part 3: Co-Design with End Users",
+      "difficulty": "beginner",
+      "readingMs": 2000,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w09-027",
+      "version": 1,
+      "course": "SPX101",
+      "week": 9,
+      "topic": "Clinical Study Design",
+      "learningOutcome": "Explain how performance monitoring can be applied to clinical populations and home-based rehabilitation",
+      "stem": "What did the 'non-inferiority' finding of the home-based TKA monitoring study demonstrate compared with traditional hospital physiotherapy?",
+      "options": [
+        { "id": "equal", "text": "Home-based monitored rehab achieved clinical outcomes no worse than hospital care" },
+        { "id": "worse", "text": "Home-based rehab produced significantly worse knee flexion than no rehab at all" },
+        { "id": "hosp", "text": "Hospital physiotherapy should be banned for all orthopaedic surgical patients" },
+        { "id": "placebo", "text": "Surgery itself is unnecessary when patients own a pair of bathroom scales" }
+      ],
+      "correctOptionId": "equal",
+      "explanation": "A non-inferiority design tests whether a more scalable, lower-cost home intervention achieves outcomes that are at least comparable (not clinically inferior) to standard hospital care.",
+      "optionFeedback": {
+        "worse": "The finding compared monitored home care with hospital care and supported non-inferiority, rather than poorer outcomes than no rehabilitation.",
+        "hosp": "A non-inferiority result does not justify banning hospital care for every patient; it evaluates an alternative approach.",
+        "placebo": "Comparable rehabilitation outcomes do not establish that surgery is unnecessary or that bathroom scales replace the operation."
+      },
+      "sourceRef": "[CANVAS-W09-P470] Week 9 Part 3: Non-Inferiority Outcomes",
+      "difficulty": "intermediate",
+      "readingMs": 2000,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w09-028",
+      "version": 1,
+      "course": "SPX101",
+      "week": 9,
+      "topic": "Sarcopenia Definition & Screening",
+      "learningOutcome": "Explain why automated grip strength, gait speed, and body composition testing may improve sarcopenia screening",
+      "stem": "How is sarcopenia defined in the clinical performance monitoring module, and which measures are central to rapid screening?",
+      "options": [
+        { "id": "sarc", "text": "Age-related loss of muscle mass plus low muscle strength or poor physical performance" },
+        { "id": "bone", "text": "Age-related loss of bone calcium diagnosed solely through maximal sprint cycling" },
+        { "id": "cart", "text": "Acute ligament rupture in youth athletes assessed via counter-movement bench throws" },
+        { "id": "lung", "text": "Decline in forced expiratory lung volume measured during underwater weighing" }
+      ],
+      "correctOptionId": "sarc",
+      "explanation": "Sarcopenia is the age-related loss of skeletal muscle mass combined with low muscle strength (e.g., grip strength) and/or poor physical performance (e.g., gait speed).",
+      "optionFeedback": {
+        "bone": "The course definition concerns skeletal muscle, strength and physical performance, rather than bone calcium or sprint cycling alone.",
+        "cart": "An acute ligament rupture in a young athlete is not the age-related muscle-loss condition described.",
+        "lung": "This describes a different physiological system; the screening measures here concern muscle mass, strength and performance."
+      },
+      "sourceRef": "[CANVAS-W09-P470] Week 9 Part 3: Diagnosing Sarcopenia in the Real World",
+      "difficulty": "beginner",
+      "readingMs": 2000,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w09-029",
+      "version": 1,
+      "course": "SPX101",
+      "week": 9,
+      "topic": "Screening Sensitivity & Specificity",
+      "learningOutcome": "Explain why automated grip strength, gait speed, and body composition testing may improve sarcopenia screening",
+      "stem": "In diagnostic screening for sarcopenia, what is the difference between diagnostic sensitivity and diagnostic specificity?",
+      "options": [
+        { "id": "senspec", "text": "Sensitivity correctly identifies those with sarcopenia; specificity correctly identifies those without it" },
+        { "id": "swap", "text": "Sensitivity measures sensor sampling rate; specificity measures battery voltage stability" },
+        { "id": "same", "text": "Both terms mean the exact same thing as test-retest correlation across days" },
+        { "id": "coin", "text": "A sensitivity of 0.50 means the screening test is ninety-five percent accurate" }
+      ],
+      "correctOptionId": "senspec",
+      "explanation": "In diagnostic testing, high sensitivity (e.g., 0.95) means few true cases are missed, whereas high specificity means healthy individuals are rarely misdiagnosed as having the condition.",
+      "optionFeedback": {
+        "swap": "These diagnostic terms concern identifying people with and without the condition, not instrument sampling or battery properties.",
+        "same": "Diagnostic classification performance is different from how repeatable scores are across days.",
+        "coin": "A sensitivity of 0.50 means half of true cases are identified; it does not mean 95% overall accuracy."
+      },
+      "sourceRef": "[CANVAS-W09-P470] Week 9 Part 3: Optimizing Sarcopenia Screening",
+      "difficulty": "advanced",
+      "readingMs": 2400,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w09-030",
+      "version": 1,
+      "course": "SPX101",
+      "week": 9,
+      "topic": "Automated Sarcopenia Device",
+      "learningOutcome": "Explain why automated grip strength, gait speed, and body composition testing may improve sarcopenia screening",
+      "stem": "How does combining automated LiDAR gait speed, digital grip strength, and bioimpedance scales improve real-world sarcopenia screening?",
+      "options": [
+        { "id": "auto", "text": "It completes screening in under a minute while cutting manual timing error and setup time" },
+        { "id": "mri", "text": "It replaces the need for patients to ever walk or squeeze a handle during testing" },
+        { "id": "blood", "text": "It performs an automated muscle biopsy during the four-metre walking trial" },
+        { "id": "zero", "text": "It guarantees that every older adult will be classified as having severe sarcopenia" }
+      ],
+      "correctOptionId": "auto",
+      "explanation": "Integrating automated LiDAR gait speed, grip dynamometry, and bioimpedance removes manual tape-measure/stopwatch errors and reduces screening time and error by roughly tenfold.",
+      "optionFeedback": {
+        "mri": "Automation can reduce setup and timing error, but the participant still performs the walking and grip tasks.",
+        "blood": "The described screening combines movement, grip and bioimpedance measurements; it does not take a muscle biopsy.",
+        "zero": "The purpose is efficient assessment, not automatically assigning every person a severe diagnosis."
+      },
+      "sourceRef": "[CANVAS-W09-P470] Week 9 Part 3: Automated Sarcopenia Screening",
+      "difficulty": "beginner",
+      "readingMs": 2000,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w09-031",
+      "version": 1,
+      "course": "SPX101",
+      "week": 9,
+      "topic": "4-Metre Walk Test Protocol",
+      "learningOutcome": "Structure a repeatable testing workflow from planning through interpretation",
+      "stem": "In the SPX101 8-metre track setup for the 4-metre walk test, how are the four floor lines arranged and which section is timed?",
+      "options": [
+        { "id": "zones", "text": "0–2 m acceleration, 2–6 m timed 4 m zone, and 6–8 m deceleration zone" },
+        { "id": "first4", "text": "0–4 m timed from a standing start, followed by a 4–8 m cool-down walk" },
+        { "id": "full8", "text": "All 8 metres are timed and the final stopwatch reading is divided by two" },
+        { "id": "mid", "text": "0–3 m acceleration, 3–5 m timed 2 m zone, and 5–8 m deceleration zone" }
+      ],
+      "correctOptionId": "zones",
+      "explanation": "The track uses lines at 0 m, 2 m, 6 m, and 8 m: a 2 m acceleration zone, a middle 4 m timed section (between 2 m and 6 m), and a 2 m deceleration zone.",
+      "optionFeedback": {
+        "first4": "This times the standing-start acceleration section. The demonstrated timed zone starts at 2 m and ends at 6 m.",
+        "full8": "The full track includes acceleration and deceleration. Timing all eight metres and halving time does not recreate the central timed section.",
+        "mid": "This describes a two-metre timed zone; the specified protocol times four metres between the 2 m and 6 m lines."
+      },
+      "sourceRef": "[CANVAS-W09-P474] Week 9.3 Mastery Assessment Workshop 2 - Gait Speed",
+      "difficulty": "beginner",
+      "readingMs": 2000,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w09-032",
+      "version": 1,
+      "course": "SPX101",
+      "week": 9,
+      "topic": "4-Metre Walk Test Protocol",
+      "learningOutcome": "Apply quality checks that improve confidence in observed changes over time",
+      "stem": "During the 4-metre walk test, why should the assessor NOT draw the participant's attention to the 2-metre and 6-metre timing lines?",
+      "options": [
+        { "id": "step", "text": "Participants may look down and alter their natural step pattern to target the lines" },
+        { "id": "blind", "text": "Participants are required to keep their eyes closed throughout the entire walk" },
+        { "id": "fast", "text": "Knowing where the lines are causes the stopwatch to run at double speed" },
+        { "id": "trip", "text": "Looking at painted floor lines always causes healthy adults to lose balance" }
+      ],
+      "correctOptionId": "step",
+      "explanation": "Drawing attention to the middle timing lines encourages participants to look down or take an unnatural stride to cross the line, distorting their natural walking speed.",
+      "optionFeedback": {
+        "blind": "The protocol does not ask participants to close their eyes; it seeks their natural walking pattern.",
+        "fast": "Line awareness can change gait, but it does not change the stopwatch’s running speed.",
+        "trip": "The concern is altered step placement and speed, not a claim that looking at a line always causes loss of balance."
+      },
+      "sourceRef": "[CANVAS-W09-P474] Week 9.3 Mastery Assessment Workshop 2 - Gait Speed",
+      "difficulty": "beginner",
+      "readingMs": 2000,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w09-033",
+      "version": 1,
+      "course": "SPX101",
+      "week": 9,
+      "topic": "4-Metre Walk Test Assessor Positioning",
+      "learningOutcome": "Apply quality checks that improve confidence in observed changes over time",
+      "stem": "Where should the assessor position themselves while walking with the participant during the 4-metre gait speed test, and why?",
+      "options": [
+        { "id": "behind", "text": "Slightly behind and to the side so the participant does not pace off the tester" },
+        { "id": "front", "text": "Directly in front walking backward to maintain eye contact with the participant" },
+        { "id": "shoulder", "text": "Shoulder-to-shoulder at a brisk march to encourage a faster walking cadence" },
+        { "id": "far", "text": "Twenty metres away in another room to avoid influencing the environment" }
+      ],
+      "correctOptionId": "behind",
+      "explanation": "Walking slightly behind and to the side keeps the tester close enough to assist safely without causing the participant to unconsciously match the tester's stride or cadence.",
+      "optionFeedback": {
+        "front": "Walking directly in front can invite the participant to match the tester’s pace; the protocol uses a position behind and to the side.",
+        "shoulder": "A brisk side-by-side pace can lead the participant instead of capturing their natural speed.",
+        "far": "Moving to another room removes the close support described in the protocol; the aim is nearby assistance without pacing the participant."
+      },
+      "sourceRef": "[CANVAS-W09-P474] Week 9.3 Mastery Assessment Workshop 2 - Gait Speed",
+      "difficulty": "beginner",
+      "readingMs": 2000,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w09-034",
+      "version": 1,
+      "course": "SPX101",
+      "week": 9,
+      "topic": "4-Metre Walk Test Timing Rule",
+      "learningOutcome": "Structure a repeatable testing workflow from planning through interpretation",
+      "stem": "In the SPX101 4-metre walk test protocol, what exact event triggers starting and stopping the stopwatch at the 2 m and 6 m lines?",
+      "options": [
+        { "id": "foot", "text": "When either foot (typically the leading toes) first crosses the respective line" },
+        { "id": "chest", "text": "Only when the participant'sboth heels have completely cleared the line" },
+        { "id": "head", "text": "When the top of the participant's head passes above the painted floor mark" },
+        { "id": "voice", "text": "When the participant shouts 'start' at 2 m and 'stop' at the 6 m mark" }
+      ],
+      "correctOptionId": "foot",
+      "explanation": "The timer starts when either foot (usually the toes) first crosses the 2-metre line and stops when either foot first crosses the 6-metre line.",
+      "optionFeedback": {
+        "chest": "Waiting until both heels fully clear a line uses a later event than the specified first foot crossing.",
+        "head": "Head position is not the timing trigger in this protocol; either foot first crossing the line is used.",
+        "voice": "Verbal start and stop calls are not the specified trigger; the assessor observes the first foot crossing each timing line."
+      },
+      "sourceRef": "[CANVAS-W09-P474] Week 9.3 Mastery Assessment Workshop 2 - Gait Speed",
+      "difficulty": "intermediate",
+      "readingMs": 2000,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w09-035",
+      "version": 1,
+      "course": "SPX101",
+      "week": 9,
+      "topic": "Gait Cycle Footfall Error",
+      "learningOutcome": "Apply quality checks that improve confidence in observed changes over time",
+      "stem": "Why can two normal walking trials by the same person differ in stopwatch time simply because of where their foot lands near the timing line?",
+      "options": [
+        { "id": "cycle", "text": "Landing just before the line can require almost an entire extra gait cycle to cross" },
+        { "id": "gravity", "text": "Indoor floor friction doubles whenever a shoe touches painted line tape" },
+        { "id": "clock", "text": "Smartphone timers reset to zero whenever a step lands near a line" },
+        { "id": "fatigue", "text": "Walking four metres causes severe muscular acidosis by the second trial" }
+      ],
+      "correctOptionId": "cycle",
+      "explanation": "If a foot lands just short of the timing line, the participant needs nearly an extra step/gait cycle before a foot crosses the line, creating trial-to-trial variability and motivating multiple trials.",
+      "optionFeedback": {
+        "gravity": "The explanation is foot placement relative to the line, not a guaranteed doubling of floor friction.",
+        "clock": "The timer does not reset because of foot placement. The crossing event can occur later in the gait cycle.",
+        "fatigue": "The example concerns timing variability from step placement, rather than severe acidosis caused by a four-metre walk."
+      },
+      "sourceRef": "[CANVAS-W09-P474] Week 9.3 Mastery Assessment Workshop 2 - Gait Speed",
+      "difficulty": "intermediate",
+      "readingMs": 2200,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w09-036",
+      "version": 1,
+      "course": "SPX101",
+      "week": 9,
+      "topic": "Gait Speed Calculation",
+      "learningOutcome": "Interpret physical activity and performance data in ways that support appropriate program planning",
+      "stem": "If a participant completes the 4-metre timed walking zone in 3.20 seconds, what is their calculated gait speed in metres per second (m/s)?",
+      "options": [
+        { "id": "125", "text": "1.25 m/s (4.0 metres divided by 3.20 seconds)" },
+        { "id": "080", "text": "0.80 m/s (3.20 seconds divided by 4.0 metres)" },
+        { "id": "250", "text": "2.50 m/s (8.0 total track metres divided by 3.20 seconds)" },
+        { "id": "128", "text": "12.80 m/s (4.0 metres multiplied by 3.20 seconds)" }
+      ],
+      "correctOptionId": "125",
+      "explanation": "Speed equals timed distance divided by time: 4.0 m / 3.20 s = 1.25 m/s (using the 4 m timed zone, not the 8 m total track length).",
+      "optionFeedback": {
+        "080": "Dividing time by distance gives seconds per metre. Speed here is 4.0 ÷ 3.20 = 1.25 metres per second.",
+        "250": "Eight metres includes acceleration and deceleration. Only the central four-metre section was timed.",
+        "128": "Multiplying distance by time is not speed. Use timed distance divided by elapsed time."
+      },
+      "sourceRef": "[CANVAS-W09-P474] Week 9.3 Mastery Assessment Workshop 2 - Gait Speed",
+      "difficulty": "intermediate",
+      "readingMs": 2200,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w09-037",
+      "version": 1,
+      "course": "SPX101",
+      "week": 9,
+      "topic": "Clinical Cut-Points & Error",
+      "learningOutcome": "Communicate findings with appropriate caution, limitations, and action-focused recommendations",
+      "stem": "Why is a manual stopwatch error of ±0.10 m/s problematic when screening an older adult near the 0.80 m/s frailty/sarcopenia gait speed cut-point?",
+      "options": [
+        { "id": "flip", "text": "Normal measurement noise can flip the patient above (0.85) or below (0.75) the threshold" },
+        { "id": "fast", "text": "Anyone walking 0.80 m/s is moving too fast for a human eye to see" },
+        { "id": "unit", "text": "Stopwatches record speed in kilometres per hour rather than seconds" },
+        { "id": "none", "text": "Clinical cut-points are unaffected by random or systematic timing errors" }
+      ],
+      "correctOptionId": "flip",
+      "explanation": "When measurement error (±0.10 m/s) is large relative to a clinical decision threshold (0.80 m/s), the same person can be classified as healthy one day and at-risk the next purely due to noise.",
+      "optionFeedback": {
+        "fast": "The concern is classification near the cut-point, not that this walking speed is invisible to an assessor.",
+        "unit": "A stopwatch records elapsed time; gait speed is then calculated. The stated speed error can affect the threshold decision.",
+        "none": "Measurement error can move a recorded value across a clinical threshold even when the person has not meaningfully changed."
+      },
+      "sourceRef": "[CANVAS-W05-P450] Week 5 Part 4 & Week 9 Part 3: Clinical Cut-Points",
+      "difficulty": "intermediate",
+      "readingMs": 2200,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w09-038",
+      "version": 1,
+      "course": "SPX101",
+      "week": 9,
+      "topic": "Repeated Sprint Interpretation",
+      "learningOutcome": "Interpret monitoring data in relation to training load, readiness, and adaptation goals",
+      "stem": "A soccer midfielder shows a drop in repeated-sprint output late in matches. According to Week 9, how should an analyst approach this finding?",
+      "options": [
+        { "id": "context", "text": "Investigate multiple contextual explanations such as aerobic fitness, recovery, tactics, or role load" },
+        { "id": "single", "text": "Immediately conclude the player has poor maximal 1RM bench press strength" },
+        { "id": "ignore", "text": "Ignore the data because late-match fatigue is purely psychological" },
+        { "id": "drop", "text": "Release the player from the squad without checking training or match context" }
+      ],
+      "correctOptionId": "context",
+      "explanation": "Observation and measurement require contextual interpretation: late-match sprint decline could reflect aerobic conditioning, between-effort recovery, tactical demands, muscle fatigue, or pacing.",
+      "optionFeedback": {
+        "single": "The observation does not establish bench-press weakness as the cause; several conditioning, recovery and match-context explanations need consideration.",
+        "ignore": "The finding should be interpreted in context, rather than dismissed with an unsupported claim that it is purely psychological.",
+        "drop": "Removing a player before checking context skips interpretation and an evidence-informed response."
+      },
+      "sourceRef": "[CANVAS-W09-P470] Week 9 Part 1: Observation to Interpretation",
+      "difficulty": "beginner",
+      "readingMs": 2000,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w09-039",
+      "version": 1,
+      "course": "SPX101",
+      "week": 9,
+      "topic": "Test Selection Framework",
+      "learningOutcome": "Structure a repeatable testing workflow from planning through interpretation",
+      "stem": "If a proposed athlete test is valid, reliable, and sensitive, why might a sports scientist still decide NOT to include it in the team's testing battery?",
+      "options": [
+        { "id": "action", "text": "If the results will not actually change training, rehab, or coaching practice" },
+        { "id": "cheap", "text": "Because valid and reliable tests are always too inexpensive to look impressive" },
+        { "id": "easy", "text": "Because coaches prefer tests that have high random error and low repeatability" },
+        { "id": "short", "text": "Because any test that takes under five minutes is scientifically invalid" }
+      ],
+      "correctOptionId": "action",
+      "explanation": "The final test-selection filter is practical utility: 'Will it change practice?' Collecting data that no one acts upon wastes athlete and staff time.",
+      "optionFeedback": {
+        "cheap": "Low price does not make an otherwise useful test unsuitable; the missing element in this question is practical actionability.",
+        "easy": "Preferring poor repeatability is not the rationale. A sound measure can still be unnecessary if it will not change a decision.",
+        "short": "Short duration does not make a test scientifically invalid. Practical utility depends on what the result informs."
+      },
+      "sourceRef": "[CANVAS-W09-P470] Week 9 Part 1: Practical Framework for Selecting a Test",
+      "difficulty": "beginner",
+      "readingMs": 2000,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w09-040",
+      "version": 1,
+      "course": "SPX101",
+      "week": 9,
+      "topic": "Upper-Body Power Alternatives",
+      "learningOutcome": "Apply the idea of practical alternatives when specialised equipment is not available",
+      "stem": "Which bodyweight exercise is highlighted in Week 9 as a feasible, lower-risk alternative to barbell bench throws for upper-body explosive power?",
+      "options": [
+        { "id": "pushup", "text": "Controlled push-up jumps where no external barbell needs to be caught" },
+        { "id": "plank", "text": "Sixty-second isometric abdominal planks held on an unstable foam mat" },
+        { "id": "curl", "text": "Slow seated dumbbell wrist curls performed to muscular exhaustion" },
+        { "id": "shrug", "text": "Maximal barbell shoulder shrugs held for ten seconds at the top" }
+      ],
+      "correctOptionId": "pushup",
+      "explanation": "Push-up jumps assess and train explosive upper-body extension without the risk of catching a falling loaded barbell when braking equipment is unavailable.",
+      "optionFeedback": {
+        "plank": "An isometric trunk hold does not match the explosive upper-body extension task highlighted in the course.",
+        "curl": "A slow wrist-curl task differs from the explosive pushing action the alternative is intended to assess.",
+        "shrug": "A held shoulder shrug does not reproduce the explosive upper-body pushing alternative described."
+      },
+      "sourceRef": "[CANVAS-W09-P470] Week 9 Part 2: Practical Alternatives",
+      "difficulty": "beginner",
+      "readingMs": 2000,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w09-041",
+      "version": 1,
+      "course": "SPX101",
+      "week": 9,
+      "topic": "Criterion Validity of LiDAR",
+      "learningOutcome": "Use validity, reliability, sensitivity, feasibility, and ecological validity to judge test quality",
+      "stem": "In the laboratory validation of the low-cost LiDAR speed sensor, what gold-standard criterion reference was it compared against?",
+      "options": [
+        { "id": "mocap", "text": "A 3D optical motion analysis camera system tracking reflective markers" },
+        { "id": "stop", "text": "A single novice assessor clicking a mechanical handheld stopwatch" },
+        { "id": "pedo", "text": "A mechanical waist-mounted step-counter pedometer from a pharmacy" },
+        { "id": "rpe", "text": "Participants' subjective rating of how fast they felt they were walking" }
+      ],
+      "correctOptionId": "mocap",
+      "explanation": "Criterion validity was established by comparing LiDAR velocity profiles directly against a laboratory 3D motion-capture camera system.",
+      "optionFeedback": {
+        "stop": "The criterion reference used in this study was a 3D optical motion-analysis system, not a novice stopwatch assessor.",
+        "pedo": "A step counter was not the laboratory criterion used to compare the LiDAR velocity profiles.",
+        "rpe": "Perceived walking speed is subjective and was not the reference measurement used in the laboratory validation."
+      },
+      "sourceRef": "[CANVAS-W05-P450] Week 5 Part 2 & Week 9 Part 3: LiDAR Validation",
+      "difficulty": "beginner",
+      "readingMs": 2000,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w09-042",
+      "version": 1,
+      "course": "SPX101",
+      "week": 9,
+      "topic": "Continuous Trajectory vs Split Gates",
+      "learningOutcome": "Describe how technologies such as LIDAR, digital goniometers, and modified bathroom scales can support practical clinical assessment",
+      "stem": "What advantage does high-frequency LiDAR tracking offer over standard timing gates set at 0 m, 10 m, and 20 m?",
+      "options": [
+        { "id": "cont", "text": "It captures the continuous acceleration trajectory between points, not just split times" },
+        { "id": "wind", "text": "It eliminates air resistance for the sprinter during outdoor 100 m races" },
+        { "id": "shoe", "text": "It automatically adjusts the athlete's footwear traction during changes of direction" },
+        { "id": "vo2", "text": "It directly measures arterial blood oxygen saturation from across the field" }
+      ],
+      "correctOptionId": "cont",
+      "explanation": "Timing gates only provide discrete split times at gate locations, whereas high-frequency LiDAR samples distance continuously to reveal the full acceleration and velocity curve.",
+      "optionFeedback": {
+        "wind": "Tracking technology records movement; it does not remove the sprinter’s air resistance.",
+        "shoe": "The sensor does not change footwear traction. Its advantage here is a more continuous movement record.",
+        "vo2": "The stated advantage concerns distance and velocity tracking, not direct measurement of arterial oxygen saturation."
+      },
+      "sourceRef": "[CANVAS-W05-P450] Week 5 Part 2 & Week 9 Part 3: LiDAR Field Assessments",
+      "difficulty": "intermediate",
+      "readingMs": 2000,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w09-043",
+      "version": 1,
+      "course": "SPX101",
+      "week": 9,
+      "topic": "Participant Safety Instructions in Gait Testing",
+      "learningOutcome": "Adapts monitoring principles to clinical populations with safety and context in mind",
+      "stem": "What explicit safety instruction is given to the participant before starting the 4-metre walk test in the Week 9 demonstration?",
+      "options": [
+        { "id": "dizzy", "text": "Walk at normal speed, and stop immediately and tell the tester if feeling worried, unsteady, or dizzy" },
+        { "id": "sprint", "text": "Run as fast as humanly possible and dive across the final 8-metre line" },
+        { "id": "finish", "text": "Continue walking even if dizzy so the trial timer does not have to be reset" },
+        { "id": "back", "text": "Walk backward through the deceleration zone to test vestibular balance" }
+      ],
+      "correctOptionId": "dizzy",
+      "explanation": "Participants are instructed to walk at their natural shopping-corridor pace and to stop straight away and notify the tester if they feel worried, might slip, or feel dizzy.",
+      "optionFeedback": {
+        "sprint": "The demonstrated protocol asks for normal walking speed, not a maximal sprint or a dive at the finish.",
+        "finish": "Continuing despite dizziness conflicts with the explicit instruction to stop and tell the tester.",
+        "back": "Backward walking is not the demonstrated normal-speed walk-test instruction."
+      },
+      "sourceRef": "[CANVAS-W09-P474] Week 9.3 Mastery Assessment Workshop 2 - Gait Speed",
+      "difficulty": "beginner",
+      "readingMs": 2000,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w09-044",
+      "version": 1,
+      "course": "SPX101",
+      "week": 9,
+      "topic": "Real-Time Feedback in Power Testing",
+      "learningOutcome": "Compare static-start and counter-movement bench throw approaches for assessing explosive upper-body power",
+      "stem": "In the half-range counter-movement bench throw video, how did the system standardize the depth at which the front-rower reversed the barbell?",
+      "options": [
+        { "id": "beep", "text": "The linear transducer triggered an audible beep when the bar reached half range of motion" },
+        { "id": "board", "text": "A wooden block was strapped to the athlete's chest to physically bounce the bar" },
+        { "id": "guess", "text": "The athlete guessed the midpoint with their eyes closed on each repetition" },
+        { "id": "timer", "text": "A wall clock chimed every five seconds regardless of where the barbell was" }
+      ],
+      "correctOptionId": "beep",
+      "explanation": "The linear position transducer was programmed to each athlete's individual half-range of motion and emitted a real-time audio beep cueing them to reverse and throw.",
+      "optionFeedback": {
+        "board": "The depth cue came from the programmed transducer, not a block used to bounce the bar from the chest.",
+        "guess": "Guessing would not provide the individualised half-range cue described in the setup.",
+        "timer": "A fixed time interval does not identify the athlete’s individual bar position; the cue was triggered by displacement."
+      },
+      "sourceRef": "[CANVAS-W09-P470] Week 9 Part 2: Real-Time Feedback in Bench Throws",
+      "difficulty": "intermediate",
+      "readingMs": 2000,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    },
+    {
+      "id": "spx101-w09-045",
+      "version": 1,
+      "course": "SPX101",
+      "week": 9,
+      "topic": "Privacy-Preserving Pose Tracking",
+      "learningOutcome": "Apply the broader lesson that useful technology must be accurate, feasible, interpretable, and connected to better decisions",
+      "stem": "How can modern camera-based 2D pose tracking address clinical home-privacy concerns that previously blocked video use in patients' homes?",
+      "options": [
+        { "id": "edge", "text": "By processing joint angles locally on the device so raw video is never transmitted" },
+        { "id": "public", "text": "By uploading raw home video to public servers without patient identifiers" },
+        { "id": "blur", "text": "By turning off the camera lens and guessing joint angles from room audio" },
+        { "id": "night", "text": "By recording patients only while they are asleep in total darkness" }
+      ],
+      "correctOptionId": "edge",
+      "explanation": "On-device (local edge) processing extracts skeletal joint angles locally without storing or sending raw video footage anywhere, preserving patient privacy.",
+      "optionFeedback": {
+        "public": "Removing identifiers alone does not prevent raw home footage leaving the device; the described approach keeps processing and video local.",
+        "blur": "Switching off the lens removes the visual input needed for camera-based pose tracking.",
+        "night": "Changing the recording time does not establish privacy protection. The approach described avoids transmitting or storing raw video."
+      },
+      "sourceRef": "[CANVAS-W09-P470] Week 9 Part 3: Future Improvements in Home Monitoring",
+      "difficulty": "intermediate",
+      "readingMs": 2000,
+      "answerWindowMs": 12000,
+      "status": "approved"
+    }
+  ]
+}
